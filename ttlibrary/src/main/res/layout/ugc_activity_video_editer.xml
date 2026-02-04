@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0d0d0d"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+
+        <FrameLayout
+            android:id="@+id/editer_layout_player"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/black">
+            <!-- 音乐播放界面 -->
+            <FrameLayout
+                android:id="@+id/editer_fl_video"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/black"/>
+            <!-- 音乐播放按钮 -->
+            <ImageButton
+                android:id="@+id/editer_ib_play"
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:layout_gravity="center"
+                android:background="@drawable/ugc_ic_play_bg"
+                android:src="@drawable/ugc_ic_pause" />
+            <!-- 音乐设置按钮 -->
+            <RelativeLayout
+                android:id="@+id/rl_bgm_setting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginTop="20dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tv_bgm_loop"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:text="音乐循环"
+                    android:textColor="@color/white" />
+
+                <CheckBox
+                    android:id="@+id/cb_bgm_loop"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_bgm_loop"
+                    android:layout_centerHorizontal="true"
+                    android:checked="false" />
+
+
+                <TextView
+                    android:id="@+id/tv_bgm_fade"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/cb_bgm_loop"
+                    android:layout_marginTop="10dp"
+                    android:text="音乐淡入淡出"
+                    android:textColor="@color/white" />
+
+                <CheckBox
+                    android:id="@+id/cb_bgm_fade"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_bgm_fade"
+                    android:layout_centerHorizontal="true"
+                    android:checked="false" />
+
+            </RelativeLayout>
+        </FrameLayout>
+
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="41dp"
+            android:layout_marginTop="@dimen/ugc_statusbar_view_height">
+
+            <LinearLayout
+                android:id="@+id/editer_back_ll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="12dp">
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center_vertical"
+                    android:gravity="center"
+                    android:src="@drawable/ugc_btn_back_gray" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginLeft="4dp"
+                    android:gravity="center_vertical"
+                    android:text=""
+                    android:textColor="#ffffff"
+                    android:textSize="14dp" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/editer_tv_done"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right|center_vertical"
+                android:background="@drawable/tt_editer_ff6619_5_round_bg"
+                android:text="下一步"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="12dp"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+        </FrameLayout>
+
+
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:background="#660d0d0d"
+            >
+            <RelativeLayout
+                android:id="@+id/editer_timer_shaft"
+                android:layout_width="match_parent"
+                android:layout_height="160dp"
+                android:layout_alignParentBottom="true"
+                android:background="#660d0d0d"
+                android:visibility="visible"
+                >
+
+                <FrameLayout
+                    android:id="@+id/editer_fl_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="160dp"/>
+
+                <RelativeLayout
+                    android:id="@+id/editer_rl_video_progress"
+                    android:layout_width="match_parent"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="30dp"
+                    android:layout_height="60dp">
+
+                    <cn.tfb.msshop.ttlibrary.videoediter.common.widget.videotimeline.VideoProgressView
+                        android:id="@+id/editer_video_progress_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_centerVertical="true" />
+
+                    <View
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:layout_centerHorizontal="true"
+                        android:background="@color/white" />
+                </RelativeLayout>
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/video_editer_next"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:visibility="gone"
+                android:background="#660d0d0d">
+
+
+                <LinearLayout
+                    android:id="@+id/btn_add_bgm"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginBottom="30dp"
+                    android:layout_marginLeft="36dp"
+                    android:layout_marginTop="30dp"
+                    android:padding="20dp"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/tt_icon_bgm"
+                        />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="12sp"
+                        android:textColor="@color/white"
+                        android:text="配乐"
+                        android:layout_marginTop="12dp"
+                        />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/btn_set_cover"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginBottom="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginLeft="36dp"
+                    android:padding="20dp"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/tt_icon_video_cover"
+                        />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="12sp"
+                        android:textColor="@color/white"
+                        android:text="封面"
+                        android:layout_marginTop="12dp"
+                        />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/editer_next_btn2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right|center_vertical"
+                    android:background="@drawable/tt_editer_ff6619_5_round_bg"
+                    android:text="下一步"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginRight="12dp"
+                    android:textColor="@color/white"
+                    android:layout_marginLeft="50dp"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+
+        <cn.tfb.msshop.ttlibrary.videoediter.common.TCToolsView
+            android:id="@+id/editer_tools_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            />
+
+    </RelativeLayout>
+
+</LinearLayout>

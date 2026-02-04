@@ -1,0 +1,7 @@
+
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@mipmap/ic_square_more_all_btn_check"
+        android:state_checked="false" />
+    <item android:drawable="@mipmap/ic_square_more_all_btn_checked"
+        android:state_checked="true" />
+</selector>

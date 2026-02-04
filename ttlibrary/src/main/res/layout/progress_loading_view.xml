@@ -1,0 +1,61 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:id="@+id/loadingStateRelativeLayout"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="300dp">
+
+        <ProgressBar
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="0dp"
+            android:id="@+id/loadingStateProgressBar"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:indeterminateDrawable="@drawable/bg_progressbar_loading"
+            />
+
+        <!--<ProgressBar-->
+            <!--android:layout_width="80dp"-->
+            <!--android:layout_height="80dp"-->
+            <!--android:provinceid="@+provinceid/progress2"-->
+            <!--android:layout_marginTop="-30dp"-->
+            <!--android:layout_marginRight="-30dp"-->
+            <!--android:indeterminateDrawable="@drawable/progress_gear_fu"-->
+            <!--android:layout_below="@+provinceid/progress1"-->
+            <!--android:layout_toLeftOf="@+provinceid/progress1"-->
+            <!--android:layout_toStartOf="@+provinceid/progress1" />-->
+
+        <!--<ProgressBar-->
+            <!--android:provinceid="@+provinceid/progress3"-->
+            <!--android:layout_width="50dp"-->
+            <!--android:layout_height="50dp"-->
+            <!--android:layout_marginTop="-20dp"-->
+            <!--android:indeterminateDrawable="@drawable/progress_gear_fu"-->
+            <!--android:layout_below="@+provinceid/progress1"-->
+            <!--android:layout_toRightOf="@+provinceid/progress1"-->
+            <!--android:layout_toEndOf="@+provinceid/progress1" />-->
+
+        <!--<ProgressBar-->
+            <!--android:layout_width="60dp"-->
+            <!--android:layout_height="60dp"-->
+            <!--android:provinceid="@+provinceid/progress4"-->
+            <!--android:layout_below="@+provinceid/progress2"-->
+            <!--android:indeterminateDrawable="@drawable/progress_gear"-->
+            <!--android:layout_alignLeft="@+provinceid/progress1"-->
+            <!--android:layout_alignStart="@+provinceid/progress1" />-->
+
+        <!--<ProgressBar-->
+            <!--android:layout_width="100dp"-->
+            <!--android:layout_height="100dp"-->
+            <!--android:layout_marginLeft="-20dp"-->
+            <!--android:provinceid="@+provinceid/loadingStateProgressBar"-->
+            <!--android:indeterminateDrawable="@drawable/progress_gear_fu"-->
+            <!--android:layout_below="@+provinceid/progress4"-->
+            <!--android:layout_toRightOf="@+provinceid/progress4"-->
+            <!--android:layout_toEndOf="@+provinceid/progress4" />-->
+    </RelativeLayout>
+</RelativeLayout>

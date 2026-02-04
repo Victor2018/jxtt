@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:id="@+id/video_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@drawable/tt_msg_dialog_bg"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <ProgressBar
+            android:id="@+id/progress_view"
+            style="?android:attr/progressBarStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50"
+            android:visibility="gone" />
+
+        <cn.tfb.msshop.ttlibrary.widget.CircleProgressBar
+            android:id="@+id/pro_view"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            app:cp_text_color="@color/transparent"
+            app:line_count="30"
+            app:line_width="4dp"
+            app:progress_background_color="@color/color_b2b2b2"
+            app:progress_end_color="@color/color_ff4066"
+            app:progress_shader="sweep"
+            app:progress_start_color="@color/color_ff4066"
+            app:progress_stroke_cap="round"
+            app:progress_stroke_width="4dp"
+            app:style="solid_line" />
+
+        <TextView
+            android:id="@+id/tv_downLoad_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/progress_view"
+            android:layout_marginTop="10dp"
+            android:text="正在下载中..." />
+    </LinearLayout>
+</RelativeLayout>

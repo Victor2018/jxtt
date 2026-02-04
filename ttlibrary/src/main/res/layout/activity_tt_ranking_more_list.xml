@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_161823">
+
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout
+        android:id="@+id/smartRefreshLayout_rankingMoreList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:srlEnableLoadMore="false">
+
+        <com.scwang.smartrefresh.layout.header.ClassicsHeader
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:srlAccentColor="@color/white"
+            app:srlPrimaryColor="@color/color_161823" />
+
+
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/recycle_rankingMore"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintTop_toBottomOf="@+id/iv_rankingMoreList_bg">
+
+        </android.support.v7.widget.RecyclerView>
+
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+
+    <RelativeLayout
+        android:id="@+id/rl_ranking_title"
+        android:layout_width="match_parent"
+        android:layout_height="78dp"
+        android:background="@color/black"
+        android:paddingTop="30dp">
+
+        <ImageView
+            android:id="@+id/iv_rankingMoreBack"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingLeft="18dp"
+            android:paddingRight="18dp"
+            android:src="@mipmap/back_icon_white" />
+
+        <ImageView
+            android:id="@+id/iv_rankingMoreShare"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:paddingLeft="18dp"
+            android:paddingRight="18dp"
+            android:src="@mipmap/topic_share" />
+    </RelativeLayout>
+
+    <!--<cn.tfb.msshop.ttlibrary.widget.ProgressActivity-->
+    <!--android:id="@+id/common_list_progress"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="match_parent"-->
+    <!--app:emptyBackgroundColor="@color/color_161823"-->
+    <!--android:visibility="gone">-->
+    <!---->
+    <!--</cn.tfb.msshop.ttlibrary.widget.ProgressActivity>-->
+</RelativeLayout>

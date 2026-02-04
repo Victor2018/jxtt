@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/tt_white_round_14_bg"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="@color/color_151617"
+        android:text="提示"
+        android:textStyle="bold"
+        android:layout_marginTop="22dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        />
+
+    <TextView
+        android:id="@+id/tv_msg"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:textSize="14sp"
+        android:textColor="@color/color_626466"
+        android:text="您今日的添加好友次数已经用完，如需 添加更多好友，请升级会员等级。"
+        app:layout_constraintTop_toBottomOf="@+id/tv_title"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        />
+
+    <TextView
+        android:id="@+id/tv_cancel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_626466"
+        android:textSize="14sp"
+        android:text="明日再来"
+        android:gravity="center"
+        android:layout_marginTop="22dp"
+        android:layout_marginBottom="22dp"
+        android:background="@drawable/tt_add_friend_dialog_left_btn_bg"
+        android:paddingBottom="12dp"
+        android:paddingTop="12dp"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_msg"
+        app:layout_constraintTop_toBottomOf="@+id/tv_msg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toLeftOf="@+id/tv_confirm"
+        android:layout_marginRight="10dp"
+        />
+
+    <TextView
+        android:id="@+id/tv_confirm"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_626466"
+        android:textSize="14sp"
+        android:text="升级会员等级"
+        android:gravity="center"
+        android:layout_marginTop="22dp"
+        android:layout_marginBottom="22dp"
+        android:background="@drawable/tt_add_friend_dailog_right_btn_bg"
+        android:paddingBottom="12dp"
+        android:paddingTop="12dp"
+        app:layout_constraintRight_toRightOf="@+id/tv_msg"
+        app:layout_constraintTop_toBottomOf="@+id/tv_msg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@+id/tv_cancel"
+        android:layout_marginLeft="10dp"
+        />
+
+</android.support.constraint.ConstraintLayout>

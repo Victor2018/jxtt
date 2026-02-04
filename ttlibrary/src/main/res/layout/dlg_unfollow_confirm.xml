@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="@dimen/dp_540"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/dp_76"
+    android:background="@drawable/bg_unfollow_confirm_dlg"
+    tools:background="#ffff00">
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="@dimen/dp_30"
+        android:textColor="@color/color_333333"
+        android:text="@string/unfollow_tip" />
+
+    <LinearLayout
+        android:id="@+id/ll_get_more_voting_rights"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_80"
+        android:layout_below="@+id/tv_title"
+        android:layout_marginTop="@dimen/dp_76"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tv_cancel"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textSize="@dimen/dp_30"
+            android:textColor="@color/color_333333"
+            android:text="@string/cancel"/>
+        <TextView
+            android:id="@+id/tv_confirm"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:background="@drawable/bg_unfollow_confirm_dlg_btn"
+            android:textSize="@dimen/dp_30"
+            android:textColor="@color/white"
+            android:text="@string/confirm"/>
+    </LinearLayout>
+
+
+</RelativeLayout>

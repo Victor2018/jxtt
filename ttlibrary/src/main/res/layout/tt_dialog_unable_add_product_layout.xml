@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout android:layout_gravity="center"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="250dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_withe_24_round"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:textSize="20sp"
+        android:text="我要带货"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginTop="28dp"
+        />
+
+    <TextView
+        android:id="@+id/tv1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="52dp"
+        android:layout_marginLeft="52dp"
+        android:layout_marginTop="22dp"
+        android:textColor="@color/color_999999"
+        android:textSize="14sp"
+        android:text="申请带货权益才能带货获得分润"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@+id/tv_title"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        />
+
+    <Button
+        android:id="@+id/btn_buy"
+        android:layout_width="0dp"
+        android:layout_height="36dp"
+        android:layout_marginRight="27dp"
+        android:layout_marginLeft="27dp"
+        android:layout_marginTop="23dp"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        android:text="申请带货权益"
+        android:background="@drawable/tt_bg_buy_vip"
+        app:layout_constraintTop_toBottomOf="@+id/tv1"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        />
+
+    <Button
+        android:id="@+id/btn_cancel"
+        android:layout_width="0dp"
+        android:layout_height="36dp"
+        android:layout_marginRight="27dp"
+        android:layout_marginLeft="27dp"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/color_FF5D33"
+        android:textSize="15sp"
+        android:text="取消"
+        android:background="@drawable/tt_bg_round_border_ffbb99"
+        app:layout_constraintTop_toBottomOf="@+id/btn_buy"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        />
+
+    <cn.tfb.msshop.ttlibrary.widget.ControlDrawableTextView
+        android:id="@+id/tv_look_strategy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:layout_marginBottom="15dp"
+        android:textColor="@color/color_FF5D33"
+        android:text="查看带货攻略"
+        android:textSize="12sp"
+        android:drawablePadding="4dp"
+        android:drawableRight="@mipmap/tt_icon_arrow_buy"
+        app:rightDrawHeight="8dp"
+        app:rightDrawWidth="4dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_cancel"
+        app:layout_constraintBottom_toBottomOf="parent"
+        />
+
+</android.support.constraint.ConstraintLayout>

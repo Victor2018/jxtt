@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+    <cn.tfb.msshop.ttlibrary.widget.MyTitleBarView
+        android:id="@+id/mBar_view"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        app:left_img="@mipmap/tt_icon_back_gray"
+        app:leftimg_padding="12dp"
+        app:title_size="18sp"
+        app:title_text="相册"
+        app:righttv_size="16sp"
+        app:righttv_text="下一步"
+        app:title_bold="true"
+        app:righttv_padding="12sp"
+        app:righttv_color="@drawable/tt_title_bar_right_text_color_selector"
+        android:textStyle="bold"
+        android:visibility="visible"
+        android:background="@color/white"
+        app:title_color="@color/color_232426"
+        />
+
+    <cn.tfb.msshop.ttlibrary.widget.tabIndicator.TabIndicator
+        android:id="@+id/tabIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="42dp"
+        android:background="@color/white"
+        app:tab_selectTextColor="@color/color_232426"
+        app:tab_textColor="@color/color_999999"
+        android:layout_centerHorizontal="true"
+        />
+
+    <android.support.v4.view.ViewPager
+        android:id="@+id/view_pager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+
+</LinearLayout>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="@dimen/px560dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_white_round"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/px44dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:text="提示"
+                android:textColor="#151617"
+                android:textSize="@dimen/px34dp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/iv_close"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="@dimen/px30dp"
+                android:src="@mipmap/icon_wodeshanpinclosed"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/tv_hint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="@dimen/px40dp"
+            android:layout_marginTop="@dimen/px44dp"
+            android:layout_marginRight="@dimen/px40dp"
+            android:layout_marginBottom="@dimen/px44dp"
+            android:gravity="center_horizontal"
+            android:lineSpacingExtra="@dimen/px16dp"
+            android:text=""
+            android:textColor="#626466"
+            android:textSize="@dimen/px30dp" />
+
+        <EditText
+            android:id="@+id/et_content"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/px88dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="@dimen/px40dp"
+            android:layout_marginTop="@dimen/px44dp"
+            android:layout_marginRight="@dimen/px40dp"
+            android:background="@null"
+            android:hint="输入新服务代号"
+            android:inputType="number"
+            android:lineSpacingExtra="@dimen/px12dp"
+            android:text=""
+            android:textColor="@color/color_232426"
+            android:textColorHint="@color/color_cccccc"
+            android:textSize="@dimen/px28dp"
+            android:visibility="gone" />
+
+        <View
+            android:id="@+id/line"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/px2dp"
+            android:layout_marginLeft="@dimen/px40dp"
+            android:layout_marginRight="@dimen/px40dp"
+            android:layout_marginBottom="@dimen/px44dp"
+            android:background="@color/color_f7f7f7"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/dialog_only_btn_sure"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/px80dp"
+            android:layout_marginLeft="@dimen/px40dp"
+            android:layout_marginRight="@dimen/px40dp"
+            android:layout_marginBottom="@dimen/px44dp"
+            android:background="@drawable/bg_ffbb99_border"
+            android:text="确定"
+            android:textColor="@color/color_FF6619"
+            android:textSize="@dimen/px30dp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/ll_operate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingLeft="@dimen/px44dp"
+            android:paddingRight="@dimen/px44dp"
+            android:paddingBottom="@dimen/px44dp">
+
+            <Button
+                android:id="@+id/dialog_btn_cancel"
+                android:layout_width="@dimen/px0dp"
+                android:layout_height="@dimen/px80dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_ededed_border"
+                android:text="取消"
+                android:textColor="#626466"
+                android:textSize="@dimen/px30dp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/dialog_btn_sure"
+                android:layout_width="@dimen/px0dp"
+                android:layout_height="@dimen/px80dp"
+                android:layout_marginLeft="@dimen/px32dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_ffbb99_border"
+                android:text="确定"
+                android:textColor="@color/color_FF6619"
+                android:textSize="@dimen/px30dp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

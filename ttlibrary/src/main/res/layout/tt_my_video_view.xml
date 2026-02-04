@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        android:id="@+id/iv_cover"
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"/>
+
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:src="@mipmap/tt_icon_my_video_play_num"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_cover"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_cover"
+        android:layout_margin="10dp"
+        />
+
+    <TextView
+        android:id="@+id/tv_play_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        app:layout_constraintLeft_toRightOf="@+id/img1"
+        app:layout_constraintTop_toTopOf="@+id/img1"
+        app:layout_constraintBottom_toBottomOf="@+id/img1"
+        android:layout_marginLeft="5dp"
+        android:textColor="@color/white"
+        />
+
+
+    <ImageView
+        android:id="@+id/iv_list_label"
+        android:layout_width="wrap_content"
+        android:layout_height="18dp"
+        android:src="@drawable/tt_img_joinlist_label"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_cover"
+        app:layout_constraintTop_toTopOf="@+id/iv_cover"
+        android:layout_marginTop="10dp"
+        />
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_333333"
+        android:textSize="14sp"
+        app:layout_constraintTop_toTopOf="@+id/iv_cover"
+        android:layout_marginTop="5dp"
+        app:layout_constraintLeft_toRightOf="@+id/iv_cover"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="10dp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        />
+
+
+    <LinearLayout
+        android:id="@+id/ll_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_cover"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_title"
+        >
+
+        <LinearLayout
+            android:id="@+id/ll_like"
+            style="@style/MyVideoItemMenuLayoutStyle"
+            android:layout_marginLeft="0dp">
+            <ImageView style="@style/MyVideoItemMenuIvStyle"
+                android:src="@mipmap/tt_icon_my_video_like"/>
+
+            <TextView
+                android:id="@+id/tv_like_num"
+                style="@style/MyVideoItemMenuTvStyle" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_comment"
+            style="@style/MyVideoItemMenuLayoutStyle">
+            <ImageView style="@style/MyVideoItemMenuIvStyle"
+                android:src="@mipmap/tt_icon_my_video_comment"/>
+
+            <TextView
+                android:id="@+id/tv_comment_num"
+                style="@style/MyVideoItemMenuTvStyle" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_share"
+            android:visibility="gone"
+            style="@style/MyVideoItemMenuLayoutStyle">
+            <ImageView style="@style/MyVideoItemMenuIvStyle" />
+
+            <TextView
+                android:id="@+id/tv_share_num"
+                style="@style/MyVideoItemMenuTvStyle" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_msg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="@color/color_ff4066"
+        android:lines="1"
+        android:maxLines="1"
+        android:ellipsize="end"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_title"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_cover"
+        />
+
+    <android.support.constraint.Barrier
+        android:id="@+id/barrier1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="top"
+        app:constraint_referenced_ids="tv_msg,ll_bottom"
+        />
+
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_title"
+        android:textSize="12sp"
+        android:textColor="@color/color_999999"
+        app:layout_constraintBottom_toTopOf="@+id/barrier1"
+        android:layout_marginBottom="5dp"
+        />
+
+    <ImageView
+        android:id="@+id/iv_del_video"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:padding="10dp"
+        android:src="@mipmap/tt_icon_my_video_del"
+        app:layout_constraintTop_toBottomOf="@+id/tv_title"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_marginRight="10dp"
+        />
+</android.support.constraint.ConstraintLayout>

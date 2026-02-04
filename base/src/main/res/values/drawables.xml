@@ -1,0 +1,7 @@
+<?main.res.xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+    <item type="drawable" name="common_white">@color/white</item>
+    <item type="drawable" name="common_press_color">@color/common_press_color</item>
+
+</resources>

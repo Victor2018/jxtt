@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout
+        android:id="@+id/refresh_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:srlEnableLoadMore="false"
+        >
+        <cn.tfb.msshop.ttlibrary.widget.StatusLayout
+            android:id="@+id/status_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:loadingLayout="@layout/tt_progress_loading_view"
+            app:netErrorLayout="@layout/tt_base_net_error_layout"
+            app:firstStatus="Loading"
+            >
+
+            <android.support.v7.widget.RecyclerView
+                android:id="@+id/recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                />
+        </cn.tfb.msshop.ttlibrary.widget.StatusLayout>
+
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+
+    <Button
+        android:id="@+id/btn_sub"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:background="@drawable/tt_home_town_dynamic_sub_bg"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        android:text="发布"
+        android:layout_gravity="right|bottom"
+        android:layout_marginBottom="45dp"
+        android:layout_marginRight="14dp"
+        android:visibility="gone"
+        />
+
+</android.support.design.widget.CoordinatorLayout>

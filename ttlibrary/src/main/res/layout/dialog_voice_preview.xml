@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <View
+        android:id="@+id/view_voicePreview"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/iv_voiceClose"
+        android:layout_width="wrap_content"
+        android:layout_height="16dp"
+        android:layout_gravity="right"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:src="@mipmap/tt_icon_close_white"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view_voicePreview" />
+
+    <android.support.v7.widget.CardView
+        android:id="@+id/cardView_voice"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="28dp"
+        android:layout_marginRight="24dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="6dp"
+        app:cardElevation="0dp"
+        app:layout_constraintDimensionRatio="650:830"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_voiceClose">
+
+        <ImageView
+            android:id="@+id/iv_voiceImg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="44dp"
+            android:layout_marginBottom="44dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/more_ranking_banner_bg" />
+
+        <RelativeLayout
+            android:id="@+id/rl_voicePlay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_gift_giving_preview_recording">
+
+            <ImageView
+                android:id="@+id/iv_voiceImgIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:adjustViewBounds="true"
+                android:background="@drawable/voice_playing_anim" />
+
+        </RelativeLayout>
+    </android.support.v7.widget.CardView>
+
+    <TextView
+        android:id="@+id/tv_voiceUse"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:background="@mipmap/icon_videolib_use"
+        android:gravity="center"
+        android:text="使用"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cardView_voice" />
+
+</android.support.constraint.ConstraintLayout>

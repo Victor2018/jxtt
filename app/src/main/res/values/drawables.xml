@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <item name="common_white" type="drawable">#ffffffff</item>
+    <item name="common_press_color" type="drawable">@color/common_press_color</item>
+    <item name="common_transparent" type="drawable">#00000000</item>
+    <item name="common_black_transparent" type="drawable">#41000000</item>
+    <item name="light_gray" type="drawable">@color/light_gray</item>
+    <item type="drawable" name="common_white_transparent">@color/common_white_transparent</item>
+
+</resources>

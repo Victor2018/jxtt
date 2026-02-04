@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <RelativeLayout
+        android:id="@+id/rl_searchTitle"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_margin="10dp"
+        android:background="@drawable/shape_search_topic_bg">
+
+        <ImageView
+            android:id="@+id/iv_searchBack"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerVertical="true"
+            android:adjustViewBounds="true"
+            android:paddingLeft="14dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:src="@mipmap/ic_back_black" />
+
+        <EditText
+            android:id="@+id/et_searchListEnter"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="10dp"
+            android:layout_toLeftOf="@+id/tv_searchListEnter_search"
+            android:layout_toRightOf="@+id/iv_searchBack"
+            android:background="@null"
+            android:hint="搜索您想要的"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:lines="1"
+            android:paddingLeft="14dp"
+            android:textColor="@color/color_333333"
+            android:textColorHint="@color/color_999999"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_searchListEnter_search"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="8dp"
+            android:background="@mipmap/tt_icon_search_bt"
+            android:gravity="center"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:src="@mipmap/search_enter_close"
+            android:textColor="@color/white"
+            android:textSize="15sp" />
+
+        <!--            <ImageView-->
+        <!--                android:id="@+id/iv_searchListEnter_clear"-->
+        <!--                android:layout_width="wrap_content"-->
+        <!--                android:layout_height="match_parent"-->
+        <!--                android:layout_alignParentRight="true"-->
+        <!--                android:layout_centerVertical="true"-->
+        <!--                android:paddingLeft="10dp"-->
+        <!--                android:paddingRight="10dp"-->
+        <!--                android:src="@mipmap/search_enter_close"-->
+        <!--                android:visibility="visible" />-->
+    </RelativeLayout>
+
+    <android.support.v4.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/rl_searchTitle"
+        android:fillViewport="true"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingBottom="68dp">
+
+            <android.support.v7.widget.RecyclerView
+                android:id="@+id/recyclerView_searchList_enterHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:nestedScrollingEnabled="false"
+                android:overScrollMode="never">
+
+            </android.support.v7.widget.RecyclerView>
+
+            <TextView
+                android:id="@+id/tv_searchList_enter_all"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/recyclerView_searchList_enterHistory"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:paddingBottom="24dp"
+                android:text="全部搜索记录"
+                android:textColor="@color/color_999999"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+            <View
+                android:id="@+id/view_searchList_enter_line"
+                android:layout_width="match_parent"
+                android:layout_height="1px"
+                android:layout_below="@+id/tv_searchList_enter_all"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp"
+                android:background="@color/color_EEEEEE" />
+
+            <TextView
+                android:id="@+id/tv_searchList_enter_Hot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/view_searchList_enter_line"
+                android:layout_marginTop="16dp"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:text="搜索推荐"
+                android:textColor="@color/color_333333"
+                android:textSize="16sp" />
+
+            <cn.tfb.msshop.ttlibrary.widget.FlowView
+                android:id="@+id/flowView_searchList_enterHot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tv_searchList_enter_Hot"
+                android:layout_marginTop="16dp"
+                android:paddingLeft="15dp"
+                android:paddingTop="10dp"
+                android:paddingRight="15dp"
+                android:paddingBottom="10dp"
+                app:columnSpacing="10dp"
+                app:lineSpacing="10dp"
+                app:maxSize="8" />
+
+        </RelativeLayout>
+    </android.support.v4.widget.NestedScrollView>
+
+    <RelativeLayout
+        android:id="@+id/rl_searchEnter_recoding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:background="@drawable/tt_search_icon_bg"
+            android:scaleType="fitXY" />
+
+        <ImageView
+            android:id="@+id/iv_searchEnter_recording"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_centerHorizontal="true"
+            android:adjustViewBounds="true"
+            android:scaleType="fitXY" />
+
+    </RelativeLayout>
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/recyclerView_searchList_enterInput"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/rl_searchTitle"
+        android:background="@color/white"
+        android:nestedScrollingEnabled="false"
+        android:overScrollMode="never"
+        android:visibility="gone">
+
+    </android.support.v7.widget.RecyclerView>
+
+    <ImageView
+        android:id="@+id/iv_searchList_anim"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_alignTop="@+id/rl_searchEnter_recoding"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="-150dp"
+        android:visibility="visible" />
+</RelativeLayout>

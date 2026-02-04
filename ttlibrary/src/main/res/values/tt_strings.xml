@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 他们与汉字换算关系就是1个汉字 = 4个&#160; = 4个&#8197; = 1个&#12288; = 2个&#8194;    -->
+
+
+    <string name="tt_string_agreement">本人已查阅并同意遵守《“家乡头条”用户隐私政策》</string>
+    <string name="tt_agreement_title">“家乡头条”用户隐私政策</string>
+    <string name="ugc_delete">删除</string>
+    <string name="ugc_video_join">视频合成</string>
+    <string name="ucg_video_drag_sort">视频将按照列表顺序进行合成，您可以长按拖动进行片段顺序调整。</string>
+    <string name="ugc_video_join_preview">片段合成预览</string>
+
+    <string name="app_name">lib_tcvideoediter</string>
+    <string name="ugc_video_edit">编辑视频</string>
+    <string name="ugc_video_edit_segment">请拖拽两侧滑块选择剪裁区域</string>
+    <string name="ugc_video_repeate_segment">设置重复的片段</string>
+    <string name="ugc_video_reverse">开启视频倒放</string>
+    <string name="ugc_video_editer_set_speed">设置慢速片段</string>
+    <string name="ugc_video_editer_bubble">气泡字幕</string>
+    <string name="ugc_video_pre_process">视频预处理</string>
+    <string name="ugc_video_editer_set_transition_type">设置转场类型</string>
+    <string name="ugc_bgm_start_position">当前从%1$s开始</string>
+    <string name="ugc_tc_bgm_setting_fragment_video_edit_failed">视频编辑失败</string>
+    <string name="ugc_tc_bgm_setting_fragment_background_sound_only_supports_mp3_or_m4a_format">背景音仅支持MP3或M4A格式</string>
+    <string name="ugc_tc_video_effect_activity_status_is_abnormal_finish_editing">状态异常，结束编辑</string>
+    <string name="ugc_music_empty">空空如也</string>
+    <string name="ugc_music_loading">正在加载本地音乐...</string>
+    <string name="tt_string_add_station_title_user_name">姓&#8194;&#8194;名：</string>
+    <string name="isCancelFollow">是否取消关注</string>
+    <string name="tt_video_play_seek_time_string">%1$s&#160;&#160;/&#160;&#160;%2$s</string>
+</resources>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/tt_bg_inivate_friends_gift">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/rl_title"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/tt_inivate_friends_gift" />
+
+        <LinearLayout
+            android:layout_marginTop="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:paddingLeft="26dp"
+            android:paddingRight="26dp"
+            android:paddingTop="26dp"
+            android:paddingBottom="36dp"
+            android:background="@drawable/shape_white_bg"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_inviteFriendsGift_last"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/tt_bg_inivate_friends_gift_content"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:textColor="@color/color_FFBE3D09"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:id="@+id/tv_inviteFriendsGift_put"
+                android:text=""
+                android:textColor="@color/color_FF333333"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:id="@+id/iv_inviteFriendsGift_share"
+                android:layout_marginTop="52dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/tt_bg_inivate_friends_gift_bt"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:adjustViewBounds="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/tt_invite_friends_gift_banner" />
+
+    <RelativeLayout
+        android:id="@+id/rl_title"
+        android:layout_width="match_parent"
+        android:layout_height="78dp"
+        android:background="@color/transparent"
+        android:paddingTop="20dp">
+
+        <ImageView
+            android:id="@+id/iv_inviteBack"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingLeft="18dp"
+            android:paddingRight="18dp"
+            android:src="@mipmap/back_icon_white" />
+
+        <!--        <ImageView-->
+        <!--            android:id="@+id/iv_rankingMoreShare"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="match_parent"-->
+        <!--            android:layout_alignParentRight="true"-->
+        <!--            android:paddingLeft="18dp"-->
+        <!--            android:paddingRight="18dp"-->
+        <!--            android:src="@mipmap/topic_share" />-->
+    </RelativeLayout>
+
+    <!--<cn.tfb.msshop.ttlibrary.widget.ProgressActivity-->
+    <!--android:id="@+id/common_list_progress"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="match_parent"-->
+    <!--app:emptyBackgroundColor="@color/color_161823"-->
+    <!--android:visibility="gone">-->
+    <!---->
+    <!--</cn.tfb.msshop.ttlibrary.widget.ProgressActivity>-->
+</RelativeLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/tt_comment_dialog_bg">
+
+    <ImageView
+        android:id="@+id/iv_close"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:padding="8dp"
+        android:src="@mipmap/tt_icon_close_gray"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginRight="10dp"
+        />
+
+    <ImageView
+        android:id="@+id/iv_head"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@mipmap/tt_img_apply_head"
+        android:layout_marginTop="144dp"
+        android:layout_centerHorizontal="true"
+        />
+
+    <TextView
+        android:id="@+id/tv_msg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="申请做家乡站长，即可发布家乡头条啦！"
+        android:textSize="14sp"
+        android:textColor="@color/color_333333"
+        android:layout_below="@+id/iv_head"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        />
+
+    <TextView
+        android:id="@+id/btn_agree"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/color_ff6619"
+        android:layout_below="@+id/tv_msg"
+        android:layout_marginTop="200dp"
+        android:textSize="14sp"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:text="确认申请"
+        />
+
+</RelativeLayout>

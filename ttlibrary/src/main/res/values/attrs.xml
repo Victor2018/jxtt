@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <declare-styleable name="TabIndicator">
+        <attr name="tab_textColor" format="color" />
+        <attr name="tab_selectTextColor" format="color" />
+        <attr name="tab_textSize" format="dimension" />
+        <attr name="tab_indicatorHeight" format="dimension" />
+        <attr name="tab_indicatorWidth" format="dimension" />
+        <attr name="tab_indicatorColor" format="color" />
+        <attr name="tab_adjustMode" format="boolean" />
+        <attr name="tab_selectTextSize" format="dimension"/>
+        <attr name="tab_line_yOffset" format="dimension"/>
+    </declare-styleable>
+
+    <declare-styleable name="SampleProgressButton">
+        　　
+        <attr name="sampleProgressButtonBackgroundColor" format="color" />
+        　　
+        <attr name="sampleProgressButtonForegroundColor" format="color" />
+
+        <attr name="sampleProgressButtonNormalColor" format="color" />
+        　　
+        <attr name="sampleProgressButtonTextcolor" format="color" />
+        　　
+        <attr name="sampleProgressButtonMax" format="integer" />
+        　　
+        <attr name="sampleProgressButtonProgress" format="integer" />
+        　　
+        <attr name="sampleProgressButtonTextSize" format="dimension" />
+        　　
+        <attr name="sampleProgressButtonText" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="CircleProgressBar">
+        <attr name="line_count" format="integer|reference" />
+        <attr name="line_width" format="dimension|reference" />
+        <attr name="progress_start_color" format="color|reference" />
+        <attr name="progress_end_color" format="color|reference" />
+        <attr name="cp_text_color" format="color|reference" />
+        <attr name="cp_text_size" format="dimension|reference" />
+        <attr name="progress_stroke_width" format="dimension|reference" />
+        <attr name="progress_background_color" format="color|reference" />
+        <attr name="progress_start_degree" format="integer|reference" />
+        <attr name="drawBackgroundOutsideProgress" format="boolean|reference" />
+
+        <attr name="style">
+            <enum name="line" value="0" />
+            <enum name="solid" value="1" />
+            <enum name="solid_line" value="2" />
+        </attr>
+
+        <attr name="progress_shader">
+            <enum name="linear" value="0" />
+            <enum name="radial" value="1" />
+            <enum name="sweep" value="2" />
+        </attr>
+
+        <attr name="progress_stroke_cap">
+            <enum name="butt" value="0" />
+            <enum name="round" value="1" />
+            <enum name="square" value="2" />
+        </attr>
+
+    </declare-styleable>
+
+
+    <declare-styleable name="DrawTextView">
+        <attr name="drawHeight" format="dimension" />
+        <attr name="drawWidth" format="dimension" />
+        <attr name="drawLeft" format="reference" />
+        <attr name="drawRight" format="reference" />
+        <attr name="drawTop" format="reference" />
+        <attr name="drawBottom" format="reference" />
+    </declare-styleable>
+
+
+    <declare-styleable name="MyTitleBarView">
+        <attr name="bar_height" format="dimension" />
+        <attr name="title_size" format="dimension" />
+        <attr name="title_color" format="color" />
+        <attr name="title_text" format="string" />
+        <attr name="leftimg_padding" format="dimension" />
+        <attr name="title_bold" format="boolean" />
+        <attr name="rightimg_padding" format="dimension" />
+        <attr name="righttv_padding" format="dimension" />
+        <attr name="righttv_size" format="dimension" />
+        <attr name="righttv_color" format="color|reference" />
+        <attr name="righttv_text" format="string" />
+        <attr name="left_img" format="reference" />
+        <attr name="right_img" format="reference" />
+        <attr name="img_foreground" format="reference|color" />
+    </declare-styleable>
+
+    <declare-styleable name="ProgressActivity">
+        <attr name="loadingProgressBarWidth" format="dimension" />
+        <attr name="loadingProgressBarHeight" format="dimension" />
+        <attr name="loadingBackgroundColor" format="color" />
+        <attr name="emptyImageWidth" format="dimension" />
+        <attr name="emptyImageHeight" format="dimension" />
+        <attr name="emptyTitleTextSize" format="dimension" />
+        <attr name="emptyContentTextSize" format="dimension" />
+        <attr name="emptyTitleTextColor" format="color" />
+        <attr name="emptyContentTextColor" format="color" />
+        <attr name="emptyBackgroundColor" format="color" />
+        <attr name="errorImageWidth" format="dimension" />
+        <attr name="errorImageHeight" format="dimension" />
+        <attr name="errorTitleTextSize" format="dimension" />
+        <attr name="errorContentTextSize" format="dimension" />
+        <attr name="errorTitleTextColor" format="color" />
+        <attr name="errorContentTextColor" format="color" />
+        <attr name="errorButtonTextColor" format="color" />
+        <attr name="errorBackgroundColor" format="color" />
+    </declare-styleable>
+
+
+    <declare-styleable name="TCLayerOperationView">
+        <attr name="src" format="reference" />            <!-- 用于缩放旋转的图标 -->
+        <attr name="editable" format="boolean" />          <!-- 是否处于可编辑状态 -->
+        <attr name="frameColor" format="color" />         <!-- 边框颜色 -->
+        <attr name="frameWidth" format="dimension" />     <!-- 边框线宽度 -->
+        <attr name="framePadding" format="dimension" />   <!-- 边框与图片的间距 -->
+        <attr name="degree" format="float" />             <!-- 旋转角度 -->
+        <attr name="scale" format="float" />              <!-- 缩放比例 -->
+        <attr name="controlDrawable" format="reference" /> <!-- 控制图标 -->
+        <attr name="editDrawable" format="reference" />   <!--编辑图标位置-->
+        <attr name="deleteDrawable" format="reference" /> <!--删除图标位置-->
+        <attr name="controlLocation">                     <!-- 控制图标的位置 -->
+            <enum name="left_top" value="0" />
+            <enum name="right_top" value="1" />
+            <enum name="right_bottom" value="2" />
+            <enum name="left_bottom" value="3" />
+        </attr>
+        <attr name="editLocation">                     <!-- 编辑图标的位置 -->
+            <enum name="left_top" value="0" />
+            <enum name="right_top" value="1" />
+            <enum name="right_bottom" value="2" />
+            <enum name="left_bottom" value="3" />
+        </attr>
+        <attr name="deleteLocation">                     <!-- 删除图标的位置 -->
+            <enum name="left_top" value="0" />
+            <enum name="right_top" value="1" />
+            <enum name="right_bottom" value="2" />
+            <enum name="left_bottom" value="3" />
+        </attr>
+    </declare-styleable>
+
+
+    <declare-styleable name="SwipeMenuLayout">
+        <attr name="leftViewId" format="reference" />
+        <attr name="rightViewId" format="reference" />
+        <attr name="contentViewId" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="RangeSlider">
+        <attr name="lineHeight" format="dimension" />
+        <attr name="thumbWidth" format="dimension" />
+        <attr name="lineColor" format="color" />
+        <attr name="maskColor" format="color" />
+        <attr name="tickCount" format="integer" />
+        <attr name="leftThumbIndex" format="integer" />
+        <attr name="rightThumbIndex" format="integer" />
+        <attr name="leftThumbDrawable" format="reference" />
+        <attr name="rightThumbDrawable" format="reference" />
+        <attr name="midThumbDrawable" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="NumberProgressBar">
+        <attr name="progress_current" format="integer" />
+        <attr name="progress_max" format="integer" />
+        <attr name="progress_unreached_color" format="color" />
+        <attr name="progress_reached_color" format="color" />
+        <attr name="progress_reached_bar_height" format="dimension" />
+        <attr name="progress_unreached_bar_height" format="dimension" />
+        <attr name="progress_text_size" format="dimension" />
+        <attr name="progress_text_color" format="color" />
+        <attr name="progress_text_offset" format="dimension" />
+        <attr name="progress_text_visibility" format="enum">
+            <enum name="visible" value="0" />
+            <enum name="invisible" value="1" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="TCReversalSeekBar">
+        <attr name="rs_pointerBackground" format="reference" />
+        <attr name="rs_backgroundColor" format="color" />
+        <attr name="rs_progressColor" format="color" />
+        <attr name="rs_progress" format="float" />
+    </declare-styleable>
+
+    <declare-styleable name="absProgressBar">
+        <attr name="progress" format="integer" />
+        <attr name="backgroundColor" format="reference|color" />
+        <attr name="textColor" format="reference|color" />
+    </declare-styleable>
+
+    <declare-styleable name="progressBar">
+        <attr name="startFillColor" format="reference|color" />
+        <attr name="middleFillColor" format="reference|color" />
+        <attr name="endFillColor" format="reference|color" />
+        <attr name="arrowPointColor" format="reference|color" />
+        <attr name="arrowPointRadius" format="dimension|reference" />
+    </declare-styleable>
+
+    <declare-styleable name="floatTextProgressBar">
+        <attr name="triangleColor" format="reference|color" />
+        <attr name="rectColor" format="reference|color" />
+        <attr name="fillColor" format="reference|color" />
+    </declare-styleable>
+
+    <declare-styleable name="RangeSeekBar">
+        <attr name="rsb_pointerBackground" format="reference" />
+        <attr name="rsb_backgroundColor" format="color" />
+        <attr name="rsb_progressColor" format="color" />
+        <attr name="rsb_range" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="TCTouchSeekBar">
+        <!--默认刻度图片-->
+        <attr name="tsb_dotDefault" format="reference" />
+        <!--选中的刻度图片-->
+        <attr name="tsb_dotChecked" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="TCPointSeekBar">
+        <attr name="psb_thumbBackground" format="reference" />
+        <attr name="psb_backgroundColor" format="color" />
+        <attr name="psb_progressColor" format="color" />
+        <attr name="psb_progress" format="integer" />
+        <attr name="psb_max" format="integer" />
+        <attr name="psb_progressHeight" format="dimension" />
+    </declare-styleable>
+
+    <!-- 标题模板自定义属性 -->
+    <declare-styleable name="TCActivityTitle">
+        <!-- 标题文案 -->
+        <attr name="titleText" format="string" />
+        <!-- 是否有back按钮 -->
+        <attr name="canBack" format="boolean" />
+        <!-- back按钮文案 -->
+        <attr name="backText" format="string" />
+        <!-- 右侧更多功能按钮文字 -->
+        <attr name="moreText" format="string" />
+    </declare-styleable>
+
+
+    <declare-styleable name="FlowView">
+        <attr name="lineSpacing" format="dimension" />
+        <attr name="columnSpacing" format="dimension" />
+        <attr name="maxLine" format="integer" />
+        <attr name="maxSize" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="TTCutterVideoView">
+        <attr name="itemWidth" format="dimension" />
+        <attr name="itemHeight" format="dimension" />
+        <attr name="itemSize" format="integer" />
+        <attr name="seekWidth" format="dimension" />
+        <attr name="seekHeight" format="dimension" />
+        <attr name="seekLineColor" format="color|reference" />
+        <attr name="seekLineHeight" format="dimension" />
+        <attr name="leftSeek" format="reference" />
+        <attr name="rightSeek" format="reference" />
+        <attr name="showBottomValue" format="boolean"/>
+        <attr name="bottomValueSize" format="dimension"/>
+        <attr name="bottomValueColor" format="color|reference"/>
+        <attr name="bottomValuePadding" format="dimension"/>
+    </declare-styleable>
+    <declare-styleable name="CharIndexView">
+        <!-- 	banner背影色  	 -->
+        <!-- 索引字大小 -->
+        <attr name="indexTextSize" format="dimension" />
+        <!-- 字颜色 -->
+        <attr name="charTextColor" format="color" />
+        <!-- 索引字颜色 -->
+        <attr name="indexTextColor" format="color" />
+    </declare-styleable>
+    <declare-styleable name="TextBannerViewStyle">
+        <attr name="setInterval" format="integer|reference" />
+        <attr name="setAnimDuration" format="integer|reference" />
+        <attr name="setTextSize" format="dimension|reference" />
+        <attr name="setTextColor" format="color|reference" />
+        <attr name="setSingleLine" format="boolean" />
+
+        <attr name="setFlags">
+            <enum name="strike" value="0" />
+            <enum name="underline" value="1" />
+        </attr>
+        <attr name="setGravity">
+            <enum name="left" value="0" />
+            <enum name="center" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+        <attr name="setDirection">
+            <enum name="bottom_to_top" value="0" />
+            <enum name="top_to_bottom" value="1" />
+            <enum name="right_to_left" value="2" />
+            <enum name="left_to_right" value="3" />
+        </attr>
+        <attr name="setTypeface">
+            <enum name="normal" value="0" />
+            <enum name="bold" value="1" />
+            <enum name="italic" value="2" />
+            <enum name="italic_bold" value="3" />
+        </attr>
+    </declare-styleable>
+
+
+    <declare-styleable name="FoldImageView">
+        <attr name="foldSize" format="dimension" />          <!-- 叠加大小  -->
+        <attr name="imageSize" format="dimension" />         <!-- 图片大小  -->
+        <attr name="android:orientation" />                  <!-- 布局方向  -->
+    </declare-styleable>
+
+    <declare-styleable name="ControlDrawableTextView">
+        <attr name="leftDrawWidth" format="dimension" />
+        <attr name="leftDrawHeight" format="dimension" />
+        <attr name="topDrawWidth" format="dimension" />
+        <attr name="topDrawHeight" format="dimension" />
+        <attr name="rightDrawWidth" format="dimension" />
+        <attr name="rightDrawHeight" format="dimension" />
+        <attr name="bottomDrawWidth" format="dimension" />
+        <attr name="bottomDrawHeight" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="BottomSheetCoordinatorLayout">
+        <attr name="appBarLayout" format="reference" />
+    </declare-styleable>
+    <declare-styleable name="PileLayout">
+        <attr name="PileLayout_vertivalSpace" format="dimension" />
+        <attr name="PileLayout_pileWidth" format="dimension" />
+    </declare-styleable>
+    <declare-styleable name="CircleBorderImageView">
+        <attr name="aiv_TextSizeRatio" format="reference|float" />
+        <attr name="aiv_TextMaskRatio" format="reference|float" />
+        <attr name="aiv_BoarderColor" format="reference|color" />
+        <attr name="aiv_TextColor" format="reference|color" />
+        <attr name="aiv_BoarderWidth" format="reference|dimension" />
+        <attr name="aiv_ShowBoarder" format="reference|boolean" />
+        <attr name="aiv_CornerRadius" format="reference|dimension" />
+    </declare-styleable>
+    <declare-styleable name="RoundRectImageView">
+        <attr name="rriv_CornerRadius" format="reference|dimension" />
+        <attr name="rriv_shape_color" format="color"/>
+    </declare-styleable>
+
+    <declare-styleable name="SlidingUpPanelLayout">
+        <attr name="umanoPanelHeight" format="dimension" />
+        <attr name="umanoShadowHeight" format="dimension" />
+        <attr name="umanoParallaxOffset" format="dimension" />
+        <attr name="umanoFadeColor" format="color" />
+        <attr name="umanoFlingVelocity" format="integer" />
+        <attr name="umanoDragView" format="reference" />
+        <attr name="umanoScrollableView" format="reference" />
+        <attr name="umanoOverlay" format="boolean" />
+        <attr name="umanoClipPanel" format="boolean" />
+        <attr name="umanoAnchorPoint" format="float" />
+        <attr name="umanoInitialState" format="enum">
+            <enum name="expanded" value="0" />
+            <enum name="collapsed" value="1" />
+            <enum name="anchored" value="2" />
+            <enum name="hidden" value="3" />
+        </attr>
+        <attr name="umanoScrollInterpolator" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="PagePointView">
+        <attr name="pointRadius" format="dimension" />
+        <attr name="pointSpace" format="dimension" />
+        <attr name="pointColor" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="SlideBottomLayout">
+        <attr name="handler_height" format="dimension"></attr>
+    </declare-styleable>
+
+    <declare-styleable name="RefreshRelativeLayout">
+        <attr name="refreshOrientation">
+            <enum name="horizontal" value="0" />
+            <enum name="vertical" value="1" />
+        </attr>
+        <attr name="positiveDragEnable" format="boolean" />
+        <attr name="negativeDragEnable" format="boolean" />
+        <attr name="positiveEnable" format="boolean" />
+        <attr name="negativeEnable" format="boolean" />
+        <attr name="isPositiveOverlay" format="boolean" />
+        <attr name="isNegativeOverlay" format="boolean" />
+        <attr name="positive_refresher_type">
+            <enum name="PROGRESSOR" value="0" />
+            <enum name="ARROW_WITH_WHITETEXT" value="1" />
+            <enum name="ARROW_WITH_GRAYTEXT" value="2" />
+            <enum name="HORIZONTAL_PROGRESSOR" value="3" />
+        </attr>
+        <attr name="negative_refresher_type">
+            <enum name="PROGRESS_WITH_NODATA" value="0" />
+            <enum name="PROGRESS_WITH_NODATA_OVERLAY" value="1" />
+            <enum name="HORIZONTAL_PROGRESSOR" value="2" />
+            <enum name="HORIZONTAL_LOADMORE" value="3" />
+            <enum name="HORIZONTAL_LOADMORE_TEST" value="4" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="BottomSheetLayout">
+        <attr name="collapsedHeight" format="dimension" />
+    </declare-styleable>
+
+    <declare-styleable name="RateWaveView">
+        <attr name="bar_color" format="reference|color"></attr>
+        <attr name="cover_bar_color" format="reference|color"></attr>
+        <attr name="background_color" format="reference|color"></attr>
+    </declare-styleable>
+
+    <declare-styleable name="Indicator">
+        <attr name="bar_num" format="integer" />
+        <attr name="duration" format="integer" />
+        <attr name="indicator_bar_color" format="color" />
+        <attr name="step_num" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="SameSpacingLayout">
+        <attr name="spacingSize" format="integer" />
+        <attr name="same_lineSpacing" format="dimension"/>
+    </declare-styleable>
+
+    <declare-styleable name="TTTabCentreBar">
+        <attr name="itemCount" format="integer" />
+        <attr name="centreViewWidth" format="dimension" />
+        <attr name="centreViewHeight" format="dimension" />
+        <attr name="itemLayout" format="reference" />
+        <attr name="centrVieweBg" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="StickyScrollView">
+        <attr name="stuckShadowHeight" format="dimension" />
+        <attr name="stuckShadowDrawable" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="RecordingView">
+        <!--录制最小时间-->
+        <attr name="minTime" format="integer" />
+        <!--录制最大时间-->
+        <attr name="maxTime" format="integer" />
+        <!--内圆颜色-->
+        <attr name="innerCircleColor" format="color" />
+        <!--外圆颜色-->
+        <attr name="annulusColor" format="color" />
+        <!--进度条颜色-->
+        <attr name="progressColor" format="color" />
+        <!--内圆半径-->
+        <attr name="innerCircleRadius" format="dimension" />
+        <!--外圆半径-->
+        <attr name="excircleRadius" format="dimension" />
+    </declare-styleable>
+    
+    <declare-styleable name="SlideViewPager">
+        <attr name="svp_enabledSlide" format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="TTVideoPlayer">
+        <attr name="ttplayer_enabledLimitSize" format="boolean"/>
+        <attr name="ttplayer_maxWidth" format="float"/>
+        <attr name="ttplayer_maxHeight" format="float"/>
+    </declare-styleable>
+
+    <declare-styleable name="TTRecordButton">
+        <attr name="tt_rb_centreSize" format="dimension"/>
+        <attr name="tt_rb_centreSelectedSize" format="dimension"/>
+        <attr name="tt_rb_ringNoneSize" format="dimension"/>
+        <attr name="tt_rb_ringSelectorSize" format="dimension"/>
+        <attr name="tt_rb_ringSelectorMaxSize" format="dimension"/>
+        <attr name="tt_rb_ringDstSize" format="dimension"/>
+        <attr name="tt_rb_ringDstMaxSize" format="dimension"/>
+        <attr name="tt_rb_centreNoneColor" format="color"/>
+        <attr name="tt_rb_centreSelectedColor" format="color"/>
+        <attr name="tt_rb_ringNoneColor" format="color"/>
+        <attr name="tt_rb_ringSelectedColor" format="color"/>
+        <attr name="tt_rb_ringSelectedMaxColor" format="color"/>
+        <attr name="tt_rb_centreDrawable" format="reference"/>
+        <attr name="tt_rb_centreDrawableWidth" format="dimension"/>
+        <attr name="tt_rb_centreDrawableHeight" format="dimension"/>
+    </declare-styleable>
+
+    <!--文字描边-->
+    <declare-styleable name="StrokeTextView">
+        <attr name="outerColor" format="color|reference" />
+        <attr name="innnerColor" format="color|reference" />
+    </declare-styleable>
+
+    <declare-styleable name="TTVideoSeekBar">
+        <attr name="ttSeek_pick_progressDrawable" format="reference"/>
+        <attr name="ttSeek_pick_height" format="dimension"/>
+        <attr name="android:thumb"/>
+        <attr name="android:layout_height"/>
+        <attr name="android:maxHeight"/>
+        <attr name="ttSeek_pick_maxHeight" format="dimension"/>
+    </declare-styleable>
+
+    <declare-styleable name="MarqueeViewStyle">
+        <attr name="mvInterval" format="integer|reference"/>
+        <attr name="mvAnimDuration" format="integer|reference"/>
+        <attr name="mvTextSize" format="dimension|reference"/>
+        <attr name="mvTextColor" format="color|reference"/>
+        <attr name="mvSingleLine" format="boolean"/>
+        <attr name="mvFont" format="reference"/>
+        <attr name="mvGravity">
+            <enum name="left" value="0"/>
+            <enum name="center" value="1"/>
+            <enum name="right" value="2"/>
+        </attr>
+        <attr name="mvDirection">
+            <enum name="bottom_to_top" value="0"/>
+            <enum name="top_to_bottom" value="1"/>
+            <enum name="right_to_left" value="2"/>
+            <enum name="left_to_right" value="3"/>
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="LoopView">
+        <attr name="pickerLineColor" format="color"/>
+        <attr name="topBottomTextColor" format="color"/>
+        <attr name="centerTextColor" format="color"/>
+        <attr name="textSize" format="dimension"/>
+        <attr name="canLoop" format="boolean"/>
+        <attr name="initPosition" format="integer"/>
+        <attr name="drawItemCount" format="integer"/>
+    </declare-styleable>
+
+    <declare-styleable name="StatusLayout">
+        <attr name="emptyLayout" format="reference" />
+        <attr name="loadingLayout" format="reference" />
+        <attr name="netErrorLayout" format="reference" />
+        <attr name="firstStatus" format="enum">
+            <enum name="Loading" value="1" />
+            <enum name="NetError" value="2" />
+            <enum name="Empty" value="3" />
+            <enum name="Context" value="0" />
+        </attr>
+    </declare-styleable>
+
+    <declare-styleable name="FlowLayout">
+        <attr name="flFlow" format="boolean"/>
+        <attr name="flChildSpacing" format="enum|dimension">
+            <enum name="auto" value="-65536"/>
+        </attr>
+        <attr name="flMinChildSpacing" format="dimension"/>
+        <attr name="flChildSpacingForLastRow" format="enum|dimension">
+            <enum name="auto" value="-65536"/>
+            <enum name="align" value="-65537"/>
+        </attr>
+        <attr name="flRowSpacing" format="enum|dimension">
+            <enum name="auto" value="-65536"/>
+        </attr>
+        <attr name="flRtl" format="boolean"/>
+        <attr name="flMaxRows" format="integer"/>
+        <attr name="flRowVerticalGravity" format="enum">
+            <enum name="auto" value="-65536"/>
+            <enum name="top" value="0x30"/>
+            <enum name="center" value="0x10"/>
+            <enum name="bottom" value="0x50"/>
+        </attr>
+        <attr name="android:gravity"/>
+    </declare-styleable>
+
+    <declare-styleable name="ExpandableTextView">
+        <attr name="animation_duration" format="integer"/>
+    </declare-styleable>
+
+    <declare-styleable name="MultiWaveHeader">
+        <attr name="mwhWaveHeight" format="dimension"/>
+        <attr name="mwhStartColor" format="color"/>
+        <attr name="mwhCloseColor" format="color"/>
+        <attr name="mwhIsRunning" format="boolean"/>
+        <attr name="mwhEnableFullScreen" format="boolean"/>
+        <attr name="mwhColorAlpha" format="fraction|float"/>
+        <attr name="mwhProgress" format="fraction|float"/>
+        <attr name="mwhVelocity" format="fraction|float"/>
+        <attr name="mwhGradientAngle" format="integer"/>
+        <attr name="mwhCornerRadius" format="dimension"/>
+        <attr name="mwhWaves"/>
+        <attr name="mwhShape"/>
+    </declare-styleable>
+
+    <declare-styleable name="TopValueSeekBar">
+        <attr name="tvs_value_padding" format="dimension"/>
+        <attr name="android:textSize"/>
+        <attr name="android:textColor"/>
+        <attr name="android:textStyle"/>
+    </declare-styleable>
+
+    <declare-styleable name="SquareBottomSheetLayout">
+        <attr name="squareCollapsedHeight" format="dimension"/>
+    </declare-styleable>
+
+</resources>

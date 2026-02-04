@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.mvp.base.widget.ToolBarView
+        android:id="@+id/toolBarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:showShare="true"
+        app:rightTextColor = "@color/black"
+        app:rightText = "带货攻略"
+        app:titleName="选择视频" />
+
+    <cn.tfb.msshop.ttlibrary.widget.tabIndicator.TabIndicator
+        android:id="@+id/tabIndicator_selectVideo"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:background="@color/white"
+        app:layout_constraintTop_toBottomOf="@+id/toolBarView"
+        app:tab_selectTextColor="@color/color_ff6619"
+        app:tab_textColor="@color/color_555555"
+        app:tab_textSize="14sp" />
+
+    <android.support.v4.view.ViewPager
+        android:id="@+id/viewPager_selectVideo"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tabIndicator_selectVideo" />
+
+</android.support.constraint.ConstraintLayout>

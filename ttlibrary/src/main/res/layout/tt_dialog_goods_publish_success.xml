@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:background="@color/color_FF5D33"
+    >
+
+    <ImageView
+        android:id="@+id/iv_bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/dp_20"
+        android:src="@mipmap/tt_img_goods_publish_success_dialog_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="861:974"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <ImageView
+        android:id="@+id/iv_top"
+        android:layout_width="@dimen/dp_82"
+        android:layout_height="@dimen/dp_82"
+        android:layout_marginTop="@dimen/dp_36"
+        android:src="@mipmap/tt_icon_goods_publish_success_dialog_top"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_bg"
+        app:layout_constraintRight_toRightOf="@+id/iv_bg"
+        app:layout_constraintTop_toTopOf="@+id/iv_bg" />
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_30"
+        android:text="发布成功\n马上分享给好友"
+        android:textColor="@color/white"
+        android:textSize="@dimen/dp_45"
+        android:gravity="center"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_bg"
+        app:layout_constraintRight_toRightOf="@+id/iv_bg"
+        app:layout_constraintTop_toBottomOf="@+id/iv_top" />
+
+    <TextView
+        android:id="@+id/tv_msg"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_34"
+        android:gravity="center"
+        android:text="邀请好友购买 你就能赚取分润啦"
+        android:textColor="@color/white"
+        android:textSize="@dimen/dp_32"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_bg"
+        app:layout_constraintRight_toRightOf="@+id/iv_bg"
+        app:layout_constraintTop_toBottomOf="@+id/tv_title" />
+
+    <android.support.v4.widget.Space
+        android:id="@+id/space"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="@+id/iv_bg"
+        app:layout_constraintBottom_toBottomOf="@id/iv_bg"
+        app:layout_constraintVertical_bias="0.628"
+        />
+
+    <cn.tfb.msshop.ttlibrary.widget.ControlDrawableTextView
+        android:id="@+id/tv_wechat"
+        android:drawableTop="@mipmap/tt_icon_wechat"
+        style="@style/TTGoodPublishSuccessDialogMenuStyle"
+        android:text="微信邀请"
+        android:layout_marginTop="@dimen/dp_22"
+        android:layout_marginBottom="25dp"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_bg"
+        app:layout_constraintRight_toLeftOf="@+id/tv_moments"
+        app:layout_constraintTop_toBottomOf="@+id/space"
+        />
+
+
+    <cn.tfb.msshop.ttlibrary.widget.ControlDrawableTextView
+        android:id="@+id/tv_moments"
+        android:drawableTop="@mipmap/tt_icon_wechat_moments"
+        style="@style/TTGoodPublishSuccessDialogMenuStyle"
+        android:text="分享至朋友圈"
+        app:layout_constraintLeft_toRightOf="@+id/tv_wechat"
+        app:layout_constraintRight_toLeftOf="@+id/tv_qq"
+        app:layout_constraintTop_toTopOf="@+id/tv_wechat"
+        />
+
+    <cn.tfb.msshop.ttlibrary.widget.ControlDrawableTextView
+        android:id="@+id/tv_qq"
+        android:drawableTop="@mipmap/tt_icon_qq"
+        style="@style/TTGoodPublishSuccessDialogMenuStyle"
+        android:text="QQ邀请"
+        app:layout_constraintLeft_toRightOf="@+id/tv_moments"
+        app:layout_constraintRight_toLeftOf="@+id/tv_copy"
+        app:layout_constraintTop_toTopOf="@+id/tv_wechat"
+        />
+
+    <cn.tfb.msshop.ttlibrary.widget.ControlDrawableTextView
+        android:id="@+id/tv_copy"
+        android:drawableTop="@mipmap/tt_icon_copy_url"
+        style="@style/TTGoodPublishSuccessDialogMenuStyle"
+        android:text="复制链接"
+        app:layout_constraintLeft_toRightOf="@+id/tv_qq"
+        app:layout_constraintRight_toRightOf="@+id/iv_bg"
+        app:layout_constraintTop_toTopOf="@+id/tv_wechat"
+        />
+
+    <TextView
+        android:id="@+id/tv_close"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/dp_10"
+        android:text="暂不分享"
+        android:textSize="@dimen/dp_26"
+        android:textColor="@color/color_666666"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@+id/tv_wechat"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_bg"
+        app:layout_constraintRight_toRightOf="@+id/iv_bg"
+        />
+
+</android.support.constraint.ConstraintLayout>

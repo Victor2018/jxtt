@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/color_161823"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:id="@+id/rl_topicMoreItem_Title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <ImageView
+            android:id="@+id/iv_tv_topicMoreItemIcon"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:layout_centerVertical="true"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/topic_more_icon" />
+
+        <TextView
+            android:id="@+id/tv_topicMoreItem_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="6dp"
+            android:layout_toRightOf="@+id/iv_tv_topicMoreItemIcon"
+            android:ellipsize="end"
+            android:maxEms="11"
+            android:maxLines="1"
+            android:textColor="@color/color_fffffe"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_topicMoreItem_playSum"
+            android:layout_width="match_parent"
+            android:gravity="right"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="10dp"
+            android:layout_toRightOf="@+id/tv_topicMoreItem_title"
+            android:layout_toLeftOf="@+id/tv_topicMoreItem_title"
+            android:drawablePadding="6dp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textColor="@color/color_fffffe"
+            android:textSize="14sp" />
+
+    </RelativeLayout>
+
+    <cn.tfb.msshop.ttlibrary.widget.refresh.RefreshRelativeLayout
+        android:id="@+id/base_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="154dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="20dp"
+        android:paddingLeft="16dp"
+        app:isNegativeOverlay="false"
+        app:negativeDragEnable="true"
+        app:refreshOrientation="horizontal">
+
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/recycler_topicMoreItem"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+        </android.support.v7.widget.RecyclerView>
+    </cn.tfb.msshop.ttlibrary.widget.refresh.RefreshRelativeLayout>
+</LinearLayout>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@drawable/tt_msg_dialog_bg"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:layout_gravity="center_vertical"
+        android:visibility="visible">
+
+        <RelativeLayout
+            android:id="@+id/ll_location"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_weight="1.0"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="visible">
+
+            <cn.tfb.msshop.ttlibrary.widget.ControlDrawableTextView
+                android:id="@+id/location_tv"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:drawableLeft="@drawable/tt_icon_main_location_gray"
+                android:drawablePadding="5dp"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:text="未设置"
+                android:textColor="@color/color_333333"
+                android:layout_toLeftOf="@+id/set_location_btn"
+                android:textSize="13sp"
+                app:leftDrawWidth="11dp"
+                app:leftDrawHeight="13dp"
+                />
+
+            <TextView
+                android:id="@+id/set_location_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="10dp"
+                android:drawableRight="@mipmap/tt_icon_arrow"
+                android:drawablePadding="8dp"
+                android:gravity="center"
+                android:text="设置"
+                android:textColor="@color/color_999999"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/town_user_layout"
+            android:layout_width="160dp"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical|right"
+            android:visibility="gone"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/user_count_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0位家乡人"
+                android:textColor="@color/color_333333"
+                android:textSize="13sp" />
+
+            <cn.tfb.msshop.ttlibrary.widget.FoldImageView
+                android:id="@+id/fold_image_view"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:layout_marginLeft="5dp"
+                android:orientation="horizontal"
+                app:foldSize="10dp"
+                app:imageSize="24dp"/>
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="12dp"
+                android:layout_marginLeft="6dp"
+                android:src="@mipmap/tt_icon_arrow_orange" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</LinearLayout>

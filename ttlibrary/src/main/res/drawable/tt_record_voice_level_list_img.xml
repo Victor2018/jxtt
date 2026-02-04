@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/tt_icon_record_voice_level1" android:minLevel="0" android:maxLevel="200"/>
+    <item android:drawable="@drawable/tt_icon_record_voice_level2" android:minLevel="201" android:maxLevel="500"/>
+    <item android:drawable="@drawable/tt_icon_record_voice_level3" android:minLevel="501" android:maxLevel="900"/>
+    <item android:drawable="@drawable/tt_icon_record_voice_level4" android:minLevel="901" android:maxLevel="1500"/>
+    <item android:drawable="@drawable/tt_icon_record_voice_level5" android:minLevel="1501" android:maxLevel="1900"/>
+    <item android:drawable="@drawable/tt_icon_record_voice_level6" android:minLevel="1901"  android:maxLevel="2000"/>
+</level-list>

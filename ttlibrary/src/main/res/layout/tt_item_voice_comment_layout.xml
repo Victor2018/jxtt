@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="240dp"
+    android:layout_height="42dp"
+    android:orientation="horizontal"
+    android:id="@+id/parent"
+    >
+
+    <ImageView
+        android:id="@+id/item_voice_comment_user_pic"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/tt_icon_base_user_pic"
+        />
+
+    <LinearLayout
+        android:id="@+id/item_voice_comment_voice_layout"
+        android:layout_width="62dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="4dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@mipmap/tt_icon_voice_comment_bg"
+        >
+        
+        <ImageView
+            android:id="@+id/item_voice_comment_play_iv"
+            android:layout_width="12dp"
+            android:layout_height="14dp"
+            android:background="@drawable/voice_playing_anim"
+            />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/item_voice_comment_size_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:layout_gravity="end"
+            android:text="3''"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            />
+
+    </LinearLayout>
+
+</LinearLayout>

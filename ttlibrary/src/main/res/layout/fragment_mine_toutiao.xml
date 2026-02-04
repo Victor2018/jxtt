@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.scwang.smartrefresh.layout.SmartRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/common_list_refresh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_f7f7f7"
+    android:orientation="vertical">
+
+    <cn.tfb.msshop.ttlibrary.widget.ProgressActivity
+        android:id="@+id/common_list_progress"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/px136dp"
+                android:background="@color/white"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingLeft="@dimen/px24dp">
+
+                <TextView
+                    android:id="@+id/tv_hometown_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="@color/color_232426"
+                    android:textSize="@dimen/px24dp" />
+
+                <TextView
+                    android:id="@+id/tv_play_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/px20dp"
+                    android:text=""
+                    android:textColor="@color/color_232426"
+                    android:textSize="@dimen/px24dp" />
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/px100dp"
+                android:layout_marginTop="@dimen/px2dp"
+                android:background="@color/white"
+                android:paddingLeft="@dimen/px24dp"
+                android:paddingRight="@dimen/px24dp">
+
+                <TextView
+                    android:id="@+id/tv_video_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginTop="@dimen/px20dp"
+                    android:textColor="@color/color_232426"
+                    android:textSize="@dimen/px32dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_set"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginTop="@dimen/px20dp"
+                    android:text="设置"
+                    android:textColor="@color/color_ff6619"
+                    android:textSize="@dimen/px28dp" />
+            </RelativeLayout>
+
+            <android.support.v7.widget.RecyclerView
+                android:id="@+id/common_list_rv"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never" />
+        </LinearLayout>
+
+    </cn.tfb.msshop.ttlibrary.widget.ProgressActivity>
+</com.scwang.smartrefresh.layout.SmartRefreshLayout>

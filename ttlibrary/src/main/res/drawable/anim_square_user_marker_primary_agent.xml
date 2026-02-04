@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@mipmap/ic_square_user_marker_primary_agent_1" android:duration="200"></item>
+    <item android:drawable="@mipmap/ic_square_user_marker_primary_agent_2" android:duration="200"></item>
+    <item android:drawable="@mipmap/ic_square_user_marker_primary_agent_3" android:duration="200"></item>
+    <item android:drawable="@mipmap/ic_square_user_marker_primary_agent_4" android:duration="200"></item>
+    <item android:drawable="@mipmap/ic_square_user_marker_primary_agent_5" android:duration="200"></item>
+    <item android:drawable="@mipmap/ic_square_user_marker_primary_agent_6" android:duration="200"></item>
+    <item android:drawable="@mipmap/ic_square_user_marker_primary_agent_7" android:duration="200"></item>
+    <item android:drawable="@mipmap/ic_square_user_marker_primary_agent_8" android:duration="200"></item>
+    <item android:drawable="@mipmap/ic_square_user_marker_primary_agent_9" android:duration="200"></item>
+</animation-list>

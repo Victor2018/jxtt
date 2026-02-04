@@ -1,0 +1,17 @@
+{
+    "name":"waterAnimated",
+    "count": 6,
+    "period": 600,
+    "width": 564,
+    "height": 150,
+    "keyframe": 0,
+    "frameArray": [
+        {"picture":"waterAnimated0"},
+        {"picture":"waterAnimated1"},
+        {"picture":"waterAnimated2"},
+        {"picture":"waterAnimated3"},
+        {"picture":"waterAnimated4"},
+        {"picture":"waterAnimated5"}
+        ]
+}
+

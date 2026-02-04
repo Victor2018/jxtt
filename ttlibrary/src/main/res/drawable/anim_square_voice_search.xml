@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@mipmap/img_voice_search_bg_1" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_2" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_3" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_4" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_5" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_6" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_7" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_8" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_9" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_10" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_11" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_12" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_13" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_14" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_15" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_16" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_17" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_18" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_19" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_20" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_21" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_22" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_23" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_24" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_25" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_26" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_27" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_28" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_29" android:duration="30"></item>
+    <item android:drawable="@mipmap/img_voice_search_bg_30" android:duration="30"></item>
+</animation-list>

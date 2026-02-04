@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.mvp.base.widget.ToolBarView
+            android:id="@+id/toolBarView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:rightTextColor="@color/color_232426"
+            app:titleName="送礼说" />
+
+        <cn.tfb.msshop.ttlibrary.widget.tabIndicator.TabIndicator
+            android:id="@+id/tab_giftGiving"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:background="@color/white"
+            app:tab_selectTextColor="@color/color_ff6619"
+            app:tab_selectTextSize="16sp"
+            app:tab_textColor="@color/color_555555"
+            app:tab_textSize="16sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="@color/color_FFECECEC" />
+
+        <android.support.v4.view.ViewPager
+            android:id="@+id/viewPager_giftGiving"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_giftGiving_RecordingVoice"
+        android:layout_width="72dp"
+        android:layout_height="54dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerInParent="true"
+        android:layout_margin="26dp"
+        android:background="@drawable/bg_recording_voice_shape"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <ImageView
+            android:id="@+id/iv_videoLib_guide"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:adjustViewBounds="true"
+            android:scaleType="fitXY"
+            android:src="@mipmap/icon_add" />
+
+        <TextView
+            android:id="@+id/tv_giftGiving_RecordingVoice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="录制语音"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</RelativeLayout>

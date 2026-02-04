@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="false" android:drawable="@mipmap/tt_icon_video_like_none"/>
+    <item android:state_selected="true" android:drawable="@mipmap/tt_icon_video_like_selector"/>
+</selector>

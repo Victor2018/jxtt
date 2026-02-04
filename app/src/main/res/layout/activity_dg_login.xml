@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/all_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/ugc_statusbar_view_height"
+            android:background="@color/color_ff6619" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <View
+                android:id="@+id/v_bg"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/px88dp"
+                android:layout_below="@+id/iv_back"
+                android:background="@color/color_ff6619" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/px88dp"
+                android:background="@color/color_ff6619" />
+
+            <ImageView
+                android:id="@+id/iv_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingLeft="@dimen/px26dp"
+                android:paddingTop="@dimen/px24dp"
+                android:paddingRight="@dimen/px28dp"
+                android:paddingBottom="@dimen/px24dp"
+                android:src="@mipmap/icon_fanhui02_nav_nor" />
+
+            <ImageView
+                android:id="@+id/iv_logo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/px60dp"
+                android:src="@mipmap/icon_logo_dengluzhuce" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/px100dp"
+                android:paddingLeft="@dimen/px48dp"
+                android:paddingRight="@dimen/px48dp">
+
+                <RadioGroup
+                    android:id="@+id/rg_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/px100dp"
+                    android:orientation="horizontal"
+                    android:paddingTop="0.0dip"
+                    android:paddingBottom="0.0dip">
+
+                    <RadioButton
+                        android:id="@+id/rb_pwd"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_margin="0.0dip"
+                        android:background="@drawable/selector_filter_login"
+                        android:button="@null"
+                        android:checked="true"
+                        android:gravity="center"
+                        android:maxWidth="90.0dip"
+                        android:padding="3dip"
+                        android:text="密码登录"
+                        android:textColor="@color/selector_main_tab_color"
+                        android:textSize="@dimen/px32dp" />
+
+                    <RadioButton
+                        android:id="@+id/rb_sms"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="@dimen/px96dp"
+                        android:background="@drawable/selector_filter_login"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:maxWidth="90.0dip"
+                        android:padding="3dip"
+                        android:text="短信登录"
+                        android:textColor="@color/selector_main_tab_color"
+                        android:textSize="@dimen/px32dp" />
+                </RadioGroup>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/px2dp"
+                    android:layout_alignParentBottom="true"
+                    android:background="@color/line_color" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/ll_phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/px32dp"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:paddingLeft="@dimen/px48dp"
+                android:paddingRight="@dimen/px60dp">
+
+                <EditText
+                    android:id="@+id/et_phone"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/px100dp"
+                    android:layout_gravity="center"
+                    android:background="@null"
+                    android:hint="输入手机号码"
+                    android:inputType="number"
+                    android:maxLength="11"
+                    android:paddingLeft="@dimen/px10dp"
+                    android:paddingRight="@dimen/px100dp"
+                    android:singleLine="true"
+                    android:textColor="@color/color_232426"
+                    android:textColorHint="@color/color_999999"
+                    android:textSize="@dimen/px28dp" />
+
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/px2dp"
+                android:layout_marginLeft="@dimen/px48dp"
+                android:layout_marginRight="@dimen/px48dp"
+                android:background="@color/line_color" />
+
+            <LinearLayout
+                android:id="@+id/ll_pwd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/px48dp"
+                    android:paddingRight="@dimen/px60dp">
+
+                    <EditText
+                        android:id="@+id/et_password"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/px100dp"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:digits="0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLNMOPQRSTUVWXYZ."
+                        android:hint="请输入登录密码"
+                        android:inputType="textPassword"
+                        android:paddingLeft="@dimen/px10dp"
+                        android:paddingRight="@dimen/px10dp"
+                        android:singleLine="true"
+                        android:textColor="@color/color_232426"
+                        android:textColorHint="@color/color_999999"
+                        android:textSize="@dimen/px28dp" />
+
+                    <CheckBox
+                        android:id="@+id/cb_eye"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="@dimen/px20dp"
+                        android:button="@null"
+                        android:drawableRight="@drawable/cb_eye"
+                        android:drawablePadding="@dimen/px32dp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/px2dp"
+                    android:layout_marginLeft="@dimen/px48dp"
+                    android:layout_marginRight="@dimen/px48dp"
+                    android:background="@color/line_color" />
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/ll_sms"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/px48dp"
+                    android:paddingRight="@dimen/px60dp">
+
+                    <EditText
+                        android:id="@+id/et_sms_code"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/px100dp"
+                        android:layout_gravity="center"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:hint="请输入验证码"
+                        android:inputType="number"
+                        android:maxLength="6"
+                        android:paddingLeft="@dimen/px10dp"
+                        android:paddingRight="@dimen/px10dp"
+                        android:singleLine="true"
+                        android:textColor="@color/color_232426"
+                        android:textColorHint="@color/color_999999"
+                        android:textSize="@dimen/px28dp" />
+
+                    <TextView
+                        android:id="@+id/tv_get_code"
+                        android:layout_width="@dimen/px184dp"
+                        android:layout_height="@dimen/px64dp"
+                        android:background="@drawable/selector_sms_code"
+                        android:clickable="true"
+                        android:gravity="center"
+                        android:text=""
+                        android:textColor="@color/color_ff6619"
+                        android:textSize="@dimen/px24dp" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/px2dp"
+                    android:layout_marginLeft="@dimen/px48dp"
+                    android:layout_marginRight="@dimen/px48dp"
+                    android:background="@color/line_color" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_login"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/px100dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginLeft="@dimen/px48dp"
+                android:layout_marginTop="@dimen/px64dp"
+                android:layout_marginRight="@dimen/px48dp"
+                android:background="@drawable/bg_login_btn_shadow"
+                android:elevation="6dp"
+                android:text="登  录"
+                android:textColor="@color/white"
+                android:textSize="@dimen/px30dp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

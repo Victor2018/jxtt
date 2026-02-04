@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/selector_invite_white"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="14dp"
+        android:paddingTop="10dp"
+        android:paddingRight="30dp"
+        android:paddingBottom="10dp">
+
+        <!--<cn.tfb.msshop.ttlibrary.widget.CircleImageView-->
+        <!--android:id="@+id/iv_inviteFriends_item_userHead"-->
+        <!--android:layout_width="50dp"-->
+        <!--android:layout_height="50dp"-->
+        <!--android:scaleType="centerCrop"-->
+        <!--android:src="@drawable/circle_mail_friends"-->
+        <!--android:visibility="gone" />-->
+
+        <TextView
+            android:id="@+id/tv_inviteFriends_item_userHead"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:maxLength="2"
+            android:text="的時光"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tv_inviteFriends_item_userName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginRight="10dp"
+            android:layout_toRightOf="@+id/tv_inviteFriends_item_userHead"
+            android:textColor="@color/color_222222"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/iv_inviteFriends_item_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_inviteFriends_item_userName"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="2dp"
+            android:layout_toRightOf="@+id/tv_inviteFriends_item_userHead"
+            android:textColor="@color/color_a5a5a8"
+            android:textSize="14sp" />
+
+
+        <TextView
+            android:id="@+id/tv_inviteFriends_item_alreadyInvite"
+            android:layout_width="70dp"
+            android:layout_height="30dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            android:layout_marginLeft="6dp"
+            android:gravity="center"
+            android:text="已邀请"
+            android:textColor="@color/color_999999"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:id="@+id/ll_inviteMail_friends_status"
+            android:layout_width="70dp"
+            android:layout_height="30dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerInParent="true"
+            android:background="@drawable/selector_invite_orange"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="11dp"
+                android:layout_height="11dp"
+                android:layout_gravity="center"
+                android:src="@mipmap/icon_invite" />
+
+            <TextView
+                android:id="@+id/tv_inviteFriends_item_invite"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="6dp"
+                android:gravity="center"
+                android:text="邀请"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <View
+        android:id="@+id/view_item_line"
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="@color/color_ededed" />
+</LinearLayout>

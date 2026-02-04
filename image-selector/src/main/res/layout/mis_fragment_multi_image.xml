@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        >
+        <TextView
+            android:id="@+id/file_name"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:paddingLeft="15dp"
+            android:paddingRight="15dp"
+            android:lines="1"
+            android:ellipsize="end"
+            android:textSize="17sp"
+            android:textColor="@color/mis_black"
+            android:text="全部图片"
+            android:gravity="center"
+            android:drawablePadding="5dp"
+            android:drawableRight="@drawable/mis_file_popu_show_selector"
+            android:maxWidth="200dp"
+            />
+    </RelativeLayout>
+
+    <GridView
+        android:id="@+id/grid"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:horizontalSpacing="@dimen/mis_space_size"
+        android:layout_below="@+id/top_bar"
+        android:verticalSpacing="@dimen/mis_space_size"
+        android:paddingBottom="?android:attr/actionBarSize"
+        android:clipToPadding="false"
+        android:background="@color/mis_main_content"
+        android:numColumns="3"/>
+
+</RelativeLayout>

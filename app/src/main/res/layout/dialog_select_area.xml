@@ -1,0 +1,112 @@
+<?main.res.xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/px760dp"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/px100dp"
+            android:background="@color/white"
+            android:paddingLeft="@dimen/px32dp"
+            android:paddingRight="@dimen/px32dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:text="选择地区"
+                android:textSize="@dimen/px32dp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/iv_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:src="@mipmap/icon_guanbi_tanchuang" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/px100dp"
+            android:background="@color/color_f7f7f7"
+            android:orientation="horizontal"
+            android:paddingLeft="@dimen/px32dp"
+            android:paddingRight="@dimen/px32dp">
+
+            <TextView
+                android:id="@+id/tv_province"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/selector_area"
+                android:gravity="center"
+                android:text="请选择"
+                android:textColor="@color/selector_orange_or_black"
+                android:textSize="@dimen/px28dp" />
+
+            <TextView
+                android:id="@+id/tv_city"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/selector_area"
+                android:gravity="center"
+                android:text="请选择"
+                android:textColor="@color/selector_orange_or_black"
+                android:textSize="@dimen/px28dp"
+                android:visibility="invisible" />
+
+            <TextView
+                android:id="@+id/tv_area"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/selector_area"
+                android:gravity="center"
+                android:text="请选择"
+                android:textColor="@color/selector_orange_or_black"
+                android:textSize="@dimen/px28dp"
+                android:visibility="invisible" />
+
+            <TextView
+                android:id="@+id/tv_street"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/selector_area"
+                android:gravity="center"
+                android:text="请选择"
+                android:textColor="@color/selector_orange_or_black"
+                android:textSize="@dimen/px28dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <com.mvp.base.widget.ProgressActivity
+            android:id="@+id/common_list_progress"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white">
+
+            <android.support.v7.widget.RecyclerView
+                android:id="@+id/common_list_rv"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/home_rl_loan"
+                android:paddingRight="@dimen/px36dp"
+                android:paddingLeft="@dimen/px36dp"
+                android:background="@color/white"
+                android:overScrollMode="never" />
+        </com.mvp.base.widget.ProgressActivity>
+    </LinearLayout>
+</LinearLayout>

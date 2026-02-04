@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <RelativeLayout
+        android:id="@+id/toolbar_layout"
+        android:layout_width="match_parent"
+        android:layout_height="48dp">
+
+        <ImageView
+            android:id="@+id/iv_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@mipmap/ic_back_black"
+            android:padding="16dp"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/color_333333"
+            android:layout_centerInParent="true"
+            android:text="店长设置"
+            android:textStyle="bold"
+            />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="#e4e4e4"
+            android:layout_alignParentBottom="true"
+            />
+    </RelativeLayout>
+
+    <cn.tfb.msshop.ttlibrary.widget.StatusLayout
+        android:id="@+id/status_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:nestedScrollingEnabled="false"
+        app:loadingLayout="@layout/tt_progress_loading_view"
+        app:netErrorLayout="@layout/tt_base_net_error_layout"
+        app:emptyLayout="@layout/tt_base_view_empty_layout"
+        app:firstStatus="Loading"
+        >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tv_label_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/color_232323"
+            android:textSize="15sp"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="15dp"
+            android:text="请点亮店铺标签(0/3)"
+            />
+
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="15dp"
+            android:layout_weight="1.0"
+            />
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginLeft="125dp"
+            android:layout_marginRight="125dp"
+            android:background="@drawable/tt_publish_btn_bg"
+            android:textSize="15sp"
+            android:layout_marginTop="15dp"
+            android:text="保存"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="*保存后广场用户查看您的店铺时，可以看到您点亮的服务标签"
+            android:textColor="@color/color_b2b2b2"
+            android:layout_gravity="center"
+            android:textSize="11sp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="30dp"
+            />
+
+    </LinearLayout>
+
+    </cn.tfb.msshop.ttlibrary.widget.StatusLayout>
+</LinearLayout>

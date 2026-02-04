@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:focusableInTouchMode="true"
+    android:id="@+id/root_layout"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <View
+        android:id="@+id/bg_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="48dp"
+        android:background="@drawable/shape_map_view_bottom"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/user_pic_adorn" />
+
+    <EditText
+        android:id="@+id/et_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="33dp"
+        android:layout_marginLeft="15dp"
+        android:textSize="12sp"
+        android:hint="@string/tt_new_year_action_edit_hint"
+        android:paddingLeft="15dp"
+        android:paddingRight="15dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:maxLength="20"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColorHint="@color/color_999999"
+        android:background="@drawable/tt_new_year_dialog_edit_bg"
+        android:textCursorDrawable="@drawable/tt_new_year_dialog_edit_cursor_bg"
+        app:layout_constraintLeft_toLeftOf="@+id/bg_view"
+        app:layout_constraintTop_toTopOf="@+id/bg_view"
+        app:layout_constraintRight_toLeftOf="@+id/btn_send"
+        />
+
+    <Button
+        android:id="@+id/btn_send"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="0dp"
+        android:minWidth="0dp"
+        android:text="发送"
+        android:textSize="13sp"
+        android:textColor="@color/white"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:paddingLeft="15dp"
+        android:paddingRight="15dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginLeft="8dp"
+        android:background="@drawable/tt_publish_btn_bg"
+        app:layout_constraintTop_toTopOf="@+id/et_content"
+        app:layout_constraintBottom_toBottomOf="@+id/et_content"
+        app:layout_constraintLeft_toRightOf="@+id/et_content"
+        app:layout_constraintRight_toRightOf="@+id/bg_view"
+        />
+
+    <TextView
+        android:id="@+id/tv_rv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="@color/color_232323"
+        android:text="选择头像贴纸"
+        android:textStyle="bold"
+        android:layout_marginLeft="15dp"
+        app:layout_constraintTop_toBottomOf="@+id/et_content"
+        app:layout_constraintLeft_toLeftOf="@+id/bg_view"
+        android:layout_marginTop="15dp"
+        android:visibility="visible"
+        />
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="0dp"
+        android:layout_height="152dp"
+        app:layout_constraintTop_toBottomOf="@+id/tv_rv_title"
+        app:layout_constraintLeft_toLeftOf="@+id/bg_view"
+        app:layout_constraintRight_toRightOf="@+id/bg_view"
+        app:layout_constraintBottom_toBottomOf="@+id/bg_view"
+        android:visibility="visible"
+        />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_goneMarginTop="5dp"
+        app:layout_constraintTop_toBottomOf="@+id/recycler_view"
+        app:layout_constraintBottom_toBottomOf="parent"
+        />
+
+    <ImageView
+        android:id="@+id/usre_pic"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        app:layout_constraintTop_toTopOf="@+id/user_pic_adorn"
+        app:layout_constraintBottom_toBottomOf="@+id/user_pic_adorn"
+        app:layout_constraintRight_toRightOf="@+id/user_pic_adorn"
+        app:layout_constraintLeft_toLeftOf="@+id/user_pic_adorn"
+        tools:background="@color/Green"
+        />
+
+    <ImageView
+        android:id="@+id/user_pic_adorn"
+        android:layout_width="74dp"
+        android:layout_height="74dp"
+        android:layout_marginLeft="8dp"
+        tools:background="#88FF3333"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+
+
+</android.support.constraint.ConstraintLayout>

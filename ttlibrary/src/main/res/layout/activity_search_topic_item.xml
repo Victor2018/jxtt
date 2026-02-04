@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/rl_search_topic_item_root"
+    android:background="@color/white"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp">
+
+    <ImageView
+        android:id="@+id/iv_searchTopic_itemTag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:adjustViewBounds="true"
+        android:src="@mipmap/topic_tag_icon" />
+
+    <TextView
+        android:id="@+id/tv_searchTopic_itemTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:layout_marginLeft="6dp"
+        android:layout_toRightOf="@id/iv_searchTopic_itemTag"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:text="家鄉美景"
+        android:textColor="@color/color_333333"
+        android:textSize="14sp" />
+
+    <ImageView
+        android:id="@+id/iv_searchTopic_item"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginLeft="10dp"
+        android:layout_toRightOf="@+id/tv_searchTopic_itemTitle"
+        android:src="@mipmap/publish_hit_list_icon"
+        android:visibility="gone" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mis_actionbar_color">#21282C</color>
+    <color name="mis_main_content">#f7f7f7</color>
+    <color name="mis_white">#ffffff</color>
+    <color name="mis_colorPrimary">#FFFFFF</color>
+    <color name="mis_colorPrimaryDark">#000000</color>
+    <color name="mis_colorAccent">#CC3635</color>
+    <color name="mis_black">#000000</color>
+</resources>

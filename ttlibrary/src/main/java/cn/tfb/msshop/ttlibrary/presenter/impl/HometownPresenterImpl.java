@@ -1,0 +1,80 @@
+package cn.tfb.msshop.ttlibrary.presenter.impl;
+
+import com.victor.okhttp.library.annotation.HttpParms;
+import com.victor.okhttp.library.data.Request;
+import com.victor.okhttp.library.inject.HttpInject;
+import com.victor.okhttp.library.module.HttpRequest;
+import com.victor.okhttp.library.presenter.impl.BasePresenterImpl;
+
+import java.io.IOException;
+import java.net.ConnectException;
+import java.net.SocketTimeoutException;
+import java.net.UnknownHostException;
+
+import cn.tfb.msshop.ttlibrary.entity.BaseReq;
+import cn.tfb.msshop.ttlibrary.entity.HometownReq;
+import cn.tfb.msshop.ttlibrary.view.HometownView;
+
+/*
+ * -----------------------------------------------------------------
+ * Copyright (C) 2018-2028, by Victor, All rights reserved.
+ * -----------------------------------------------------------------
+ * File: TopicDetailPresenterImpl.java
+ * Author: Victor
+ * Date: 2019/3/22 11:20
+ * Description:  到场家乡人Prestener实现
+ * -----------------------------------------------------------------
+ */
+public class HometownPresenterImpl<H,T> extends BasePresenterImpl<H,T> {
+
+    /*Presenter作为中间层，持有View和Model的引用*/
+    private HometownView hometownView;
+
+    public HometownPresenterImpl(HometownView hometownView) {
+        this.hometownView = hometownView;
+    }
+
+    @Override
+    public void onSuccess(T data) {
+        if (hometownView == null) return;
+        if (data == null) {
+            hometownView.OnHometown(null,"no data response");
+        } else {
+            if ("0000".equals(((BaseReq)data).resultCode)) {
+                hometownView.OnHometown(data,"");
+            } else {
+                hometownView.OnHometown(null,((BaseReq)data).resultMessage);
+            }
+        }
+    }
+
+    @Override
+    public void onError(IOException error) {
+        if (hometownView == null) return;
+        String msg = error.getMessage();
+        if (error instanceof SocketTimeoutException) {
+            //判断超时异常
+            msg = "服务器繁忙，请稍后再试！";
+        } else if (error instanceof ConnectException) {
+            ////判断连接异常，
+            msg = "服务器繁忙，请稍后再试！";
+        } else if (error instanceof UnknownHostException) {
+            ////判断连接异常，
+            msg = "服务器繁忙，请稍后再试！";
+        }
+        hometownView.OnHometown(null,msg);
+    }
+
+    @Override
+    public void detachView() {
+        hometownView = null;
+    }
+
+    @HttpParms(method = Request.POST,bodyContentType = HttpRequest.mJsonBodyContentType,
+            responseCls = HometownReq.class)
+    @Override
+    public void sendRequest(String url,H header,T parm) {
+        HttpInject.inject(this);
+        super.sendRequest(url,header,parm);
+    }
+}

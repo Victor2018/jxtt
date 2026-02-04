@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/white">
+
+    <RelativeLayout
+        android:id="@+id/rl_title"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_148">
+        <ImageView
+            android:id="@+id/iv_back"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingTop="@dimen/dp_40"
+            android:paddingLeft="@dimen/dp_38"
+            android:paddingRight="@dimen/dp_25"
+            android:src="@mipmap/ic_back_black"/>
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="@dimen/dp_32"
+            android:paddingTop="@dimen/dp_40"
+            android:textColor="@color/color_333333"
+            android:text="@string/user_list"/>
+        <ImageView
+            android:id="@+id/iv_share"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:paddingTop="@dimen/dp_40"
+            android:paddingLeft="@dimen/dp_43"
+            android:paddingRight="@dimen/dp_43"
+            android:src="@mipmap/icon_share_black"/>
+    </RelativeLayout>
+
+    <cn.tfb.msshop.ttlibrary.widget.ProgressWebView
+        android:id="@+id/webview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textColor="@color/color_161823"
+        android:textSize="@dimen/dp_28"/>
+
+</LinearLayout>

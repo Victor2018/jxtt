@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="5dp"
+    android:gravity="center_vertical">
+
+
+
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:textColor="#ffffff"
+        android:textSize="12sp"
+        android:paddingRight="8dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:paddingLeft="25dp"
+        android:layout_marginLeft="15dp"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:background="@drawable/tt_danmaku_item_content_bg"
+        tools:text="@string/action_settings"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_pic_adorn"
+        app:layout_constraintTop_toTopOf="@+id/iv_pic_adorn"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_pic_adorn"
+        />
+
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_gravity="center_vertical"
+        tools:src="@drawable/ic_launcher"
+        app:layout_constraintTop_toTopOf="@+id/iv_pic_adorn"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_pic_adorn"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_pic_adorn"
+        app:layout_constraintRight_toRightOf="@+id/iv_pic_adorn"
+        />
+
+    <ImageView
+        android:id="@+id/iv_pic_adorn"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:scaleType="fitXY"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+
+</android.support.constraint.ConstraintLayout>

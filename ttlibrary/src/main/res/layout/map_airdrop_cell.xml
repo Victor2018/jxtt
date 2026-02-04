@@ -1,0 +1,18 @@
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_content"
+    android:layout_width="@dimen/dp_570"
+    android:layout_height="@dimen/dp_570">
+    <ImageView
+        android:id="@+id/iv_airdrop_gift"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:src="@drawable/bg_aridrop"/>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_35"
+        android:layout_gravity="center"
+        android:src="@mipmap/ic_aridrop_loc"/>
+</FrameLayout>

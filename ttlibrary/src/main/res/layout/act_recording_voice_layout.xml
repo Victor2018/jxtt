@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <com.mvp.base.widget.ToolBarView
+        android:id="@+id/toolBarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:rightTextColor="@color/color_232426"
+        app:titleName="语音录制" />
+
+    <android.support.v7.widget.CardView
+        android:id="@+id/cardView_recordingVoiceImg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="18dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="0dp"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toBottomOf="@+id/toolBarView">
+
+        <ImageView
+            android:id="@+id/iv_recordingVoiceImg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop" />
+    </android.support.v7.widget.CardView>
+
+    <LinearLayout
+        android:layout_width="68dp"
+        android:layout_height="48dp"
+        android:background="@drawable/shape_recording_voice_change"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/ll_recordingVoiceChange"
+        app:layout_constraintBottom_toBottomOf="@+id/cardView_recordingVoiceImg"
+        app:layout_constraintEnd_toEndOf="@+id/cardView_recordingVoiceImg">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/icon_change" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="换一换"
+            android:textColor="@color/color_FFFF6435"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="46dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@+id/cardView_recordingVoiceImg">
+
+        <TextView
+            android:id="@+id/tv_recordingVoiceStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="送礼致辞"
+            android:textColor="@color/color_FF333333"
+            android:textSize="18sp" />
+
+
+        <cn.tfb.msshop.ttlibrary.widget.RecordingView
+            android:id="@+id/recordingView_recordingVoice"
+            android:layout_width="82dp"
+            android:layout_height="82dp"
+            android:layout_marginTop="36dp"
+            app:annulusColor="@color/color_FFFF7A3C"
+            app:maxTime="30"
+            app:minTime="3"
+            app:progressColor="@color/color_FFFF5D34" />
+
+        <!--<ImageView-->
+        <!--android:id="@+id/iv_recordingVoice"-->
+        <!--android:layout_width="82dp"-->
+        <!--android:layout_height="82dp"-->
+        <!--android:layout_marginTop="36dp"-->
+        <!--android:src="@mipmap/icon_voice_bt"-->
+        <!--android:visibility="visible" />-->
+
+        <LinearLayout
+            android:id="@+id/ll_recordingVoicePlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/iv_recordingVoiceRenew"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_voice_renew_bt" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="重录"
+                    android:textColor="#ff999999"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/iv_recordingVoicePlay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_voice_play_bt" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="试听"
+                    android:textColor="#ff999999"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/iv_recordingVoiceSure"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@mipmap/icon_voice_sure_bt" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="确定"
+                    android:textColor="#ff999999"
+                    android:textSize="14sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_recordingVoicePrompt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="请按住录音按钮，阅读上面的送礼致辞"
+            android:textColor="@color/color_FF999999"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</android.support.constraint.ConstraintLayout>

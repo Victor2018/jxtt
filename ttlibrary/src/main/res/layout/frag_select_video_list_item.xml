@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_margin="2dp"
+    android:layout_height="160dp">
+
+    <ImageView
+        android:id="@+id/iv_bringGoodsSelectVideo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:background="@color/color_FFDDDDDD" />
+
+    <ImageView
+        android:id="@+id/iv_bringGoodsSelectVideo_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:src="@mipmap/tt_icon_ygl" />
+
+    <TextView
+        android:drawableLeft="@mipmap/ic_my_my_page_play"
+        android:id="@+id/tv_bringGoodsSelectVideo_playsum"
+        android:layout_width="wrap_content"
+        android:drawablePadding="4dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="6dp"
+        android:gravity="center_vertical"
+        android:textColor="@color/white"
+        android:textSize="12sp" />
+
+</RelativeLayout>

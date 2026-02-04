@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        android:id="@+id/iv_pic"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginLeft="15dp"
+        android:scaleType="centerCrop"
+        tools:src="@mipmap/tt_icon_base_user_pic"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+
+    <cn.tfb.msshop.ttlibrary.widget.AnimatorImageView
+        android:id="@+id/iv_primary_agent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/dp_5"
+        android:layout_marginBottom="@dimen/dp_5"
+        android:src="@drawable/anim_square_user_marker_primary_agent"
+        android:visibility="gone"
+        tools:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_pic"
+        app:layout_constraintRight_toRightOf="@+id/iv_pic"
+        />
+
+    <Space
+        android:id="@+id/space"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="15dp"
+        app:layout_constraintTop_toTopOf="@+id/iv_pic"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_pic"
+        />
+
+
+    <ImageView
+        android:id="@+id/iv_pic_role"
+        android:layout_width="23dp"
+        android:layout_height="23dp"
+        android:src="@mipmap/ic_square_user_marker_webmaster"
+        android:visibility="gone"
+        android:layout_marginLeft="@dimen/dp_20"
+        tools:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/space"
+        app:layout_constraintRight_toLeftOf="@+id/space"
+        />
+
+    <TextView
+        android:id="@+id/tv_nike_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="14dp"
+        android:textColor="@color/color_333333"
+        android:textSize="14sp"
+        tools:text="134****1321"
+        android:lines="1"
+        android:ellipsize="end"
+        app:layout_constraintTop_toTopOf="@+id/iv_pic"
+        app:layout_constraintBottom_toBottomOf="@id/iv_pic"
+        app:layout_constraintLeft_toRightOf="@+id/iv_pic"
+        />
+
+    <Button
+        android:id="@+id/btn_chat"
+        android:layout_width="61dp"
+        android:layout_height="0dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:background="@mipmap/ic_add_friend"
+        android:layout_marginRight="16dp"
+        app:layout_constraintDimensionRatio="2.2:1"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        />
+
+
+    <ImageView
+        android:id="@+id/iv_label"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginLeft="36dp"
+        android:layout_marginTop="36dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="@+id/iv_pic"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_pic"
+        />
+
+    <ImageView
+        android:id="@+id/iv_superior"
+        android:layout_width="16dp"
+        android:layout_height="20dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="@+id/iv_pic"
+        app:layout_constraintRight_toRightOf="@+id/iv_pic"
+        />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1px"
+        android:background="@color/color_EEEEEE"
+        app:layout_constraintLeft_toLeftOf="@+id/tv_nike_name"
+        app:layout_constraintBottom_toBottomOf="parent"
+        />
+
+</android.support.constraint.ConstraintLayout>

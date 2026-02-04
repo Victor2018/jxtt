@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_bgm_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/view_status_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/statusbar_view_height"
+        android:background="@color/black" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/shape_white_top_bg">
+
+        <cn.tfb.msshop.ttlibrary.widget.MyTitleBarView
+            android:id="@+id/mBar_view_bgm"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:visibility="visible"
+            app:left_img="@mipmap/icon_search_bgm_close"
+            app:leftimg_padding="14dp"
+            app:title_bold="true"
+            app:title_color="@color/color_FF000000"
+            app:title_size="18sp"
+            app:title_text="选择音乐" />
+
+        <EditText
+            android:visibility="visible"
+            android:id="@+id/et_bgmSearch"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:layout_below="@+id/mBar_view_bgm"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/shape_search_bgm_bg"
+            android:drawableLeft="@mipmap/tt_icon_search"
+            android:drawablePadding="10dp"
+            android:focusableInTouchMode="false"
+            android:hint="搜索歌曲名称"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:lines="1"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:textColor="@color/color_FF83848A"
+            android:textColorHint="@color/color_999999"
+            android:textSize="14sp" />
+
+        <cn.tfb.msshop.ttlibrary.widget.StickyScrollView
+            android:id="@+id/nestedScrollView_bgm"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/et_bgmSearch">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp">
+
+                <RelativeLayout
+                    android:background="@color/white"
+                    android:id="@+id/rl_bgmRecommend"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:paddingTop="22dp"
+                    android:paddingBottom="16dp"
+                    android:tag="sticky">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="推荐"
+                        android:textColor="@color/color_FF000000"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_search_bgmAll"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:text="查看全部"
+                        android:textColor="@color/color_FF8A8B91"
+                        android:textSize="12sp" />
+                </RelativeLayout>
+
+                <android.support.v7.widget.RecyclerView
+                    android:id="@+id/recycler_bgmRecommend"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white"
+                    android:orientation="vertical"
+                    android:tag="sticky">
+
+                    <cn.tfb.msshop.ttlibrary.widget.tabIndicator.TabIndicator
+                        android:id="@+id/tabIndicator_searchBgm"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_gravity="center"
+                        app:tab_indicatorHeight="0dp"
+                        app:tab_selectTextColor="@color/color_FF000000"
+                        app:tab_textColor="@color/color_FF8B8C92"
+                        app:tab_selectTextSize="16sp"
+                        app:tab_textSize="14sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/color_FFD0D1D3" />
+                </LinearLayout>
+
+                <cn.tfb.msshop.ttlibrary.widget.BgmWrapContentHeightViewPager
+                    android:id="@+id/viewPager_searchBgm"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="20dp"/>
+
+                <View
+                    android:id="@+id/view_bgmLine"
+                    android:layout_marginTop="18dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/color_FFD0D1D3" />
+
+                <RelativeLayout
+                    android:background="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="22dp"
+                    android:paddingBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="更多"
+                        android:textColor="@color/color_FF000000"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_search_bgmMore"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentRight="true"
+                        android:text="查看全部"
+                        android:textColor="@color/color_FF8A8B91"
+                        android:textSize="12sp" />
+                </RelativeLayout>
+
+                <android.support.v7.widget.RecyclerView
+                    android:id="@+id/recycler_bgmMore"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never" />
+
+            </LinearLayout>
+        </cn.tfb.msshop.ttlibrary.widget.StickyScrollView>
+
+        <include
+            android:id="@+id/include_empty_bmg"
+            layout="@layout/view_empty_public"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/et_bgmSearch"
+            android:visibility="gone" />
+    </RelativeLayout>
+</LinearLayout>

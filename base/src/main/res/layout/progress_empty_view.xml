@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/emptyStateRelativeLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/emptyViewRelativeLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        tools:ignore="UselessParent">
+
+        <ImageView
+            android:id="@+id/emptyStateImageView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            tools:background="#000000"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/emptyStateTitleTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginLeft="16dp"
+            android:layout_marginRight="16dp"
+            android:layout_marginTop="@dimen/px48dp"
+            android:lineSpacingExtra="@dimen/px20dp"
+            android:textColor="#666666"
+            android:gravity="center"
+            android:textSize="@dimen/px30dp"
+            tools:text="@string/progressActivityEmptyTitlePlaceholder" />
+
+        <TextView
+            android:id="@+id/emptyStateContentTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:layout_marginLeft="56dp"
+            android:layout_marginRight="56dp"
+            android:layout_marginTop="@dimen/px48dp"
+            android:gravity="center"
+            android:lineSpacingExtra="@dimen/px20dp"
+            android:textColor="#999999"
+            android:visibility="visible"
+            android:textSize="@dimen/px30dp"
+            tools:text="@string/progressActivityEmptyContentPlaceholder" />
+
+
+        <TextView
+            android:id="@+id/emptyStateOperateTextView"
+            android:layout_width="@dimen/px216dp"
+            android:layout_height="@dimen/px72dp"
+            android:background="@drawable/bg_bt_footprint_round"
+            android:text=""
+            android:gravity="center"
+            android:layout_marginTop="@dimen/px48dp"
+            android:visibility="gone"
+            android:textColor="@color/white"
+            android:textSize="@dimen/px30dp" />
+
+    </LinearLayout>
+
+</RelativeLayout>

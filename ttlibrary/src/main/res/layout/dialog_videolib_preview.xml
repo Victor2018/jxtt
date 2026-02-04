@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <!--<View-->
+        <!--android:id="@+id/view_videoPreview"-->
+        <!--android:layout_width="match_parent"-->
+        <!--android:layout_height="46dp"/>-->
+    <ImageView
+        android:id="@+id/iv_videoLibPreview_close"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:layout_gravity="right"
+        android:padding="13dp"
+        android:layout_margin="10dp"
+        android:src="@mipmap/tt_icon_close_white" />
+
+    <android.support.v7.widget.CardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        app:cardCornerRadius="6dp"
+        android:layout_gravity="center_horizontal"
+        app:cardElevation="0dp">
+
+        <android.support.constraint.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <cn.tfb.msshop.ttlibrary.widget.TTVideoPlayer
+                android:id="@+id/player_cloud_preview"
+                android:layout_width="@dimen/dp_650"
+                android:background="@color/transparent"
+                android:layout_height="@dimen/dp_800"
+                android:layout_gravity="center"
+                app:ttplayer_enabledLimitSize="true"
+                app:ttplayer_maxWidth="0.9"
+                app:ttplayer_maxHeight="0.7" />
+
+            <LinearLayout
+                android:layout_gravity="bottom"
+                android:padding="14dp"
+                android:visibility="visible"
+                android:id="@+id/rl_videoLibId"
+                android:orientation="horizontal"
+                app:layout_constraintLeft_toLeftOf="@+id/player_cloud_preview"
+                app:layout_constraintRight_toRightOf="@+id/player_cloud_preview"
+                app:layout_constraintBottom_toBottomOf="@+id/player_cloud_preview"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/tv_videoLibId"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ID:88888"
+                    android:textSize="14sp"
+                    android:layout_weight="1.0"
+                    android:textColor="@color/color_FFDDDDDD"/>
+
+                <TextView
+                    android:id="@+id/tv_videoLibTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="09:11"
+                    android:textSize="14sp"
+                    android:textColor="@color/color_FFDDDDDD"/>
+
+            </LinearLayout>
+
+        </android.support.constraint.ConstraintLayout>
+
+    </android.support.v7.widget.CardView>
+
+    <TextView
+        android:id="@+id/tv_videoLibPreview_use"
+        android:layout_width="92dp"
+        android:layout_height="92dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="28dp"
+        android:background="@mipmap/icon_videolib_use"
+        android:gravity="center"
+        android:text="使用"
+        android:textColor="@color/white"
+        android:textSize="16sp" />
+
+    <android.support.v4.widget.Space
+        android:layout_width="wrap_content"
+        android:layout_height="52dp"
+        android:layout_gravity="center_horizontal"
+        />
+
+</LinearLayout>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="14dp"
+        android:paddingTop="14dp"
+        android:paddingRight="30dp"
+        android:paddingBottom="14dp">
+
+        <cn.tfb.msshop.ttlibrary.widget.CircleImageView
+            android:id="@+id/iv_inviteFriends_item_userHead"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/tt_icon_base_user_pic" />
+
+        <TextView
+            android:id="@+id/tv_inviteFriends_item_userName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="8dp"
+            android:layout_toLeftOf="@+id/tv_tv_inviteFriends_item_invite"
+            android:layout_toRightOf="@+id/iv_inviteFriends_item_userHead"
+            android:textColor="@color/color_333333"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/iv_inviteFriends_item_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_inviteFriends_item_userName"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="6dp"
+            android:layout_toRightOf="@+id/iv_inviteFriends_item_userHead"
+            android:textColor="@color/color_9b9b9b"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tv_tv_inviteFriends_item_invite"
+            android:layout_width="70dp"
+            android:layout_height="30dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerInParent="true"
+            android:background="@drawable/selector_invite_orange"
+            android:gravity="center"
+            android:text="邀请"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+    </RelativeLayout>
+
+    <View
+        android:id="@+id/view_item_line"
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="@color/color_ededed" />
+</LinearLayout>

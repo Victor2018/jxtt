@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/dp_10"
+        android:gravity="center"
+        android:textSize="@dimen/dp_26"
+        android:textColor="@color/color_666666"
+        android:text="导航到这里"/>
+
+    <TextView
+        android:id="@+id/tv_gaode_map"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dp_40"
+        android:paddingBottom="@dimen/dp_40"
+        android:layout_marginTop="@dimen/dp_20"
+        android:textColor="@color/black"
+        android:background="@drawable/bg_square_navigation_dlg"
+        android:gravity="center"
+        android:text="高德地图"/>
+    <TextView
+        android:id="@+id/tv_baidu_map"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dp_40"
+        android:paddingBottom="@dimen/dp_40"
+        android:layout_marginTop="@dimen/dp_10"
+        android:textColor="@color/black"
+        android:background="@drawable/bg_square_navigation_dlg"
+        android:gravity="center"
+        android:text="百度地图"/>
+    <TextView
+        android:id="@+id/tv_tentcent_map"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dp_40"
+        android:paddingBottom="@dimen/dp_40"
+        android:layout_marginTop="@dimen/dp_10"
+        android:textColor="@color/black"
+        android:background="@drawable/bg_square_navigation_dlg"
+        android:gravity="center"
+        android:text="腾讯地图"/>
+
+    <TextView
+        android:id="@+id/tv_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/dp_40"
+        android:paddingBottom="@dimen/dp_40"
+        android:background="@drawable/bg_square_navigation_dlg"
+        android:layout_marginTop="@dimen/dp_20"
+        android:gravity="center"
+        android:textSize="@dimen/dp_32"
+        android:textColor="@color/color_666666"
+        android:text="@string/cancel"/>
+
+</LinearLayout>

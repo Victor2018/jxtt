@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <cn.tfb.msshop.ttlibrary.widget.TTVideoPlayer
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:id="@+id/player_preview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/black"
+        app:ttplayer_enabledLimitSize="true" />
+
+    <ImageView
+        android:id="@+id/iv_videoClose"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:layout_gravity="right"
+        android:padding="13dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="10dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:src="@mipmap/tt_icon_close_white" />
+
+    <RelativeLayout
+        android:background="@drawable/shape_white_bg"
+        android:padding="14dp"
+        app:layout_constraintDimensionRatio="w,2:1"
+        android:layout_margin="16dp"
+        android:layout_width="0dp"
+        android:layout_height="138dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent">
+
+        <TextView
+            android:id="@+id/tv_previewTitle"
+            android:textColor="@color/color_FF999999"
+            android:text="视频中的商品"
+            android:textSize="12sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/tv_previewContent"
+            android:layout_below="@+id/tv_previewTitle"
+            android:textColor="@color/color_FF999999"
+            android:maxLines="2"
+            android:layout_marginLeft="22dp"
+            android:layout_marginTop="12dp"
+            android:ellipsize="end"
+            android:layout_toRightOf="@+id/iv_previewLogo"
+            android:textSize="14sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <ImageView
+            android:layout_marginTop="28dp"
+            android:id="@+id/iv_previewLogo"
+            android:layout_below="@+id/tv_previewTitle"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:adjustViewBounds="true"
+           android:background="@color/color_FF666666"/>
+
+        <ImageView
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentRight="true"
+            android:adjustViewBounds="true"
+            android:src="@mipmap/tt_qck_button_hs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+    </RelativeLayout>
+
+</android.support.constraint.ConstraintLayout>

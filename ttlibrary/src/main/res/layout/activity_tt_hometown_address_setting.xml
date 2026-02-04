@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusableInTouchMode="true"
+    android:background="@color/color_f2f2f2"
+    android:orientation="vertical" >
+
+    <cn.tfb.msshop.ttlibrary.widget.MyTitleBarView
+        android:id="@+id/mBar_view"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        app:left_img="@mipmap/tt_icon_back_gray"
+        app:leftimg_padding="12dp"
+        app:title_size="18sp"
+        app:title_text="设置家乡地址"
+        app:righttv_size="16sp"
+        app:righttv_text="保存"
+        app:title_bold="true"
+        app:righttv_padding="12sp"
+        app:righttv_color="@drawable/tt_title_bar_right_text_color_selector"
+        android:textStyle="bold"
+        android:visibility="visible"
+        android:background="@color/white"
+        app:title_color="@color/color_232426"
+        />
+
+
+    <RelativeLayout
+        android:id="@+id/rl_address_setting"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:background="@color/white"
+        android:onClick="onClick"
+        >
+
+
+        <TextView
+            android:id="@+id/set_home_town_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/tt_home_town_label_bg"
+            android:text="我的家乡"
+            android:drawableLeft="@mipmap/tt_img_set_home_town_label_left"
+            android:drawablePadding="3dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp"
+            android:textSize="12sp"
+            android:layout_marginLeft="14dp"
+            android:textColor="@color/color_F26624"
+            />
+
+
+            <TextView
+                android:id="@+id/my_town_tv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:textSize="14sp"
+                android:onClick="onClick"
+                android:layout_below="@+id/set_home_town_label"
+                android:layout_toLeftOf="@+id/iv_right"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginLeft="14dp"
+                android:textColor="@color/color_333333"
+                android:hint="请设置家乡地址"/>
+
+            <ImageView
+                android:id="@+id/iv_right"
+                android:layout_width="8dp"
+                android:layout_height="15dp"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="14dp"
+                android:layout_centerVertical="true"
+                android:src="@mipmap/tt_icon_arrow" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="@mipmap/tt_img_set_home_twon_bottom"
+            android:layout_below="@+id/my_town_tv"
+            android:layout_marginTop="17dp"
+            />
+
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:background="@drawable/selector_menu_white_bg"
+        android:visibility="gone"
+        android:orientation="horizontal"
+        >
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_centerVertical="true"
+            android:text="详细地址"
+            android:gravity="center_vertical"
+            android:id="@+id/tv_address_details"
+            android:textColor="@color/color_666666"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/et_address_details"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="center_vertical"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:textSize="16sp"
+            android:hint="如道路，门牌号，小区，楼栋号等"
+            android:textColorHint="@color/color_bebebe"
+            android:textColor="@color/color_333333"
+            android:maxLines="1"
+            android:inputType="text"
+            android:ellipsize="end"
+            />
+
+    </LinearLayout>
+
+</LinearLayout>

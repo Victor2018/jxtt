@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/lLayout_bg"
+    android:layout_width="@dimen/px480dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_alert_shadow"
+    android:orientation="vertical">
+
+    <com.mvp.base.widget.RoundImageViewByXfermode
+        android:id="@+id/btn_neg"
+        android:layout_width="wrap_content"
+        app:borderRadius="@dimen/px14dp"
+        app:type="roundTopRight"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:src="@drawable/icon_guanbi_tanchuang_banyuan" />
+
+    <LinearLayout
+        android:layout_marginLeft="@dimen/px44dp"
+        android:layout_marginTop="@dimen/px12dp"
+        android:layout_marginRight="@dimen/px44dp"
+        android:layout_below="@id/btn_neg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txt_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black_de"
+            android:textSize="@dimen/px32dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txt_msg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="@dimen/px46dp"
+            android:layout_marginRight="15dp"
+            android:layout_marginBottom="@dimen/dp_20"
+            android:text=""
+            android:textColor="@color/dialog_cancel_color"
+            android:textSize="@dimen/px28dp" />
+
+        <Button
+            android:layout_marginBottom="@dimen/px100dp"
+            android:id="@+id/btn_pos"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/px80dp"
+            android:gravity="center"
+            android:background="@drawable/bg_btn_shadow"
+            android:text="确定"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</RelativeLayout>

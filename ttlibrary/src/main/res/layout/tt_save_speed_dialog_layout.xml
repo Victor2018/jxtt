@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <RelativeLayout
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/tt_msg_dialog_bg"
+        >
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="请选择保存视频倍速"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/color_333333"
+            />
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@mipmap/tt_icon_close_gray"
+            android:padding="14dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="2dp"
+            android:layout_marginRight="2dp"
+            />
+
+
+        <RadioGroup
+            android:id="@+id/radioGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@+id/tv_title">
+
+
+            <RadioButton
+                android:id="@+id/radio1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:text="正常"
+                android:textColor="@color/tt_save_speed_item_text_color"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:paddingLeft="45dp"
+                android:paddingRight="45dp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@+id/tv_title"
+                android:button="@null"
+                android:checked="true"
+                android:background="@drawable/tt_save_speed_item_text_bg"/>
+
+            <RadioButton
+                android:id="@+id/radio2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:text="快速"
+                android:textColor="@color/tt_save_speed_item_text_color"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:paddingLeft="45dp"
+                android:paddingRight="45dp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@+id/tv_title"
+                android:button="@null"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/tt_save_speed_item_text_bg"/>
+
+            <RadioButton
+                android:id="@+id/radio3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:text="较快"
+                android:textColor="@color/tt_save_speed_item_text_color"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:paddingLeft="45dp"
+                android:paddingRight="45dp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@+id/tv_title"
+                android:button="@null"
+                android:layout_marginTop="15dp"
+                android:background="@drawable/tt_save_speed_item_text_bg"/>
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="32dp"
+            android:background="@drawable/tt_img_save_speed_bg"
+            android:text="确认"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:layout_marginLeft="46dp"
+            android:layout_marginRight="46dp"
+            android:layout_below="@+id/radioGroup"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            />
+
+    </RelativeLayout>
+
+</LinearLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/px100dp"
+        android:background="@drawable/selector_menu_white_bg" >
+
+        <TextView
+            android:id="@+id/delivery_address_tv_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toLeftOf="@+id/delivery_address_iv_select"
+            android:layout_centerVertical="true"
+            android:textColor="@color/color_666666"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:text=""
+            android:textSize="@dimen/px28dp" />
+
+        <ImageView
+            android:id="@+id/delivery_address_iv_select"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:src="@mipmap/ic_selected" />
+    </RelativeLayout>
+
+</LinearLayout>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.scwang.smartrefresh.layout.SmartRefreshLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/srl_video"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_161823"
+    app:srlEnableNestedScrolling="false"
+    app:srlEnableLoadMore="false"
+    app:srlDragRate="0.75">
+
+    <com.scwang.smartrefresh.layout.header.ClassicsHeader
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:srlAccentColor="@color/white"
+        app:srlPrimaryColor="@color/color_161823" />
+
+    <android.support.design.widget.CoordinatorLayout
+        android:id="@+id/main_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="true">
+        <android.support.design.widget.AppBarLayout
+            android:id="@+id/appbar_layout"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_460"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            android:fitsSystemWindows="true">
+
+            <android.support.design.widget.CollapsingToolbarLayout
+                android:id="@+id/collapsing_toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:layout_scrollFlags="scroll|exitUntilCollapsed"
+                android:fitsSystemWindows="true"
+                app:collapsedTitleGravity="center"
+                app:expandedTitleGravity="center|bottom"
+                app:expandedTitleMarginBottom="@dimen/dp_160"
+                app:contentScrim="?attr/colorPrimaryDark"
+                app:title="">
+
+                <ImageView
+                    android:id="@+id/backdrop"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:fitsSystemWindows="true"
+                    android:src="@mipmap/img_leaderboard_banner_bg"
+                    app:layout_collapseMode="parallax"/>
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingTop="@dimen/dp_60"
+                    android:fitsSystemWindows="true">
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:src="@mipmap/img_leaderboard_header_bg"/>
+                    <TextView
+                        android:id="@+id/tv_topic_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/dp_28"
+                        android:textSize="@dimen/dp_30"
+                        android:textColor="@color/white"
+                        tools:text="最美家乡美食"
+                        android:gravity="center"
+                        android:layout_gravity="center_horizontal"/>
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/tv_remaining_votes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/dp_40"
+                    android:textSize="@dimen/dp_26"
+                    android:layout_marginBottom="@dimen/dp_30"
+                    android:textColor="@color/white"
+                    android:drawableLeft="@mipmap/ic_leaderboard_ticket"
+                    android:drawablePadding="@dimen/dp_10"
+                    tools:text="我有10票"
+                    android:layout_gravity="bottom"/>
+                <TextView
+                    android:id="@+id/tv_get_more_voting_rights"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="@dimen/dp_30"
+                    android:layout_marginBottom="@dimen/dp_30"
+                    android:padding="@dimen/dp_10"
+                    android:textSize="@dimen/dp_26"
+                    android:textColor="@color/white"
+                    android:drawableLeft="@mipmap/ic_voting_rights"
+                    android:drawableRight="@mipmap/ic_leaderboard_right"
+                    android:drawablePadding="@dimen/dp_10"
+                    android:text="@string/get_more_voting_rights"
+                    android:layout_gravity="bottom|right"/>
+
+                <android.support.v7.widget.Toolbar
+                    android:id="@+id/toolbar"
+                    android:layout_width="match_parent"
+                    android:layout_height="?attr/actionBarSize"
+                    android:background="@color/transparent"
+                    app:popupTheme="@style/ThemeOverlay.AppCompat.Dark"
+                    app:contentInsetRight="@dimen/dp_45"
+                    app:contentInsetEnd="@dimen/dp_45"
+                    app:layout_collapseMode="pin" >
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/iv_leaderboard_back"
+                            android:layout_width="@dimen/dp_55"
+                            android:layout_height="@dimen/dp_55"
+                            android:padding="@dimen/dp_10"
+                            android:src="@mipmap/tt_icon_back_white"/>
+                        <ImageView
+                            android:id="@+id/iv_leaderboard_share"
+                            android:layout_width="@dimen/dp_55"
+                            android:layout_height="@dimen/dp_55"
+                            android:layout_alignParentRight="true"
+                            android:padding="@dimen/dp_10"
+                            android:src="@mipmap/ic_leaderboard_share"/>
+                    </RelativeLayout>
+                </android.support.v7.widget.Toolbar>
+
+            </android.support.design.widget.CollapsingToolbarLayout>
+
+        </android.support.design.widget.AppBarLayout>
+
+
+        <cn.tfb.msshop.ttlibrary.widget.LMRecyclerView
+            android:id="@+id/rv_leader_board"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/color_161823"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:scrollbars="vertical"
+            app:layoutManager="LinearLayoutManager"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+
+    </android.support.design.widget.CoordinatorLayout>
+</com.scwang.smartrefresh.layout.SmartRefreshLayout>

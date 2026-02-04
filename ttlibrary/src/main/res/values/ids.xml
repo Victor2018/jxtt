@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="refresher_TargetView" type="id"/>
+    <item name="refresher_positiveView" type="id"/>
+    <item name="refresher_negativeView" type="id"/>
+    <item name="gift_tag_anim_status" type="id"/>
+</resources>

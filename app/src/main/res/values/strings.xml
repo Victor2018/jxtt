@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">家乡头条本地测试</string>
+    <string name="tt_dokit_api_dev">开发环境</string>
+    <string name="tt_dokit_api_test">测试环境</string>
+    <string name="tt_dokit_api_net_test">外网测试环境</string>
+    <string name="tt_dokit_api_uat">UAT环境</string>
+    <string name="tt_dokit_api_release">生产环境</string>
+    <string name="tt_logout_string">退出登录</string>
+    <string name="tt_tcml_h5">特产名录H5</string>
+</resources>

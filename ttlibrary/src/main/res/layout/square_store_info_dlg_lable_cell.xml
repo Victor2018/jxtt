@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tv_lable"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_square_store_lable"
+    android:gravity="center"
+    android:drawableLeft="@mipmap/ic_square_store_lable"
+    android:drawablePadding="@dimen/dp_5"
+    android:textColor="@color/color_CDA67D"
+    android:textSize="@dimen/dp_22"
+    android:padding="@dimen/dp_5"
+    android:text="进店领礼">
+
+</TextView>

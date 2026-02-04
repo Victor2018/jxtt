@@ -1,0 +1,84 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_content"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:background="#fff000"
+    android:gravity="center">
+
+    <com.amap.api.maps.MapView
+        android:id="@+id/mv_square"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <ImageView
+        android:id="@+id/iv_close"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_32"
+        android:layout_marginTop="@dimen/dp_88"
+        android:src="@mipmap/ic_airdrop_close"/>
+
+    <ImageView
+        android:id="@+id/iv_location"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/dp_32"
+        android:layout_marginTop="@dimen/dp_88"
+        android:layout_alignParentRight="true"
+        android:src="@mipmap/ic_airdrop_gift_loc"/>
+
+    <include
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/tv_airdrop"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:layout_marginBottom="@dimen/dp_10"
+        layout="@layout/airdrop_gift_ctrl_panel">
+
+    </include>
+
+    <TextView
+        android:id="@+id/tv_airdrop"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_100"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_20"
+        android:background="@drawable/bg_square_airdrop"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:gravity="center"
+        android:textSize="@dimen/dp_32"
+        android:textColor="@color/color_FF5F33"
+        android:text="@string/airdrop_gift_confirm"/>
+
+    <ImageView
+        android:id="@+id/iv_zoom_in"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/ic_zoom_in"
+        android:layout_alignParentRight="true"
+        android:layout_above="@+id/iv_zoom_out"
+        android:layout_marginBottom="@dimen/dp_40"
+        android:layout_marginRight="@dimen/dp_21"/>
+    <ImageView
+        android:id="@+id/iv_zoom_out"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/ic_zoom_out"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dp_463"
+        android:layout_marginRight="@dimen/dp_21"/>
+
+    <ViewStub
+        android:id="@+id/stub_airdrop_gift_notify"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="true"
+        android:layout="@layout/stub_airdrop_gift_notify" />
+</RelativeLayout>

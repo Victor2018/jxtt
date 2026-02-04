@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#D81B60</color>
+
+    <color name="color_f7f7f7">#f7f7f7</color>
+    <color name="color_232426">#232426</color>
+    <color name="color_ff4066">#ff4066</color>
+    <color name="color_999999">#999999</color>
+    <color name="color_ffaa00">#ffaa00</color>
+    <color name="color_ff6619">#ff6619</color>
+    <color name="color_cccccc">#cccccc</color>
+    <color name="color_666666">#666666</color>
+    <color name="color_b2b2b2">#b2b2b2</color>
+    <color name="color_f0f2f7">#f0f2f7</color>
+    <color name="color_ffbb99">#ffbb99</color>
+    <color name="color_ededed">#ededed</color>
+    <color name="color_dcdcdc">#dcdcdc</color>
+    <color name="color_f4f4f4">#f4f4f4</color>
+    <color name="color_e6_ff6619">#e6ff6619</color>
+    <color name="color_d55616">#d55616</color>
+    <color name="color_0f000000">#0f000000</color>
+    <color name="color_333333">#333333</color>
+    <color name="color_ff7c42">#ff7c42</color>
+    <color name="color_bebebe">#bebebe</color>
+    <color name="color_a6_121212">#a6121212</color>
+    <color name="color_ff4165">#ff4165</color>
+    <color name="color_ff651a">#ff651a</color>
+    <color name="color_0d0d0d">#0d0d0d</color>
+    <color name="color_737373">#737373</color>
+    <color name="color_ffe258">#ffe258</color>
+    <color name="color_ffcf3c">#ffcf3c</color>
+    <color name="color_555555">#555555</color>
+    <color name="color_e044a6">#e044a6</color>
+    <color name="color_6677fe">#6677fe</color>
+    <color name="color_F47262">#F47262</color>
+    <color name="color_FFEEEEEE">#FFEEEEEE</color>
+    <!--动态滤镜的颜色-->
+    <!--1-->
+    <color name="spirit_out_color">#EC5F9B</color>
+    <color name="spirit_out_color_press">#AAEC5F9B</color>
+    <!--2-->
+    <color name="screen_split">#EC8435</color>
+    <color name="screen_split_press">#AAEC8435</color>
+    <!--3-->
+    <color name="light_wave">#1FBCB6</color>
+    <color name="light_wave_press">#AA1FBCB6</color>
+    <!--4-->
+    <color name="dark_illusion">#449FF3</color>
+    <color name="dark_illusion_press">#AA449FF3</color>
+    <!--5-->
+    <color name="win_shaddow_color">#FF6EA745</color>
+    <color name="win_shaddow_color_press">#CC6EA745</color>
+    <!--6-->
+    <color name="ghost_shaddow_color">#FF47A9B2</color>
+    <color name="ghost_shaddow_color_press">#CC47A9B2</color>
+    <!--7-->
+    <color name="phantom_shaddow_color">#FF4368BC</color>
+    <color name="phantom_shaddow_color_press">#CC4368BC</color>
+    <!--8-->
+    <color name="ghost_color">#FF6A3FC6</color>
+    <color name="ghost_color_press">#CC6A3FC6</color>
+    <!--9-->
+    <color name="lightning_color">#FFC73AD1</color>
+    <color name="lightning_color_press">#CCC73AD1</color>
+    <!--10-->
+    <color name="mirror_color">#FFDB347F</color>
+    <color name="mirror_color_press">#CCDB347F</color>
+    <!--11-->
+    <color name="illusion_color">#FF7F554C</color>
+    <color name="illusion_color_press">#CC7F554C</color>
+    <color name="color_1a_dfdfdf">#1adfdfdf</color>
+
+
+    <color name="tencent_tls_ui_white">#FFFFFF</color>
+    <color name="tencent_tls_ui_gray">#444444</color>
+    <color name="tencent_tls_ui_shadowgray">#CCCCCC</color>
+    <color name="tencent_tls_ui_deepgray">#777777</color>
+    <color name="tencent_tls_ui_countryCodeColor">#009900</color>
+    <color name="tencent_tls_ui_black">#000000</color>
+    <color name="tencent_tls_ui_titleBackground">#FFFFFF</color>
+    <color name="tencent_tls_ui_titleFontColor">#000000</color>
+    <color name="tencent_tls_ui_defaultButtonColor">#0099FF</color>
+    <color name="tencent_tls_ui_pressedButtonColor">#0066CC</color>
+    <color name="tencent_tls_ui_background">#EEEEEE</color>
+    <color name="tencent_tls_ui_transparent">#9000</color>
+
+    <color name="c1">#0ACCAC</color>
+    <color name="c2">#222b48</color>
+    <color name="c4">#F5F5F5</color>
+    <color name="c3">#F3F3F3</color>
+    <color name="c5">#D8D8D8</color>
+    <color name="c6">#FFFFFF</color>
+    <color name="c7">#000000</color>
+    <color name="c8">#FFFFFF</color>
+    <color name="c9">#777777</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="colorBlue">#440accac</color>
+    <color name="colorActivityBackground">#F3F3F3</color>
+    <color name="colorTransparentGray">#88ffffff</color>
+    <color name="colorDarkTransparentGray">#a4000000</color>
+    <color name="colorVeryDarkTransparentGray">#d4000000</color>
+    <color name="colorLightTransparentGray">#22ffffff</color>
+    <color name="color_input_dialog_background">#b4ffffff</color>
+
+    <color name="colorTransparentBlack">#44777777</color>
+
+    <color name="colorDanmuMsg">#30e7d5</color>
+
+    <color name="background">#f3f3f3</color>
+    <color name="background_gray1">#EBEBEB</color>
+    <color name="background_gray2">#E6E6E6</color>
+    <color name="background_gray3">#D4D4D4</color>
+    <color name="background_gray4">#EFEFF4</color>
+    <color name="line">#DDDDDD</color>
+    <color name="line_btn">#BBBBBB</color>
+    <color name="text_gray1">#777777</color>
+    <color name="text_gray2">#767676</color>
+    <color name="text_blue1">#1173CB</color>
+    <color name="text_blue2">#1173CA</color>
+    <color name="panel_black">#25272A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="btn_red">#D63F41</color>
+    <color name="btn_red_hover">#E8484B</color>
+    <color name="btn_blue">#0F73CB</color>
+    <color name="btn_blue_hover">#1E86E4</color>
+    <color name="btn_text">#FFFFFF</color>
+    <color name="btn_text_hover">#CCFFFFFF</color>
+    <color name="btn_live">#5F6164</color>
+    <color name="btn_live_press">#2F3134</color>
+    <!--蒙版-->
+    <color name="colorMask">#66000000</color>
+    <color name="dialog_btn_pressed_color">#efefef</color>
+
+    <!--app主色调，背景色-->
+    <color name="colorPrimary">#FFFFFF</color>
+    <!--背景色-->
+    <color name="colorBackground">#F5F5F5</color>
+    <!--app主题色，应用于导航，按钮-->
+    <color name="colorTheme">#80407A</color>
+    <!--主题色激活态，如按钮高亮-->
+    <color name="colorThemeActive">#A15C9A</color>
+    <!--红色标签/提示-->
+    <color name="colorLabelRed">#FF447D</color>
+    <!--红色标签/提示高亮-->
+    <color name="colorLabelRedActive">#FF89AB</color>
+    <!--黄色色标签/提示-->
+    <color name="colorLabelYellow">#FFAE20</color>
+    <!--黄色色标签/提示高亮-->
+    <color name="colorLabelYellowActive">#FFCD35</color>
+    <!--黄色蒙版-->
+    <color name="colorLabelYellowMask">#4DFFAE20</color>
+    <!--红色-->
+    <color name="colorRed">#FF3333</color>
+    <!--文字白色-->
+    <color name="colorTextWhite">#FFFFFF</color>
+    <!--文字G1-->
+    <color name="colorTextG1">#CCCCCC</color>
+    <!--文字G2-->
+    <color name="colorTextG2">#999999</color>
+    <!--文字G3-->
+    <color name="colorTextG3">#666666</color>
+    <!--文字G4-->
+    <color name="colorTextG4">#333333</color>
+    <!--文字black-->
+    <color name="colorTextBlack">#000000</color>
+    <!--gray1-->
+    <color name="colorGray1">#F0F0F0</color>
+    <!--light gray-->
+    <color name="colorLightGray">#E6E6E6</color>
+    <!--gray2-->
+    <color name="colorGray2">#DCDCDC</color>
+    <!--gray3-->
+    <color name="colorGray3">#C8C8C8</color>
+    <!--gray4-->
+    <color name="colorGray4">#787878</color>
+    <!--gray5-->
+    <color name="colorGray5">#505050</color>
+    <!--gray6-->
+    <color name="colorGray6">#141414</color>
+    <!--gray7-->
+    <color name="colorGray7">#D8D8D8</color>
+    <!--gray8-->
+    <color name="colorGray8">#181818</color>
+    <!--green-->
+    <color name="colorGreen">#0accac</color>
+
+    <color name="colorSendName">#9966cc</color>
+    <color name="colorSendName1">#F12B5B</color>
+    <color name="colorSendName2">#2B7DE2</color>
+    <color name="colorSendName3">#006599</color>
+    <color name="colorSendName4">#FF7906</color>
+    <color name="colorSendName5">#1FBCB6</color>
+    <color name="colorSendName6">#FFAE1F</color>
+    <color name="colorSendName7">#FF437D</color>
+    <!--蒙版-->
+
+    <color name="camera_video_grid_bg_color">#F3F4F6</color>
+    <color name="pink">#f90051</color>
+
+    <!--<color name="umeng_white">#ffffff</color>-->
+    <!--<color name="umeng_blue">#0086DC</color>-->
+    <!--<color name="umeng_black">#000000</color>-->
+    <!--<color name="umeng_background">#D4E0E5</color>-->
+    <!--<color name="umeng_text_color">#575A5C</color>-->
+    <!--<color name="umeng_divide">#C3C6C9</color>-->
+
+    <color name="edit_red">#f00</color>
+    <color name="edit_yellow">#FECD52</color>
+    <color name="edit_blue">#145CB9</color>
+    <color name="edit_green">#21AE58</color>
+
+    <color name="record_progress_bg">#66000000</color> <!-- 40%不透明度 -->
+    <color name="record_progress">#ff4066</color>
+    <color name="record_progress_pending">#10acc0</color>
+
+    <color name="record_speed_text_normal">#ffffff</color>
+    <color name="record_speed_text_select">#00f5ac</color>
+
+    <color name="record_settings_tip">#999999</color>
+    <color name="input_text_color">#00f5ac</color>
+    <color name="paster_activity_background_color">#0d0d0d</color>
+    <color name="bubble_panel_background_color">#0d0d0d</color>
+
+    <!--?xml version="1.0" encoding="UTF-8"?-->
+    <color name="primaryColor">#b0bec5</color>
+    <color name="primaryLightColor">#e2f1f8</color>
+    <color name="primaryDarkColor">#808e95</color>
+    <color name="primaryTextColor">#000000</color>
+
+    <color name="time_bg_normal">#0accac</color>
+    <color name="time_bg_selected">#AA0ACCAC</color>
+
+    <!-- 裁剪范围颜色 -->
+    <color name="colorAccentTransparent30">#4d0accac</color>
+    <color name="colorTintRed">#FF4C58</color>
+
+    <color name="biz_audio_progress_bg">#00b2ff</color>
+    <color name="biz_audio_progress_first">#ffffff</color>
+    <color name="biz_audio_progress_second">#6b6666</color>
+
+    <color name="default_bg">#aa000000</color>
+    <color name="select_color">#00b2ff</color>
+    <color name="normal_color">#ffffffff</color>
+    <color name="divider_color">#55504a</color>
+    <!--special color-->
+    <color name="black_a10_color">#1a000000</color>
+    <!--MainActivity item被选中的颜色-->
+    <color name="main_item_selected_color">#555555</color>
+    <color name="main_item_unselected_color">#2A2A2A</color>
+    <color name="main_item_divide_color">#0d0d0d</color>
+
+    <color name="super_vod_vtt_bg">#7E000000</color>
+    <color name="color_df">#dfdfdf</color>
+    <color name="black_50">#80000000</color>
+    <color name="black_30">#4d000000</color>
+    <color name="color_fb8969">#fb8969</color>
+    <color name="color_070607">#070607</color>
+    <color name="color_9b9b9b">#9b9b9b</color>
+    <color name="color_ff7300">#ff7300</color>
+    <color name="color_a5a5a8">#a5a5a8</color>
+    <color name="color_222222">#222222</color>
+    <color name="charIndexColor">#33000000</color>
+    <drawable name="charIndexColor">#33000000</drawable>
+
+    <color name="half_alpha">#4c000000</color>
+    <color name="color_FF6619">#FF6619</color>
+    <color name="color_FFEEE6">#FFEEE6</color>
+    <color name="color_FF194A">#FF194A</color>
+    <color name="color_E5E5E5">#E5E5E5</color>
+    <color name="color_66FFFFFF">#66FFFFFF</color>
+    <color name="color_9B9B9B">#9B9B9B</color>
+    <color name="color_ff8b51">#ff8b51</color>
+    <!--<color name="color_white_transparent_50">#80FFFFFF</color>-->
+    <color name="color_F1F1F1">#F1F1F1</color>
+    <color name="color_80F1F1F1">#80F1F1F1</color>
+    <color name="white_transparent_90">#E6ffffff</color>
+    <color name="color_161823">#161823</color>
+    <color name="color_222536">#222536</color>
+    <color name="color_f71b78">#f71b78</color>
+    <color name="color_272727">#272727</color>
+    <color name="color_565a7f">#565a7f</color>
+    <color name="color_c1c1c1">#c1c1c1</color>
+    <color name="color_e7e7e7">#e7e7e7</color>
+    <color name="color_5b6078">#5b6078</color>
+    <color name="color_fffffe">#fffffe</color>
+    <color name="color_1e2130">#1e2130</color>
+    <color name="color_b3b4ba">#b3b4ba</color>
+    <color name="color_12131d">#12131d</color>
+    <color name="color_00ff4076">#00ff4076</color>
+    <color name="color_80ff4076">#80ff4076</color>
+    <color name="color_ff4076">#ff4076</color>
+    <color name="color_de2378">#de2378</color>
+    <color name="color_bd067a">#bd067a</color>
+    <color name="color_f92647">#f92647</color>
+    <color name="color_c0c0c0">#c0c0c0</color>
+    <color name="color_3E0F32">#3E0F32</color>
+    <color name="color_DDDDDD">#DDDDDD</color>
+    <color name="color_7F7F7F">#7F7F7F</color>
+    <color name="color_FFFFFE">#FFFFFE</color>
+    <color name="color_7FFF4012">#7FFF4012</color>
+    <color name="color_FF4012">#FF4012</color>
+    <color name="color_DE2378">#DE2378</color>
+    <color name="color_BD067A">#BD067A</color>
+    <color name="color_F71B78">#F71B78</color>
+    <color name="color_EEEEEE">#EEEEEE</color>
+    <color name="color_f26624">#f26624</color>
+    <color name="color_f9f9f9">#f9f9f9</color>
+    <color name="color_33C1097A">#33C1097A</color>
+    <color name="color_00C1097A">#00C1097A</color>
+    <color name="color_FF4076">#FF4076</color>
+    <color name="color_BD0670">#BD0670</color>
+    <color name="color_FAA500">#FAA500</color>
+    <color name="color_FF6718">#FF6718</color>
+    <color name="color_BDBDBD">#BDBDBD</color>
+    <color name="color_FE7D02">#FE7D02</color>
+    <color name="color_FF7B15">#FF7B15</color>
+    <color name="color_99000000">#99000000</color>
+    <color name="color_FFFEFE">#FFFEFE</color>
+    <color name="color_FFD7B8">#FFD7B8</color>
+    <color name="color_097DF9">#097DF9</color>
+    <color name="color_F26624">#F26624</color>
+    <color name="color_FF651A">#FF651A</color>
+    <color name="color_F3F3F3">#F3F3F3</color>
+    <color name="color_fc6e40">#fc6e40</color>
+    <color name="color_33000000">#33000000</color>
+    <color name="color_FFC4CFDB">#FFC4CFDB</color>
+    <color name="color_66000000">#66000000</color>
+    <color name="color_FF9355">#FF9355</color>
+    <color name="color_FF5C38">#FF5C38</color>
+    <color name="color_FF4F2D" tools:ignore="MissingDefaultResource">#FF4F2D</color>
+    <color name="color_f2f2f2">#f2f2f2</color>
+    <color name="color_15_f26624">#26f26624</color>
+    <color name="color_FF5F39">#FF5F39</color>
+    <color name="color_F97E53">#FFF97E53</color>
+    <color name="color_F75345">#FFF75345</color>
+    <color name="color_FF6636">#FF6636</color>
+    <color name="color_white_60">#99FFFFFF</color>
+
+    <color name="color_02_333">#44333333</color>
+    <color name="color_FF000000">#FF000000</color>
+    <color name="color_80000000">#80000000</color>
+    <color name="color_FF83848A">#FF83848A</color>
+    <color name="color_FFF1F1F2">#FFF1F1F2</color>
+    <color name="color_FF8A8B91">#FF8A8B91</color>
+    <color name="color_FFD0D1D3">#FFD0D1D3</color>
+    <color name="color_FF8B8C92">#FF8B8C92</color>
+    <color name="color_FF874C">#FF874C</color>
+    <color name="color_FF8244">#FF8244</color>
+    <color name="color_313131">#313131</color>
+    <color name="color_588829">#588829</color>
+    <color name="color_DB0670">#DB0670</color>
+    <color name="color_A2784D">#A2784D</color>
+    <color name="color_7F5429">#7F5429</color>
+    <color name="color_F4F4F4">#F4F4F4</color>
+    <color name="color_476BC6">#476bc6</color>
+    <color name="color_EDBB86">#EDBB86</color>
+    <color name="color_444444">#444444</color>
+    <color name="color_EDEDED">#EDEDED</color>
+    <color name="color_E0E0E0">#E0E0E0</color>
+    <color name="color_FF673E">#FF673E</color>
+    <color name="color_FF333333">#FF333333</color>
+    <color name="color_80_1A1B1F">#CC1A1B1F</color>
+    <color name="color_BFBFBF">#BFBFBF</color>
+    <color name="color_454545">#454545</color>
+    <color name="color_111111">#111111</color>
+    <color name="color_FF666666">#FF666666</color>
+    <color name="color_232323">#232323</color>
+    <color name="color_DCDCDC">#DCDCDC</color>
+
+    <color name="color_FFECECEC">#FFECECEC</color>
+    <color name="color_FF161616">#FF161616</color>
+    <color name="color_FFCBCBCB">#FFCBCBCB</color>
+    <color name="color_FFFF6435">#FFFF6435</color>
+    <color name="color_FF999999">#FF999999</color>
+    <color name="color_26FF5C38">#26FF5C38</color>
+    <color name="color_4DFF7A3C">#4DFF7A3C</color>
+    <color name="color_FFFF5D34">#FFFF5D34</color>
+    <color name="color_FFFF7A3C">#FFFF7A3C</color>
+    <color name="color_FF5D33">#FF5D33</color>
+    <color name="color_FFBDBDBD">#FFBDBDBD</color>
+    <color name="color_83FFFFFF">#83FFFFFF</color>
+    <color name="color_66DEDEDE">#66DEDEDE</color>
+    <color name="color_FFDDDDDD">#FFDDDDDD</color>
+    <color name="color_FFFF6619">#FFFF6619</color>
+    <color name="color_FF7E3D">#FF7E3D</color>
+    <color name="color_FF5E33">#FF5E33</color>
+    <color name="color_C8C8C8">#C8C8C8</color>
+    <color name="color_ff4066_80">#CCFF4066</color>
+    <color name="color_ff4066_90">#E6FF4066</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="color_FFFF4F23">#FFFF4F23</color>
+    <color name="color_6D6D6D">#6D6D6D</color>
+    <color name="color_AEAEAE">#AEAEAE</color>
+    <color name="color_FACA0C">#FACA0C</color>
+    <color name="color_EA1400">#EA1400</color>
+    <color name="color_FFF1EE">#FFF1EE</color>
+    <color name="color_FF5A32">#FF5A32</color>
+    <color name="color_FF7F3D">#FF7F3D</color>
+    <color name="color_FF5028">#FF5028</color>
+    <color name="color_FF603A">#FF603A</color>
+    <color name="color_FD8041">#FD8041</color>
+    <color name="color_4C000000">#4C000000</color>
+    <color name="color_FF13CB50">#FF13CB50</color>
+    <color name="color_FFF4F4F4">#FFF4F4F4</color>
+    <color name="color_4FF4F2D">#FF4F2D</color>
+    <color name="color_D8FEF2EC">#D8FEF2EC</color>
+    <color name="color_99FF8F53">#99FF8F53</color>
+    <color name="color_99FF4F23">#99FF4F23</color>
+    <color name="color_FF5F33">#FF5F33</color>
+
+    <color name="color_FF232323">#FF232323</color>
+    <color name="color_FFB0B0B0">#FFB0B0B0</color>
+    <color name="color_151617">#151617</color>
+    <color name="color_626466">#626466</color>
+    <color name="color_FFBB99">#FFBB99</color>
+    <color name="color_7F999999">#7F999999</color>
+    <color name="color_50_111111">#80111111</color>
+    <color name="color_FFFF4F2D">#FFFF4F2D</color>
+    <color name="color_FFFF5D33">#FFFF5D33</color>
+    <color name="color_FFFF7C3C">#FFFF7C3C</color>
+    <color name="color_60_000000">#99000000</color>
+    <color name="color_FFB6B6B6">#FFB6B6B6</color>
+    <color name="color_FFE1C2">#FFE1C2</color>
+    <color name="color_FFF8F7">#FFF8F7</color>
+    <color name="color_7F000000">#7F000000</color>
+    <color name="color_DADADA">#DADADA</color>
+    <color name="color_CDA67D">#CDA67D</color>
+    <color name="color_DD1903">#DD1903</color>
+    <color name="color_FAE5C9">#FAE5C9</color>
+    <color name="color_000213">#000213</color>
+    <color name="color_121212">#121212</color>
+    <color name="color_1A85FF">#1A85FF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="color_FAFAFA">#FAFAFA</color>
+    <color name="color_FF513A">#FF513A</color>
+    <color name="color_FFF4F1">#fff4f1</color>
+    <color name="color_3A3A3A">#3a3a3a</color>
+    <color name="color_ffdf5d38">#ffdf5d38</color>
+    <color name="color_FF282828">#FF282828</color>
+    <color name="color_FF989898">#FF989898</color>
+    <color name="color_576B95">#576B95</color>
+    <color name="color_E1E1DF">#E1E1DF</color>
+    <color name="color_1AF65C34">#1AF65C34</color>
+    <color name="color_F8F8F8">#f8f8f8</color>
+    <color name="color_585858">#585858</color>
+    <color name="color_e4e4e4">#e4e4e4</color>
+    <color name="color_FF8C8C">#FF8C8C</color>
+    <color name="color_FFF1F1">#FFF1F1</color>
+    <color name="color_FFFF354D">#FFFF354D</color>
+    <color name="color_FFC0C0C0">#FFC0C0C0</color>
+    <color name="color_FF161823">#FF161823</color>
+    <color name="color_FFDE523E">#FFDE523E</color>
+    <color name="color_FFBEBEBE">#FFBEBEBE</color>
+    <color name="color_A0A0A0">#A0A0A0</color>
+    <color name="color_DFDFDF">#dfdfdf</color>
+    <color name="color_60_1E1D1F">#991E1D1F</color>
+    <color name="color_FFC1C1C1">#FFC1C1C1</color>
+    <color name="color_FF585858">#FF585858</color>
+    <color name="color_CA3A2A">#ca3a2a</color>
+    <color name="color_FFE0B4">#FFE0B4</color>
+    <color name="color_FF4E4B">#ff4e4b</color>
+    <color name="color_FFF8EF">#FFF8EF</color>
+    <color name="color_F0E05D">#F0E05D</color>
+    <color name="color_872101">#872101</color>
+    <color name="color_ff5223">#FF5223</color>
+    <color name="color_424242">#424242</color>
+    <color name="color_FFDE5032">#FFDE5032</color>
+    <color name="color_CC000000">#CC000000</color>
+    <color name="color_FFBE3D09">#FFBE3D09</color>
+    <color name="color_FFFC672E">#FFFC672E</color>
+</resources>

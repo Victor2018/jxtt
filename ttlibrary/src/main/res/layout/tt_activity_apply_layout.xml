@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <com.mvp.base.widget.ToolBarView
+        android:id="@+id/toolBarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:titleName="站长申请" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@mipmap/tt_img_apply_head"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="25dp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:textSize="14sp"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:text="申请做家乡站长，即可发布家乡头条啦！"
+                android:textColor="@color/color_333333"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:layout_marginTop="20dp"
+                android:text="请选择你家乡所在地址"
+                android:layout_marginLeft="30dp"
+                android:textColor="@color/color_666666"/>
+
+            <TextView
+                android:id="@+id/province_tv"
+                android:hint="所在省"
+                style="@style/TTApplyAddressTvStyle" />
+
+            <TextView
+                android:id="@+id/city_tv"
+                android:hint="所在市"
+                style="@style/TTApplyAddressTvStyle" />
+
+            <TextView
+                android:id="@+id/county_tv"
+                style="@style/TTApplyAddressTvStyle"
+                android:hint="所在县或区" />
+            <TextView
+                android:id="@+id/town_tv"
+                android:hint="所在乡镇或街道"
+                style="@style/TTApplyAddressTvStyle" />
+
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="center_horizontal"
+                android:visibility="gone"
+                android:orientation="horizontal">
+                <CheckBox
+                    android:id="@+id/check_box"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:textColor="@color/color_333333"
+                    android:theme="@style/TTMyCheckBoxStyle"
+                    android:text="本人已查阅并同意遵守"
+                    />
+                <TextView
+                    android:id="@+id/agreement_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="12sp"
+                    android:textColor="@color/color_ff6619"
+                    android:layout_gravity="center_vertical"
+                    android:text="《“家乡头条”用户隐私政策》"/>
+
+            </LinearLayout>
+
+
+            <Button
+                android:id="@+id/submit_btn"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:textSize="15sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="25dp"
+                android:layout_margin="@dimen/dp_20"
+                android:background="@drawable/tt_editer_ff6619_5_round_bg"
+                android:text="申请"/>
+
+            <TextView
+                android:id="@+id/msg_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:textSize="14sp"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/color_ff6619"
+                />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

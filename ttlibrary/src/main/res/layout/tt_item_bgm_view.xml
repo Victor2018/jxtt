@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:paddingRight="16dp">
+
+    <ImageView
+        android:id="@+id/bgm_cover"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/bgm_play_state"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@drawable/tt_bgm_play_selector"
+        app:layout_constraintBottom_toBottomOf="@+id/bgm_cover"
+        app:layout_constraintLeft_toLeftOf="@+id/bgm_cover"
+        app:layout_constraintRight_toRightOf="@+id/bgm_cover"
+        app:layout_constraintTop_toTopOf="@+id/bgm_cover" />
+
+    <TextView
+        android:id="@+id/bgm_name"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="14dp"
+        android:textColor="@color/color_333333"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toStartOf="@+id/iv_searchBgmCollect"
+        app:layout_constraintStart_toEndOf="@+id/bgm_cover"
+        app:layout_constraintBottom_toTopOf="@+id/bgm_singer"
+        app:layout_constraintTop_toTopOf="@+id/bgm_cover" />
+
+    <TextView
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:id="@+id/bgm_singer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_666666"
+        android:textSize="12sp"
+        android:layout_marginLeft="14dp"
+        app:layout_constraintEnd_toStartOf="@+id/iv_searchBgmCollect"
+        app:layout_constraintStart_toEndOf="@+id/bgm_cover"
+        app:layout_constraintBottom_toBottomOf="@+id/bgm_cover"
+        app:layout_constraintLeft_toLeftOf="@+id/bgm_name"
+        app:layout_constraintTop_toBottomOf="@+id/bgm_name" />
+
+    <ImageView
+        android:id="@+id/iv_searchBgmCollect"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:src="@mipmap/tt_icon_bgm_collect"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toLeftOf="@+id/rl_searchBmg"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <RelativeLayout
+        android:id="@+id/rl_searchBmg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <RelativeLayout
+            android:id="@+id/rl_tv_searchBgmHot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="34dp">
+
+            <TextView
+                android:id="@+id/tv_searchBgmHot"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="visible" />
+        </RelativeLayout>
+
+        <cn.tfb.msshop.ttlibrary.widget.SampleProgressButton
+            android:id="@+id/bgm_check"
+            android:layout_width="60dp"
+            android:layout_height="30dp"
+            android:visibility="gone"
+            app:sampleProgressButtonBackgroundColor="#6C7B8B"
+            app:sampleProgressButtonForegroundColor="#FFFF5A32"
+            app:sampleProgressButtonNormalColor="#FFFF5A32"
+            app:sampleProgressButtonText="使用"
+            app:sampleProgressButtonTextSize="12dp" />
+    </RelativeLayout>
+
+
+</android.support.constraint.ConstraintLayout>

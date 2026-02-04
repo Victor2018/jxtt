@@ -1,0 +1,63 @@
+<?main.res.xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="common_black_half">#c0000000</color>
+    <color name="ksw_md_ripple_normal">#1E000000</color>
+    <color name="ksw_md_ripple_checked">#33019285</color>
+
+    <color name="ksw_md_solid_shadow">#33000000</color>
+
+    <color name="ksw_md_solid_normal">#ECECEC</color>
+    <color name="ksw_md_solid_checked">#019285</color>
+    <color name="ksw_md_solid_disable">#FFFFFF</color>
+    <color name="ksw_md_solid_checked_disable">#aaaaaa</color>
+
+    <color name="colorPrimaryDark">#ff0171c9</color>
+
+    <color name="customer_title_color">#666666</color>
+    <color name="customer_content_color">#999999</color>
+    <color name="white">#ffffff</color>
+    <color name="common_toolbar_color">#008ff8</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="black_transparent">#15000000</color>
+    <color name="black_transparent_0.4">#40000000</color>
+    <color name="common_press_color">#ffe9e8e9</color>
+    <!-- dialog分割线 -->
+    <color name="common_dialog_splitcommon_dialog_split">#ffcccccc</color>
+    <color name="light_gray">#F4F4F4</color>
+    <!-- 白色透明 -->
+    <color name="common_white_transparent">#eeffffff</color>
+    <color name="common_blue">#40affc</color>
+    <!-- 红色字体 -->
+    <color name="common_text_red">#ffde394d</color>
+    <color name="alertdialog_line">#c6c6c6</color>
+    <color name="actionsheet_blue">#037BFF</color>
+    <color name="actionsheet_red">#FD4A2E</color>
+    <color name="actionsheet_gray">#8F8F8F</color>
+    <color name="toolbar_bg">#1b96ff</color>
+
+    <color name="dialog_sure_color">#ff3200</color>
+    <color name="dialog_cancel_color">#44464c</color>
+
+    <color name="recoveryColorPrimary">#2196F3</color>
+    <color name="recoveryColorPrimaryDark">#2196F3</color>
+    <color name="recoveryColorAccent">#1976D2</color>
+    <color name="recoveryTextColor">#FFFFFF</color>
+
+    <color name="pickerview_timebtn_nor">#057dff</color>
+    <color name="pickerview_timebtn_pre">#c2daf5</color>
+    <color name="pickerview_bg_topbar">#f5f5f5</color>
+
+    <color name="pickerview_topbar_title">#000000</color>
+    <color name="pickerview_wheelview_textcolor_out">#a8a8a8</color>
+    <color name="pickerview_wheelview_textcolor_center">#2a2a2a</color>
+    <color name="pickerview_wheelview_textcolor_divider">#d5d5d5</color>
+    <color name="pickerview_bgColor_overlay">#60000000</color>
+    <color name="pickerview_bgColor_default">#FFFFFFFF</color>
+
+    <color name="black">#000000</color>
+    <color name="black_de">#000000</color>
+    <color name="line_color">#f7f7f7</color>
+    <color name="black_customer">#44464c</color>
+
+</resources>

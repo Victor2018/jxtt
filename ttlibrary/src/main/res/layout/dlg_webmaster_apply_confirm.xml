@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_webmaster_apply_confirm_dlg">
+
+    <ImageView
+        android:id="@+id/iv_close"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/dp_37"
+        android:src="@mipmap/ic_webmaster_apply_close"
+        android:layout_gravity="right"/>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_226"
+        android:src="@mipmap/ic_webmaster_appply_confim"
+        android:layout_gravity="center"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_45"
+        android:gravity="center"
+        android:textSize="@dimen/dp_32"
+        android:textColor="@color/color_333333"
+        android:text="@string/apply_stationmaster_tip"/>
+
+    <TextView
+        android:id="@+id/tv_confirm_apply"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_100"
+        android:layout_marginTop="@dimen/dp_560"
+        android:background="@color/color_ff6619"
+        android:gravity="center"
+        android:textSize="@dimen/dp_28"
+        android:textColor="@color/white"
+        android:text="@string/confirm_apply"/>
+
+</LinearLayout>

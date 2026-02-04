@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:id="@+id/rl_rl_inviteFriendsGift_root"
+    android:layout_gravity="center">
+
+    <RelativeLayout
+        android:id="@+id/rl_rl_inviteFriendsGift_root2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RelativeLayout
+            android:id="@+id/rl_inviteFriendsGift_shareItemImg"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:gravity="center"
+            android:padding="10dp">
+
+            <ImageView
+                android:id="@+id/iv_inviteFriendsGift_shareItemImg"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/tv_inviteFriendsGift_shareItemSelected"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_alignTop="@+id/rl_inviteFriendsGift_shareItemImg"
+            android:layout_alignRight="@+id/rl_inviteFriendsGift_shareItemImg"
+            android:background="@drawable/selector_invite_orange"
+            android:gravity="center"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp"
+            android:visibility="gone"
+            android:text="已选"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tv_inviteFriendsGift_shareItemName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/rl_rl_inviteFriendsGift_root2"
+        android:layout_alignBaseline="@+id/rl_rl_inviteFriendsGift_root2"
+        android:layout_centerHorizontal="true"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/color_FF666666"
+        android:textSize="16sp" />
+</RelativeLayout>

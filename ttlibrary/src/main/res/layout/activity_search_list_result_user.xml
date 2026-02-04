@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:paddingLeft="9dp"
+    android:paddingRight="9dp"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:id="@+id/rl_searchUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_marginTop="20dp"
+            android:id="@+id/iv_searchUser_userHead"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:adjustViewBounds="true"
+            android:padding="2dp"
+            android:scaleType="centerCrop"
+            android:layout_marginRight="12dp"
+            android:src="@mipmap/tt_icon_base_user_pic" />
+
+        <TextView
+            android:layout_marginTop="20dp"
+            android:id="@+id/tv_searchUser_userName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_toRightOf="@+id/iv_searchUser_userHead"
+            android:text="士大夫撒旦"
+            android:textColor="@color/color_FF282828"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:layout_marginTop="20dp"
+            android:id="@+id/iv_searchUser_txl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:visibility="gone"
+            android:padding="2dp"
+            android:layout_toRightOf="@+id/tv_searchUser_userName"
+            android:layout_marginRight="10dp"
+            android:src="@mipmap/tt_icon_txl" />
+
+        <TextView
+            android:id="@+id/tv_searchUser_userPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_searchUser_userName"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="6dp"
+            android:layout_toRightOf="@+id/iv_searchUser_userHead"
+            android:text="士大夫撒旦"
+            android:textColor="@color/color_FF999999"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/iv_search_userItemHead_crown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:layout_marginTop="14dp"
+            android:scaleType="fitXY"
+            android:src="@mipmap/ic_square_user_marker_webmaster"
+            android:visibility="gone" />
+
+        <ImageView
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="4dp"
+            android:id="@+id/iv_search_userItemHead_vip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignRight="@+id/iv_searchUser_userHead"
+            android:layout_alignBottom="@+id/iv_searchUser_userHead"
+            android:adjustViewBounds="true"
+            android:scaleType="fitXY"
+            android:src="@mipmap/tt_icon_search_user_v"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_searchResult_shopSelect"
+            android:layout_width="56dp"
+            android:text="查看"
+            android:gravity="center"
+            android:layout_height="30dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerInParent="true"
+            android:background="@drawable/shape_orange_semicircle"
+            android:textColor="@color/color_FFFF5D33" />
+    </RelativeLayout>
+
+</RelativeLayout>

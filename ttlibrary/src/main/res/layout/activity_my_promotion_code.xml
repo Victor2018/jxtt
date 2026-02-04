@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/white">
+
+    <RelativeLayout
+        android:id="@+id/rl_title"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_148"
+        android:background="@color/white">
+        <LinearLayout
+            android:id="@+id/ll_back"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:paddingTop="@dimen/dp_40"
+            android:paddingLeft="@dimen/dp_10"
+            android:paddingRight="@dimen/dp_25"
+            android:orientation="horizontal"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="@dimen/dp_64"
+                android:layout_height="@dimen/dp_64"
+                android:padding="@dimen/dp_12"
+                android:src="@mipmap/tt_icon_back_gray"/>
+
+            <ImageView
+                android:id="@+id/iv_close"
+                android:layout_width="@dimen/dp_64"
+                android:layout_height="@dimen/dp_64"
+                android:padding="@dimen/dp_12"
+                android:layout_marginLeft="@dimen/dp_10"
+                android:src="@mipmap/icon_guanbi_tanchuang"/>
+
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="@dimen/dp_36"
+            android:paddingTop="@dimen/dp_40"
+            android:textColor="@color/black"
+            android:text="@string/hometown_headline_registration"/>
+        <TextView
+            android:id="@+id/tv_share"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:paddingTop="@dimen/dp_40"
+            android:paddingRight="@dimen/dp_25"
+            android:textSize="@dimen/dp_32"
+            android:textColor="@color/black"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="@string/share"/>
+    </RelativeLayout>
+
+    <cn.tfb.msshop.ttlibrary.widget.tabIndicator.TabIndicator
+        android:id="@+id/tabIndicator"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_100"
+        android:background="@color/white"
+        app:tab_selectTextColor="@color/color_FF6636"
+        app:tab_textColor="@color/color_333333"
+        app:tab_textSize="@dimen/dp_32"
+        app:tab_indicatorHeight="@dimen/dp_10"
+        android:visibility="gone"/>
+    <android.support.v4.view.ViewPager
+        android:id="@+id/view_pager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"/>
+
+    <cn.tfb.msshop.ttlibrary.widget.ProgressWebView
+        android:id="@+id/webview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textColor="@color/color_161823"
+        android:textSize="@dimen/dp_28"/>
+</LinearLayout>

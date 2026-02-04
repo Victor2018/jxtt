@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.mvp.base.widget.ToolBarView
+            android:id="@+id/toolBarView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:rightTextColor="@color/color_232426"
+            app:titleName="我的礼包" />
+
+        <cn.tfb.msshop.ttlibrary.widget.tabIndicator.TabIndicator
+            android:id="@+id/tab_myGift"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:background="@color/white"
+            app:tab_selectTextColor="@color/color_ff6619"
+            app:tab_selectTextSize="16sp"
+            app:tab_textColor="@color/color_555555"
+            app:tab_textSize="16sp" />
+
+        <!--<View-->
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="1px"-->
+            <!--android:background="@color/color_FFECECEC" />-->
+
+        <android.support.v4.view.ViewPager
+            android:id="@+id/viewPager_myGift"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/color_FFF4F4F4" />
+    </LinearLayout>
+
+
+</RelativeLayout>

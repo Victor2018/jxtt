@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_f7f7f7"
+    android:fitsSystemWindows="true"
+    android:focusableInTouchMode="true"
+    android:orientation="vertical">
+
+    <com.mvp.base.widget.ToolBarView
+        android:id="@+id/toolBarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:titleName="选择位置" />
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout
+        android:id="@+id/refresh_layout"
+        app:srlEnableLoadMore="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/search_view_layout"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/px112dp"
+                android:paddingLeft="@dimen/px32dp"
+                android:visibility="gone"
+                android:paddingRight="@dimen/px32dp">
+
+                <EditText
+                    android:id="@+id/et_search"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/px64dp"
+                    android:layout_centerVertical="true"
+                    android:textSize="@dimen/px28dp"
+                    android:background="@drawable/bg_white_circular_bead"
+                    android:enabled="false"
+                    android:gravity="center"
+                    android:hint=""
+                    android:paddingLeft="@dimen/px32dp"
+                    android:paddingRight="@dimen/px32dp"
+                    android:singleLine="true"
+                    android:textColor="@color/color_232426"
+                    android:textColorHint="@color/color_999999" />
+
+                <TextView
+                    android:id="@+id/tv_search"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:drawableLeft="@mipmap/icon_sousuo"
+                    android:drawablePadding="@dimen/px16dp"
+                    android:text="搜索附近位置"
+                    android:textColor="@color/color_999999"
+                    android:textSize="@dimen/px28dp" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/home_town_address_tv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                android:padding="12dp"
+                android:textColor="@color/color_666666"
+                android:visibility="gone"
+                />
+
+            <cn.tfb.msshop.ttlibrary.widget.ProgressActivity
+                android:id="@+id/progress_layout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <android.support.v7.widget.RecyclerView
+                    android:id="@+id/recyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </cn.tfb.msshop.ttlibrary.widget.ProgressActivity>
+        </LinearLayout>
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+
+
+</LinearLayout>

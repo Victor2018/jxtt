@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_161823"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="18dp"
+        android:layout_marginTop="36dp"
+        android:paddingRight="18dp">
+
+        <ImageView
+            android:id="@+id/iv_topicListHead_topicIcon"
+            android:layout_width="74dp"
+            android:layout_height="74dp"
+            android:scaleType="centerCrop"
+            android:background="@mipmap/topic_icon" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginLeft="22dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_topicListHead_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxEms="11"
+                android:maxLines="1"
+                android:textColor="@color/white"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/tv_topicListHead_playSum"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="12dp"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/color_c1c1c1"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tv_topic_moreTopic"
+                android:layout_width="wrap_content"
+                android:layout_height="26dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/shape_search_topic_bg"
+                android:gravity="center"
+                android:paddingLeft="8dp"
+                android:paddingRight="8dp"
+                android:text="更多精彩话题"
+                android:textColor="@color/color_e7e7e7"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+    <TextView
+        android:id="@+id/tv_topic_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="center|left"
+        android:paddingLeft="18dp"
+        android:paddingRight="18dp"
+        android:text="2019点购·家乡头条“首届麦霸挑战赛”，顶级调音师助阵， 放心展歌喉，圆你歌手梦"
+        android:textColor="@color/color_FFC1C1C1"
+        android:layout_marginBottom="10dp"
+        android:textSize="12sp" />
+</LinearLayout>

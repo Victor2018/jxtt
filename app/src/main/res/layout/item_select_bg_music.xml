@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:paddingLeft="@dimen/px32dp"
+    android:paddingTop="@dimen/px30dp"
+    android:paddingRight="@dimen/px32dp"
+    android:paddingBottom="@dimen/px30dp"
+    tools:ignore="contentDescription">
+
+    <RelativeLayout
+        android:id="@+id/rl_play"
+        android:layout_width="@dimen/px120dp"
+        android:layout_height="@dimen/px120dp"
+        android:layout_centerVertical="true">
+
+        <com.mvp.base.widget.CircleImageView
+            android:id="@+id/cover"
+            android:layout_width="@dimen/px120dp"
+            android:layout_height="@dimen/px120dp"
+            android:layout_centerVertical="true"
+            android:scaleType="centerCrop"
+            android:src="@color/color_f7f7f7" />
+
+        <com.mvp.base.widget.CircleImageView
+            android:id="@+id/iv_play"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:src="@mipmap/icon_bofang_jiaxiangtoutiao_02" />
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/px32dp"
+        android:layout_toLeftOf="@+id/ll_state"
+        android:layout_toRightOf="@+id/rl_play"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_music_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:text=""
+            android:textColor="@color/color_232426"
+            android:textSize="@dimen/px28dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_music_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/px20dp"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:text=""
+            android:textColor="@color/color_999999"
+            android:textSize="@dimen/px28dp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_state"
+        android:layout_width="@dimen/px128dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:orientation="vertical"
+        android:gravity="center_vertical|right">
+
+        <FrameLayout
+            android:id="@+id/layout_use"
+            android:layout_width="@dimen/px120dp"
+            android:layout_height="@dimen/px50dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true">
+
+            <cn.tfb.msshop.widget.SampleProgressButton
+                android:id="@+id/btn_use"
+                android:layout_width="@dimen/px120dp"
+                android:layout_height="@dimen/px50dp"
+                app:sampleProgressButtonBackgroundColor="#6C7B8B"
+                app:sampleProgressButtonForegroundColor="#ff6619"
+                app:sampleProgressButtonText="下载"
+                app:sampleProgressButtonTextSize="12dp" />
+
+        </FrameLayout>
+
+        <ImageView
+            android:id="@+id/iv_music_anim"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/music_play_image"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_music_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/px24dp"
+            android:text=""
+            android:textColor="@color/color_999999"
+            android:textSize="@dimen/px24dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</RelativeLayout>

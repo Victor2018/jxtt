@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/ll_gift_main"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dp_66"
+        android:layout_marginTop="@dimen/dp_8"
+        android:layout_marginBottom="@dimen/dp_8"
+        android:paddingLeft="@dimen/dp_10"
+        android:paddingRight="@dimen/dp_20"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_square_message_item">
+
+        <cn.tfb.msshop.ttlibrary.widget.CircleBorderImageView
+            android:id="@+id/civ_avatar"
+            android:layout_width="@dimen/dp_50"
+            android:layout_height="@dimen/dp_50"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_avatar_place_holder"
+            app:aiv_BoarderColor="@color/white"
+            app:aiv_BoarderWidth="@dimen/dp_2"
+            app:aiv_ShowBoarder="false"/>
+
+        <TextView
+            android:id="@+id/tv_nickname"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/dp_12"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="@dimen/dp_26"
+            tools:text="2960"/>
+
+    </LinearLayout>
+
+    <cn.tfb.msshop.ttlibrary.widget.gift.StrokeTextView
+        android:id="@+id/animation_num"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="185dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginRight="12dp"
+        android:text="x 1"
+        android:textColor="@color/transparent"
+        android:textSize="24sp"
+        app:innnerColor="@color/transparent"
+        app:outerColor="@color/transparent"/>
+
+</FrameLayout>

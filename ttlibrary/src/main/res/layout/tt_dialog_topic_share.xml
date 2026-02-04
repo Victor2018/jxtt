@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <android.support.constraint.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/tt_comment_dialog_bg"
+        android:orientation="vertical"
+        android:paddingTop="40dp"
+        android:paddingBottom="30dp">
+
+        <LinearLayout
+            android:id="@+id/ll_wx"
+            style="@style/ShareDialogItemLayoutStyle"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toLeftOf="@+id/ll_wx_moment"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                style="@style/ShareDialogItemIconStyle"
+                android:src="@mipmap/tt_icon_wechat" />
+
+            <TextView
+                style="@style/ShareDialogItemNameStyle"
+                android:text="微信好友" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_wx_moment"
+            style="@style/ShareDialogItemLayoutStyle"
+            app:layout_constraintLeft_toRightOf="@+id/ll_wx"
+            app:layout_constraintRight_toLeftOf="@+id/ll_qq"
+            app:layout_constraintTop_toTopOf="@+id/ll_wx">
+
+            <ImageView
+                style="@style/ShareDialogItemIconStyle"
+                android:src="@mipmap/tt_icon_wechat_moments" />
+
+            <TextView
+                style="@style/ShareDialogItemNameStyle"
+                android:text="朋友圈" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_qq"
+            style="@style/ShareDialogItemLayoutStyle"
+            app:layout_constraintLeft_toRightOf="@+id/ll_wx_moment"
+            app:layout_constraintRight_toRightOf="@+id/ll_url">
+
+            <ImageView
+                style="@style/ShareDialogItemIconStyle"
+                android:src="@mipmap/tt_icon_qq" />
+
+            <TextView
+                style="@style/ShareDialogItemNameStyle"
+                android:text="QQ好友" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ll_url"
+            style="@style/ShareDialogItemLayoutStyle"
+            android:visibility="gone"
+            tools:visibility="visible"
+            app:layout_constraintLeft_toRightOf="@+id/ll_qq"
+            app:layout_constraintRight_toRightOf="parent">
+
+            <ImageView
+                style="@style/ShareDialogItemIconStyle"
+                android:src="@mipmap/tt_icon_copy_url" />
+
+            <TextView
+                style="@style/ShareDialogItemNameStyle"
+                android:text="复制链接" />
+        </LinearLayout>
+
+
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="40dp"
+            android:src="@mipmap/tt_icon_close_white_bg"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ll_qq" />
+
+    </android.support.constraint.ConstraintLayout>
+
+</LinearLayout>

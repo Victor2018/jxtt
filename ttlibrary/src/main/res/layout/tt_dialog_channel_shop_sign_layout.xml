@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        android:id="@+id/bg_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@mipmap/tt_img_channel_shop_sign_success_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="50:53"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@+id/tv_discounts"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:textSize="@dimen/dp_40"
+        android:textColor="@color/color_ff5223"
+        tools:text="@string/tt_string_channel_shop_sing_discounts_value"
+        android:gravity="center"
+        android:background="@mipmap/tt_img_channel_shop_discounts_value_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="252:160"
+        app:layout_constraintLeft_toLeftOf="@+id/bg_view"
+        app:layout_constraintRight_toRightOf="@+id/bg_view"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.648"
+        app:layout_constraintWidth_percent="0.502"
+        />
+
+
+
+
+    <!--<Space-->
+        <!--android:id="@+id/space_msg"-->
+        <!--android:layout_width="0dp"-->
+        <!--android:layout_height="wrap_content"-->
+        <!--app:layout_constraintTop_toTopOf="@id/bg_view"-->
+        <!--app:layout_constraintBottom_toBottomOf="@+id/bg_view"-->
+        <!--app:layout_constraintVertical_bias="0.805"-->
+        <!--/>-->
+
+    <!--<TextView-->
+        <!--android:layout_width="wrap_content"-->
+        <!--android:layout_height="wrap_content"-->
+        <!--android:textSize="11sp"-->
+        <!--android:textColor="@color/color_872101"-->
+        <!--android:text="*以实际到店折扣为准"-->
+        <!--app:layout_constraintLeft_toLeftOf="parent"-->
+        <!--app:layout_constraintRight_toRightOf="parent"-->
+        <!--app:layout_constraintTop_toBottomOf="@+id/space_msg"-->
+        <!--/>-->
+
+
+
+</android.support.constraint.ConstraintLayout>

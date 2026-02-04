@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        
+        
+
+
+        <RelativeLayout
+            android:layout_width="264dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/tt_msg_dialog_bg"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            >
+
+
+            <TextView
+                android:id="@+id/dialog_msg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="32dp"
+                android:layout_marginTop="24dp"
+                android:textSize="14sp"
+                android:textColor="@color/color_333333"
+                android:text="这是你的家乡吗？想看到你家乡精准视频，来设置家乡吧！"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+
+
+            <TextView
+                android:id="@+id/dialog_set"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/tt_issue_btn_bg"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:text="设置"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:paddingLeft="60dp"
+                android:paddingRight="60dp"
+                android:layout_marginBottom="35dp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@+id/dialog_msg"
+                />
+
+            <ImageView
+                android:id="@+id/dialog_close"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:padding="12dp"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="10dp"
+                android:src="@mipmap/tt_icon_close_gray"
+                />
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

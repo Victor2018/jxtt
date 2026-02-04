@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/white">
+
+    <cn.tfb.msshop.ttlibrary.widget.LMRecyclerView
+        android:id="@+id/rv_my_page_video"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="@dimen/dp_8"
+        android:layout_marginBottom="@dimen/dp_30"
+        android:background="@color/white"
+        android:scrollbars="vertical"/>
+
+    <LinearLayout
+        android:id="@+id/ll_no_vodeo_tip"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingTop="@dimen/dp_200"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:visibility="gone">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="@dimen/dp_26"
+            android:textColor="@color/color_BDBDBD"
+            android:text="暂无收藏。"/>
+    </LinearLayout>
+
+</FrameLayout>

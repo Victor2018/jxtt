@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="true">
+        <shape >
+            <solid android:color="#ffff5d33" />
+            <item android:name="android:shadowDx">5</item>
+            <item android:name="android:shadowDy">5</item>
+            <item android:name="android:shadowColor">#4df43a06</item>
+            <gradient android:type="linear" android:useLevel="true" android:startColor="#ffff7e3d"  android:endColor="#ffff5e33" android:angle="180" />
+            <corners android:radius="100dp" />
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape>
+            <corners android:radius="100dp"/>
+            <size android:height="50dp"/>
+            <solid android:color="@color/color_DDDDDD"/>
+        </shape>
+    </item>
+</selector>

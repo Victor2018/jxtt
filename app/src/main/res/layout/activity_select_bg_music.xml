@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_f7f7f7"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <com.mvp.base.widget.ToolBarView
+        android:id="@+id/toolBarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:titleName="选择音乐" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/px112dp"
+        android:paddingLeft="@dimen/px32dp"
+        android:paddingRight="@dimen/px32dp">
+
+        <EditText
+            android:id="@+id/et_search"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/px64dp"
+            android:layout_centerVertical="true"
+            android:background="@drawable/bg_white_circular_bead"
+            android:enabled="false"
+            android:gravity="center"
+            android:hint=""
+            android:paddingLeft="@dimen/px32dp"
+            android:paddingRight="@dimen/px32dp"
+            android:singleLine="true"
+            android:textColor="@color/color_232426"
+            android:textColorHint="@color/color_999999" />
+
+        <TextView
+            android:id="@+id/tv_search"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:drawableLeft="@mipmap/icon_sousuo"
+            android:drawablePadding="@dimen/px16dp"
+            android:text="搜索歌曲名称"
+            android:textColor="@color/color_999999"
+            android:textSize="@dimen/px28dp" />
+    </RelativeLayout>
+
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout
+        android:id="@+id/refresh_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.mvp.base.widget.ProgressActivity
+            android:id="@+id/progress_activity"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <android.support.v7.widget.RecyclerView
+                    android:id="@+id/recyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent" />
+
+                <ImageView
+                    android:id="@+id/no_more"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="@dimen/px24dp"
+                    android:paddingBottom="@dimen/px24dp"
+                    android:layout_gravity="center"
+                    android:src="@mipmap/bg_mygdgql" />
+            </LinearLayout>
+
+        </com.mvp.base.widget.ProgressActivity>
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+
+</LinearLayout>

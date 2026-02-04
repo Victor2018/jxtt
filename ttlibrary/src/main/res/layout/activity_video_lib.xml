@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.mvp.base.widget.ToolBarView
+            android:id="@+id/toolBarView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:rightTextColor="@color/color_232426"
+            app:titleName="视频库" />
+
+        <include
+            android:visibility="gone"
+            android:id="@+id/include_empty"
+            layout="@layout/view_empty_public"/>
+        <cn.tfb.msshop.ttlibrary.widget.tabIndicator.TabIndicator
+            android:id="@+id/tabIndicator_videoLib"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:background="@color/white"
+            app:tab_selectTextColor="@color/color_ff6619"
+            app:tab_textColor="@color/color_555555"
+            app:tab_textSize="14sp" />
+
+        <android.support.v4.view.ViewPager
+            android:id="@+id/viewPager_videoLib"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_videoLib_watermark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="26dp"
+        android:background="@mipmap/bg_video_lib_watermark"
+        android:gravity="center"
+        android:visibility="gone"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="找不到想要的视频 来试试"
+            android:textColor="@color/white"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:layout_marginLeft="18dp"
+            android:textSize="11sp" />
+
+        <TextView
+            android:layout_marginLeft="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableRight="@mipmap/right_white_icon"
+            android:drawablePadding="4dp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:layout_marginTop="2dp"
+            android:text="一键去水印"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+    <LinearLayout
+        android:visibility="gone"
+        android:id="@+id/ll_videoLib_change"
+        android:layout_width="116dp"
+        android:layout_height="46dp"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/selector_invite_orange_shape"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/icon_videolib_change" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="4dp"
+            android:text="换一批"
+            android:layout_marginLeft="8dp"
+            android:textColor="@color/white"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+
+    <ImageView
+        android:id="@+id/iv_videoLib_guide"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:layout_marginTop="-24dp"
+        android:visibility="gone"
+        android:scaleType="fitXY"
+        android:background="@color/color_99000000"
+        android:src="@drawable/bg_video_lib_guide"/>
+</RelativeLayout>

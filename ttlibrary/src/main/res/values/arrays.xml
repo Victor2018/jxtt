@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="my_promotion_code_titles">
+		<item>下载注册</item>
+		<item>村文建代表招募</item>
+    </string-array>
+    <string-array name="my_card_styles">
+		<item>简约</item>
+		<item>中国风</item>
+		<item>春季</item>
+		<item>尊贵</item>
+		<item>商务</item>
+		<item>时尚</item>
+    </string-array>
+</resources>

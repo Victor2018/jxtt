@@ -1,0 +1,52 @@
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_content"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@color/transparent"
+    tools:background="#f06fff">
+
+    <ImageView
+        android:layout_width="@dimen/dp_102"
+        android:layout_height="@dimen/dp_115"
+        android:layout_marginTop="@dimen/dp_18"
+        android:src="@mipmap/img_maker_info_windowbg"/>
+
+    <cn.tfb.msshop.ttlibrary.widget.CircleBorderImageView
+        android:id="@+id/civ_avatar"
+        android:layout_width="@dimen/dp_90"
+        android:layout_height="@dimen/dp_90"
+        android:layout_marginTop="@dimen/dp_23"
+        android:layout_gravity="center_horizontal"
+        android:scaleType="centerCrop"
+        tools:src="@mipmap/ic_avatar_place_holder"
+        app:aiv_BoarderColor="@color/white"
+        app:aiv_BoarderWidth="@dimen/dp_0"
+        app:aiv_ShowBoarder="false"/>
+
+    <ImageView
+        android:id="@+id/iv_info_window_shop_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:src="@mipmap/ic_map_shop_cell_more"
+        android:visibility="gone"
+        tools:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tv_info_window_promotion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingLeft="@dimen/dp_9"
+        android:paddingRight="@dimen/dp_9"
+        android:layout_gravity="center_horizontal"
+        android:background="@mipmap/tt_square_promotion_bg"
+        android:textSize="@dimen/dp_18"
+        android:textColor="@color/white"
+        android:gravity="top|center_horizontal"
+        android:visibility="gone"
+        tools:text="减10元"
+        tools:visibility="visible" />
+</FrameLayout>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cn.tfb.msshop.ttlibrary.widget.SquareBottomSheetLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/square_bottom_sheet"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:squareCollapsedHeight="@dimen/dp_548"
+    android:background="@drawable/bg_square_shop_bottom_sheet_dlg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/tv_bottom_sheet_header"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_90"
+                android:paddingLeft="@dimen/dp_30"
+                android:paddingRight="@dimen/dp_30"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:textSize="@dimen/dp_32"
+                android:textColor="@color/color_232323"
+                android:text="附近更多门店"/>
+            <View
+                android:id="@+id/line_bottom_sheet_header"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_20"
+                android:background="@color/color_F4F4F4"
+                android:visibility="gone"
+                tools:visibility="visible"/>
+        </FrameLayout>
+
+
+        <cn.tfb.msshop.ttlibrary.widget.LMRecyclerView
+            android:id="@+id/rv_square_bottom_sheet_store"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/dp_30"
+            android:background="@color/white"
+            android:scrollbars="vertical"
+            app:layoutManager="LinearLayoutManager"/>
+    </LinearLayout>
+
+
+</cn.tfb.msshop.ttlibrary.widget.SquareBottomSheetLayout>

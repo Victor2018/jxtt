@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="list_rules">榜单规则</string>
+    <string name="share_now">立即分享</string>
+    <string name="complete">完成</string>
+    <string name="like_now">立即点赞</string>
+    <string name="comment_now">立即评论</string>
+    <string name="loading">玩命加载中...</string>
+    <string name="invite_friends">邀请好友</string>
+    <string name="invite_friends_votes">每邀清一位好友注册送5票</string>
+    <string name="share_video">分享视频</string>
+    <string name="share_video_votes">每分享一次送2票，最多10次</string>
+    <string name="like_video">点赞视频</string>
+    <string name="like_video_votes">每点赞一次送1票，最多5次</string>
+    <string name="comment_video">评论视频</string>
+    <string name="comment_video_votes">每评论一次送2票，最多5次</string>
+    <string name="user_register">用户注册</string>
+    <string name="user_register_votes">微信注册用户送1票   绑定手机用户送2票实名认证用户送3票</string>
+    <string name="no_more_video">没有更多视频</string>
+    <string name="video_voting_success">投票成功</string>
+    <string name="sliding_up_video">上滑收起视频</string>
+    <string name="hometowner">家乡人</string>
+    <string name="address_book">通讯录</string>
+    <string name="new_message">新消息</string>
+    <string name="nearby_hometown_people">附近家乡人</string>
+    <string name="more">更多</string>
+    <string name="arrived_hometowner">所有家乡人</string>
+    <string name="share">分享</string>
+    <string name="cancel">取消</string>
+    <string name="wx_frends">微信好友</string>
+    <string name="wx_circle">朋友圈</string>
+    <string name="qq_frends">QQ好友</string>
+    <string name="get_more_voting_rights">获取更多投票权</string>
+    <string name="topic_load_more">继续滑动\n进入详情</string>
+    <string name="no_more_data">没有更多数据</string>
+    <string name="load_completed">加载完毕</string>
+    <string name="no_ranking_yet">暂无\n排名</string>
+    <string name="vote">投票</string>
+    <string name="pull_vote">拉人投票</string>
+    <string name="server_error">服务器繁忙，请稍后再试！</string>
+    <string name="content_empty">请输入内容</string>
+    <string name="hometown_no">家乡号</string>
+    <string name="robbery_hometown_no">抢注家乡号</string>
+    <string name="hometown">家&#8194;&#8194;乡</string>
+    <string name="setting">设置</string>
+    <string name="record_my_hometown_voice">录制我的家乡话</string>
+    <string name="all_hometowner">全部家乡人</string>
+    <string name="turn_up_hometowner">到场家乡人</string>
+    <string name="my_follow">我的关注</string>
+    <string name="my_fans">我的粉丝</string>
+    <string name="my_page_video">视频</string>
+    <string name="public_video_tip">去发布你的第一个作品吧！</string>
+    <string name="public_video">发布</string>
+    <string name="auth_recorder">授权记录员</string>
+    <string name="setup_hometown_signature">设置家乡话签名</string>
+    <string name="set_home_address">设置家乡地址</string>
+    <string name="set_my_page_background">设置背景图</string>
+    <string name="privacy_setting">开启隐私设置</string>
+    <string name="open_privacy_setting">开启隐私设置</string>
+    <string name="close">关闭</string>
+    <string name="application_webmaster">申请站长</string>
+    <string name="log_first">请先登录</string>
+    <string name="not_set_hometown_voice_tip">您还没有设置家乡话！</string>
+    <string name="my_hometown_voice">我的家乡话</string>
+    <string name="set_home_address_first">请先设置家乡地址</string>
+    <string name="set_home_address_tip">不可修改家乡地址，如有疑问请联系客服400-602-1199</string>
+    <string name="successful_application">申请成功</string>
+    <string name="public_video_pull_black_tip">您被拉入黑名单不能发布视频！</string>
+    <string name="public_video_permission_tip">发布视频需要拍摄、录音、存储权限，请给予权限！</string>
+    <string name="hometown_voice_upload_success">家乡话上传成功!</string>
+    <string name="set_my_page_background_success">背景设置成功!</string>
+    <string name="hometown_voice_del_success">家乡话删除成功!</string>
+    <string name="hometown_voice_update_success">家乡话更新成功!</string>
+    <string name="record_hometown_voice_time_limit">最长可录制30秒家乡话签名</string>
+    <string name="record_hometown_voice_tip">按住开始录制家乡话签名</string>
+    <string name="audition">试听</string>
+    <string name="rerecord">重新录制</string>
+    <string name="confirm">确定</string>
+    <string name="hometown_voice_record_fail">家乡话录制失败</string>
+    <string name="release_end_recording">松开结束录制</string>
+    <string name="hometown_voice_record_success">恭喜你完成家乡话签名录制</string>
+    <string name="listen_his_hometown">他的家乡话</string>
+    <string name="has_no_video">还没有视频。</string>
+    <string name="reshake">重新摇号</string>
+    <string name="immediate_squatting">立即抢注</string>
+    <string name="select_hometown_num_tip">请选择家乡号！</string>
+    <string name="no_hometown_num_tip">该区域暂无家乡号，请联系客服</string>
+    <string name="user_has_hometown_num">用户已存在家乡号！</string>
+    <string name="user_not_exist">该用户不存在！</string>
+    <string name="hometown_num_squatted">该家乡号已被抢注！</string>
+    <string name="no_related_content">暂无相关内容喔</string>
+    <string name="user_list">用户榜单</string>
+    <string name="my_video">我的视频</string>
+    <string name="user_turned_on_privacy_settings">该用户开启了隐私设置！</string>
+    <string name="my_level">我的等级</string>
+    <string name="back">返回</string>
+    <string name="hometown_headline_registration">家乡头条报名</string>
+    <string name="album">相册</string>
+    <string name="select_pic_tip">请选择图片！</string>
+    <string name="no_hometown_video_tip">暂无家乡视频\n快去家乡头条上传吧！</string>
+    <string name="pull_down_view_video">下拉查看视频</string>
+    <string name="hometown_red_list">家乡红人榜</string>
+    <string name="find_more_nearby_hometowner">发现更多附近家乡人</string>
+    <string name="choose_vote_count">选择投票数量</string>
+    <string name="remaining_today">今日剩余</string>
+    <string name="ticket">票（每日清零）</string>
+    <string name="vote_now">立即投票</string>
+    <string name="choose_vote_count_tip">请选择投票数量</string>
+    <string name="congratulations">恭喜您</string>
+    <string name="successfully_robbed_hometown_number">成功抢注家乡号</string>
+    <string name="ok">好的</string>
+    <string name="record_hometown_voice">录制家乡话</string>
+    <string name="del_hometown_voice">删除家乡话</string>
+    <string name="change_my_page_background">更换背景图</string>
+    <string name="unfollow_tip">确定取消关注吗？</string>
+    <string name="unfollow_user_tip">取消关注后，您无法及时收到他的动态</string>
+    <string name="cancel_follow">取消关注</string>
+    <string name="voted_today_has_run_out">今日投票次数已用完</string>
+    <string name="apply_stationmaster_tip">申请做家乡站长，即可发布家乡头条啦！</string>
+    <string name="confirm_apply">确认申请</string>
+    <string name="my_card">我的名片</string>
+    <string name="make_card">制作名片</string>
+    <string name="make_card_no_hometown_num_tip">先去抢注家乡号，再来制作名片吧</string>
+    <string name="save_local">保存本地</string>
+    <string name="data_error">数据错误!</string>
+    <string name="shake">摇一摇</string>
+    <string name="airdrop_gift">空投送礼</string>
+    <string name="airdrop_gift_error">该区域不可投放!</string>
+    <string name="airdrop_gift_error_slogan_empty">请填写广告语，再进行投放礼包！</string>
+    <string name="airdrop_gift_confirm">确定在该区域空投礼品</string>
+    <string name="gift_giving_title">送了您一份礼包</string>
+    <string name="receiving_gifts_title">赶紧去领取吧</string>
+    <string name="receiving_gifts_now">立即领取</string>
+    <string name="receiving_gifts_failed">领取礼品失败</string>
+    <string name="share_friends">分享好友</string>
+    <string name="share_to_friends">分享给好友</string>
+    <string name="gift_giving_success">礼包发放成功</string>
+    <string name="gift_giving_success_share">来家乡头条寻礼包吧！</string>
+    <string name="gift_giving_no_video">没有可选视频，去发布视频送礼包吧！</string>
+    <string name="video_audit_failed">该视频审核不通过！</string>
+    <string name="video_offset">该视频已下架！</string>
+    <string name="dg_mall">点购商城</string>
+    <string name="not_in_gift_area_title">仅附近的人可领取</string>
+    <string name="not_in_gift_area_tip">您的位置不在礼包领取区域内，仅\n附近的人可领取，快分享给附近的\n亲朋好友去领取吧！</string>
+    <string name="with_inmeters">米以内</string>
+    <string name="with_inkmeters">公里以内</string>
+    <string name="find">寻到</string>
+    <string name="get_gift">获得</string>
+    <string name="put_gift">藏的一份礼包！</string>
+    <string name="get_gift_lable">发的一份礼包！</string>
+    <string name="record_short">录制的时长不得少于10s/超过30s</string>
+    <string name="adding_goods">添加商品</string>
+    <string name="no_goods_tip">您还没有收藏商品\n收藏的商品才能进行添加喔！</string>
+    <string name="to_fav_goods">去商城收藏商品</string>
+    <string name="received_gift_package">领了礼包</string>
+    <string name="open_square_airplane_anim">开启广场飞机动效</string>
+    <string name="open_square_airplane_sound_anim">开启广场飞机音效</string>
+    <string name="tt_string_square_danmaku_switch">开启广场弹幕</string>
+    <string name="square_online_count">人数&#8194;</string>
+
+    <string name="appbar_spring_behavior" translatable="false">android.support.design.widget.AppBarLayoutSpringBehavior</string>
+    <string name="tt_head" translatable="false">头像</string>
+    <string name="tt_nickname" translatable="false">昵称</string>
+    <string name="tt_home_address" translatable="false">家乡地址</string>
+    <string name="tt_hometown_signature" translatable="false">家乡话签名</string>
+    <string name="tt_max_sixteen" translatable="false">最多16个字符</string>
+    <string name="tt_no_setting" translatable="false">未设置</string>
+    <string name="tt_save_success" translatable="false">保存成功</string>
+    <string name="tt_nike_name_input" translatable="false">支持数字、字母、中文，最多16个字</string>
+    <string name="tt_nike_name_update_success" translatable="false">修改成功</string>
+    <string name="tt_submit_success" translatable="false">提交成功</string>
+    <string name="tt_act_no_run" translatable="false">activity已销毁，请在销毁的时候调用Destroy方法</string>
+    <string name="tt_video_goods_prompt" translatable="false">请提供网红账号个人主页截图，包含：昵称、头像、 获赞数、粉丝数，及作品列表播放量数据截图。</string>
+    <string name="tt_expediency_one" translatable="false">权益一：为带货网红提供冷启动流量扶持，高度 垂直的流量聚合和转化闭环，帮助带货网红零门 槛切入。</string>
+    <string name="tt_expediency_two" translatable="false">权益二：用户等级越级跳升，免去升级任务门槛，一步晋升为当地村文建代表。</string>
+    <string name="tt_expediency_three" translatable="false">权益三：直接赠送价值4980元点购二级代理商，同等级内享有更高级别的代理商身份。</string>
+    <string name="tt_expediency_four" translatable="false">权益四：粉丝终身锁定机制，告别粉丝流失。名下用户无论购买代言货品或自行购买其他商品，均终身享有PMD推广分润。</string>
+    <string name="tt_select_video_empty" translatable="false"> 你还没有发布视频\n快去发布视频带货赚钱吧</string>
+    <string name="tt_select_video_empty_collect" translatable="false"> 你还没有收藏视频\n快去这里收藏吧</string>
+    <string name="tt_string_shop_label_title_select_size" translatable="false">请点亮店铺标签(%1$d/%2$d)</string>
+    <string name="tt_string_go_mall_collect" translatable="false">是否放弃发布视频，跳转 到商城收藏商品？</string>
+    <string name="tt_string_shop_window_goods_num" translatable="false">全部商品%d</string>
+    <string name="tt_string_shop_window_select_all" translatable="false">全选%d</string>
+    <string name="tt_string_shop_window_product_no_more" translatable="false">没有更多了喔。</string>
+    <string name="tt_string_town_people_num" translatable="false">家乡人：%d</string>
+    <string name="tt_string_video_url_copy_title" translatable="false">【家乡头条】在这里遇见家乡人-“%s”</string>
+    <string name="tt_string_video_url_copy_url" translatable="false">视频链接：%s</string>
+    <string name="tt_String_channel_shop_square_light" translatable="false">开启广场渠道店入口</string>
+    <string name="tt_String_square_barrage" translatable="false">广场弹幕开关</string>
+    <string name="tt_String_new_year_blessing" translatable="false">新春孔明灯祝福语弹幕</string>
+    <string name="tt_string_invite_friends_git" translatable="false">新用户参加你分享的拼团礼包\n将获得一次拼团抽奖机会</string>
+    <string name="tt_string_invite_friends_title" translatable="false">分享好礼给家乡好友\n让你的家乡圈聚集更多人</string>
+    <string name="string_tt_video_paster_time" translatable="false">已选取贴纸持续时间%d秒</string>
+    <string name="tt_new_year_action_edit_hint" translatable="false">&#160;&#160;快来写一句祝福语吧~></string>
+    <string name="tt_string_perfect_data_gift_title">完善资料&#160;领取礼包</string>
+    <string name="tt_string_channel_shop_sing_discounts_value" translatable="false">立享%1$s折</string>
+    <string name="tt_string_channel_shop_sing_discounts_value_2" translatable="false">立减\n%1$s元</string>
+</resources>

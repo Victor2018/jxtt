@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <com.mvp.base.widget.ToolBarView
+        android:id="@+id/toolBarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:titleName="发布" />
+
+    <android.support.constraint.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="20dp">
+
+        <EditText
+            android:id="@+id/et_content"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="16dp"
+            android:background="@color/color_f9f9f9"
+            android:gravity="left"
+            android:hint="带着家乡，上头条！"
+            android:lineSpacingExtra="5dp"
+            android:maxLength="50"
+            android:padding="10dp"
+            android:textColor="@color/color_333333"
+            android:textColorHint="@color/color_999999"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="@+id/video_view"
+            app:layout_constraintLeft_toRightOf="@+id/video_view"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/video_view" />
+
+
+        <FrameLayout
+            android:id="@+id/video_view"
+            android:layout_width="72dp"
+            android:layout_height="0dp"
+            android:layout_marginLeft="16dp"
+            android:background="#121212"
+            app:layout_constraintDimensionRatio="9:16"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/iv_video_cover"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="@+id/video_view"
+            app:layout_constraintLeft_toLeftOf="@+id/video_view"
+            app:layout_constraintRight_toRightOf="@+id/video_view"
+            app:layout_constraintTop_toTopOf="@+id/video_view" />
+
+        <ImageView
+            android:id="@+id/iv_play"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@mipmap/tt_icon_play"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@+id/video_view"
+            app:layout_constraintLeft_toLeftOf="@+id/video_view"
+            app:layout_constraintRight_toRightOf="@+id/video_view"
+            app:layout_constraintTop_toTopOf="@+id/video_view" />
+
+        <View
+            android:id="@+id/line1"
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="@color/color_EEEEEE"
+            android:layout_marginLeft="14dp"
+            android:layout_marginRight="14dp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@+id/et_content"
+            />
+
+        <RelativeLayout
+            android:id="@+id/rl_topic"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:paddingLeft="22dp"
+            android:paddingRight="22dp"
+            app:layout_constraintTop_toBottomOf="@+id/line1">
+
+            <TextView
+                android:id="@+id/tv_topic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:drawableLeft="@mipmap/topic_tag_icon"
+                android:drawablePadding="12dp"
+                android:paddingTop="2dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="2dp"
+                android:text="话题"
+                android:textColor="@color/color_333333"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:id="@+id/iv_right_topic_hitList"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="14dp"
+                android:layout_toLeftOf="@+id/iv_right_topic"
+                android:src="@mipmap/publish_hit_list_icon"
+                android:visibility="gone"
+                tools:visibility="visible"
+                />
+
+            <ImageView
+                android:id="@+id/iv_right_topic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:src="@mipmap/ic_hometown_more" />
+        </RelativeLayout>
+
+        <View
+            android:id="@+id/line2"
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="@color/color_EEEEEE"
+            android:layout_marginLeft="14dp"
+            android:layout_marginRight="14dp"
+            app:layout_constraintTop_toBottomOf="@+id/rl_topic"
+            />
+
+
+        <RelativeLayout
+            android:id="@+id/rl_location"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:paddingLeft="22dp"
+            android:paddingRight="22dp"
+            app:layout_constraintTop_toBottomOf="@+id/line2">
+
+            <ImageView
+                android:id="@+id/iv_location"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_centerVertical="true"
+                android:src="@mipmap/tt_push_location_icon" />
+
+            <TextView
+                android:id="@+id/tv_location_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="12dp"
+                android:layout_toRightOf="@+id/iv_location"
+                android:layout_marginRight="10dp"
+                android:text="你的位置"
+                android:lines="1"
+                android:maxLines="1"
+                android:textColor="@color/color_333333"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tv_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="10dp"
+                android:layout_toLeftOf="@+id/iv_right"
+                android:layout_toRightOf="@+id/tv_location_title"
+                android:gravity="end"
+                android:lines="1"
+                android:maxLines="1"
+                android:text="正在定位..."
+                android:textColor="@color/color_666666"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:id="@+id/iv_right"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:src="@mipmap/ic_hometown_more" />
+        </RelativeLayout>
+
+        <View
+            android:id="@+id/line3"
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="@color/color_EEEEEE"
+            android:layout_marginLeft="14dp"
+            android:layout_marginRight="14dp"
+            app:layout_constraintTop_toBottomOf="@+id/rl_location"
+            />
+
+        <RelativeLayout
+            android:id="@+id/rl_product"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:paddingLeft="22dp"
+            android:paddingRight="22dp"
+            app:layout_constraintTop_toBottomOf="@+id/line3">
+
+
+            <ImageView
+                android:id="@+id/iv_product"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_centerVertical="true"
+                android:src="@drawable/tt_icon_push_video_add_shop_label" />
+
+            <TextView
+                android:id="@+id/tv_product_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="12dp"
+                android:layout_toRightOf="@+id/iv_product"
+                android:layout_toLeftOf="@+id/iv_product_label"
+                android:layout_marginRight="30dp"
+                android:text="关联商品"
+                android:textColor="@color/color_333333"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:id="@+id/iv_product_label"
+                android:layout_width="82dp"
+                android:layout_height="33dp"
+                android:layout_toLeftOf="@+id/iv_right_product"
+                android:layout_marginRight="10dp"
+                android:layout_centerVertical="true"
+                android:visibility="visible"
+                android:src="@mipmap/tt_img_take_goods"
+                />
+
+
+            <ImageView
+                android:id="@+id/iv_right_product"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:src="@mipmap/ic_hometown_more" />
+
+        </RelativeLayout>
+
+        <View
+            android:id="@+id/line4"
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="@color/color_EEEEEE"
+            android:layout_marginLeft="14dp"
+            android:layout_marginRight="14dp"
+            app:layout_constraintTop_toBottomOf="@+id/rl_product"
+            />
+
+        <android.support.constraint.Group
+            android:id="@+id/product_group"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="visible"
+            app:constraint_referenced_ids="line4,rl_product"/>
+
+
+        <LinearLayout
+            android:id="@+id/download_switch_layout"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/line4"
+            android:layout_marginTop="5dp"
+            style="@style/TTPublishSwitchLayoutStyle">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="允许其他用户下载我的视频"
+                android:textSize="14sp"
+                android:layout_weight="1.0"
+                android:textColor="@color/color_232323"
+                />
+            
+            
+            <Switch
+                android:id="@+id/download_switch"
+                android:layout_width="30dp"
+                android:layout_height="18dp"
+                android:checked="true"
+                android:track="@drawable/tt_publish_video_switch_track"
+                android:thumb="@drawable/tt_publish_video_switch_thumb"
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/save_video_switch_layout"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/download_switch_layout"
+            android:layout_marginTop="5dp"
+            style="@style/TTPublishSwitchLayoutStyle">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="保存到相册（带家乡头条水印）"
+                android:layout_weight="1.0"
+                android:textSize="14sp"
+                android:textColor="@color/color_232323"
+                />
+
+
+            <Switch
+                android:id="@+id/save_video_switch"
+                android:layout_width="30dp"
+                android:layout_height="18dp"
+                android:track="@drawable/tt_publish_video_switch_track"
+                android:thumb="@drawable/tt_publish_video_switch_thumb"
+                />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/tv_publish"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_marginLeft="120dp"
+            android:layout_marginRight="120dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/tt_publish_btn_bg"
+            android:gravity="center"
+            android:text="发布"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/push_protocol_box"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <CheckBox
+            android:id="@+id/push_protocol_box"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            android:layout_marginBottom="40dp"
+            android:layout_marginTop="15dp"
+            android:text="我已阅读并同意“家乡头条”用户隐私政策"
+            android:textSize="12sp"
+            android:textColor="@drawable/tt_push_video_protocol_color"
+            android:textColorHighlight="@color/transparent"
+            android:button="@null"
+            android:drawableLeft="@drawable/tt_read_protocol_check_box"
+            android:drawablePadding="10dp"
+            android:checked="true"
+            android:background="@null"
+            />
+
+    </android.support.constraint.ConstraintLayout>
+
+</LinearLayout>

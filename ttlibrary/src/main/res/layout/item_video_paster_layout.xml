@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="80dp"
+    android:layout_height="match_parent"
+    >
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:padding="10dp"
+        android:layout_centerInParent="true"
+        />
+
+    <cn.tfb.msshop.ttlibrary.widget.CircleProgressBar
+        android:id="@+id/pro_view"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_centerInParent="true"
+        app:cp_text_color="@color/transparent"
+        app:line_count="30"
+        app:line_width="2dp"
+        app:progress_background_color="@color/color_60_1E1D1F"
+        app:progress_end_color="@color/white"
+        app:progress_shader="sweep"
+        app:progress_start_color="@color/white"
+        app:progress_stroke_cap="round"
+        app:progress_stroke_width="2dp"
+        app:style="solid_line" />
+
+</RelativeLayout>

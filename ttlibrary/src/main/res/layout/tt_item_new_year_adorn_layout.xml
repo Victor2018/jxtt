@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    >
+
+    <RelativeLayout
+        android:id="@+id/rl_bg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/tt_new_year_adorn_item_select_bg"
+        >
+        <ImageView
+            android:id="@+id/iv_pic"
+            android:layout_width="39dp"
+            android:layout_height="39dp"
+            android:layout_centerInParent="true"
+            android:src="@mipmap/tt_icon_base_user_pic"
+            />
+        <ImageView
+            android:id="@+id/iv_pic_adorn"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            />
+
+    </RelativeLayout>
+</RelativeLayout>

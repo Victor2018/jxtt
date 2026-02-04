@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_f4f4f4">
+
+    <android.support.v4.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/iv_videoGoods_bg"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:src="@drawable/tt_bg_video_goods" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/iv_videoGoods_bg"
+                android:layout_marginLeft="14dp"
+                android:layout_marginTop="-30dp"
+                android:layout_marginRight="14dp"
+                android:background="@drawable/bg_white_round"
+                android:orientation="vertical"
+                android:paddingBottom="14dp">
+
+                <TextView
+                    style="@style/videoGoods_tv_tab"
+                    android:text="申请条件" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="14dp"
+                    android:paddingTop="20dp"
+                    android:paddingRight="14dp"
+                    android:paddingBottom="20dp">
+
+                    <ImageView
+                        android:id="@+id/iv_videoGoods_publishIcon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="10dp"
+                        android:adjustViewBounds="true"
+                        android:src="@mipmap/tt_icn_video_publish_icon" />
+
+                    <TextView
+                        android:id="@+id/tv_videoGoods_publish"
+                        style="@style/videoGoods_tv_one"
+                        android:layout_marginRight="6dp"
+                        android:layout_toRightOf="@+id/iv_videoGoods_publishIcon"
+                        android:text="发布视频" />
+
+                    <TextView
+                        android:id="@+id/tv_videoGoods_publishSuccessSum"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:layout_toRightOf="@+id/tv_videoGoods_publish"
+                        android:textColor="@color/color_FF666666"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tv_videoGoods_publishSum"
+                        style="@style/videoGoods_tv_two"
+                        android:layout_below="@+id/tv_videoGoods_publish"
+                        android:layout_toRightOf="@+id/iv_videoGoods_publishIcon" />
+
+                    <TextView
+                        android:id="@+id/tv_videoGoods_gotoPublish"
+                        style="@style/videoGoods_tv_goto"
+                        android:text="去完成" />
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1px"
+                    android:layout_marginLeft="14dp"
+                    android:layout_marginRight="14dp"
+                    android:background="@color/color_FFDDDDDD" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="14dp"
+                    android:paddingTop="20dp"
+                    android:paddingRight="14dp"
+                    android:paddingBottom="20dp">
+
+                    <ImageView
+                        android:id="@+id/iv_videoGoods_approveIcon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="10dp"
+                        android:adjustViewBounds="true"
+                        android:src="@mipmap/tt_icon_video_realname" />
+
+                    <TextView
+                        android:id="@+id/tv_videoGoods_approveTitle"
+                        style="@style/videoGoods_tv_one"
+                        android:layout_toRightOf="@+id/iv_videoGoods_approveIcon"
+                        android:text="实名验证" />
+
+                    <TextView
+                        style="@style/videoGoods_tv_two"
+                        android:layout_below="@+id/tv_videoGoods_approveTitle"
+                        android:layout_toRightOf="@+id/iv_videoGoods_approveIcon"
+                        android:text="通过认证" />
+
+                    <TextView
+                        android:id="@+id/tv_videoGoods_gotoApprove"
+                        style="@style/videoGoods_tv_goto"
+                        android:text="去认证" />
+
+                </RelativeLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1px"
+                    android:layout_marginLeft="14dp"
+                    android:layout_marginRight="14dp"
+                    android:background="@color/color_FFDDDDDD" />
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="14dp"
+                    android:paddingTop="20dp"
+                    android:paddingRight="14dp"
+                    android:paddingBottom="16dp">
+
+                    <ImageView
+                        android:id="@+id/iv_videoGoods_screenshotIcon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="10dp"
+                        android:adjustViewBounds="true"
+                        android:src="@mipmap/tt_icon_video_netred" />
+
+                    <TextView
+                        android:id="@+id/tv_videoGoods_screenshotTitle"
+                        style="@style/videoGoods_tv_one"
+                        android:layout_toRightOf="@+id/iv_videoGoods_screenshotIcon"
+                        android:text="网红认证截图" />
+
+                    <TextView
+                        style="@style/videoGoods_tv_two"
+                        android:layout_below="@+id/tv_videoGoods_screenshotTitle"
+                        android:layout_toRightOf="@+id/iv_videoGoods_screenshotIcon"
+                        android:text="≥3张(真实截图)" />
+
+                    <TextView
+                        android:id="@+id/tv_videoGoods_gotoScreenshot"
+                        style="@style/videoGoods_tv_goto"
+                        android:text="去完成" />
+
+                </RelativeLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="55dp"
+                    android:text="@string/tt_video_goods_prompt"
+                    android:textColor="@color/color_FF666666"
+                    android:textSize="12sp" />
+
+                <android.support.v7.widget.RecyclerView
+                    android:id="@+id/recycleView_videoGoods"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="55dp"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginRight="20dp"
+                    android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never">
+
+                </android.support.v7.widget.RecyclerView>
+
+                <TextView
+                    style="@style/videoGoods_tv_tab"
+                    android:text="获得权益" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="16dp"
+                    android:text="商品分享功能将为您带来以下收益"
+                    android:textColor="@color/color_FF333333"
+                    android:textSize="16sp" />
+
+                <LinearLayout style="@style/videoGoods_ll_three">
+
+                    <ImageView style="@style/videoGoods_iv_three" />
+
+                    <TextView
+                        style="@style/videoGoods_tv_three"
+                        android:text="@string/tt_expediency_one" />
+
+                </LinearLayout>
+
+                <LinearLayout style="@style/videoGoods_ll_three">
+
+                    <ImageView style="@style/videoGoods_iv_three" />
+
+                    <TextView
+                        style="@style/videoGoods_tv_three"
+                        android:text="@string/tt_expediency_two" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/videoGoods_ll_three">
+
+                    <ImageView style="@style/videoGoods_iv_three" />
+
+                    <TextView
+                        style="@style/videoGoods_tv_three"
+                        android:text="@string/tt_expediency_three" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/videoGoods_ll_three">
+
+                    <ImageView style="@style/videoGoods_iv_three" />
+
+                    <TextView
+                        style="@style/videoGoods_tv_three"
+                        android:layout_marginBottom="66dp"
+                        android:text="@string/tt_expediency_four" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl_videoGoods_title"
+                android:layout_width="match_parent"
+                android:layout_height="68dp"
+                android:paddingTop="20dp"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/iv_videoGoodsBack"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:paddingLeft="18dp"
+                    android:paddingRight="18dp"
+                    android:src="@mipmap/back_icon_white" />
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+    </android.support.v4.widget.NestedScrollView>
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/color_99000000"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <TextView
+            android:id="@+id/tv_videoGoods_applyFor"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/tt_bg_video_apply_gray"
+            android:enabled="false"
+            android:gravity="center"
+            android:text="立即申请"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+    </RelativeLayout>
+</android.support.constraint.ConstraintLayout>

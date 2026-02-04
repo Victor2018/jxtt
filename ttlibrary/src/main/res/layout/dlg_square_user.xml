@@ -1,0 +1,29 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:paddingTop="@dimen/dp_50"
+    android:paddingLeft="@dimen/dp_40"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_333333"
+        android:textSize="@dimen/dp_32"
+        android:text="查看全部"/>
+
+    <cn.tfb.msshop.ttlibrary.widget.LMRecyclerView
+        android:id="@+id/rv_nav_menu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingTop="@dimen/dp_39"
+        android:paddingBottom="@dimen/dp_64"
+        android:scrollbars="none"
+        app:layoutManager="LinearLayoutManager"/>
+
+</LinearLayout>
